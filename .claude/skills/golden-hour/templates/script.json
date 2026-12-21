@@ -1,0 +1,28 @@
+{
+  "slug": "SLUG",
+  "title": "TITLE",
+  "format": "short",
+  "voice": "af_heart",
+  "speed": 1.04,
+  "style": {"seed": "SLUG", "biome": "meadow", "mood": "golden", "sunAzim": -6, "accent": "#FFD23F"},
+  "music": {"track": "hopeful-dawn", "gain": -27},
+  "lead": 0.2,
+  "lines": [
+    {"id": "hook", "text": "PARADOX STATED AS FACT, UNDER 8 WORDS, ONE *KEY* WORD."},
+    {"id": "promise", "text": "It's not WRONG ANSWER. [promise]It's *REAL ANSWER.*"},
+    {"id": "setup", "text": "RULES OF THE WORLD. You [pick]PICK ONE THING."},
+    {"id": "esc", "text": "[a]BEAT ONE. [b]BEAT TWO. [c]Yours? *IRONIC BEAT.*"},
+    {"id": "reveal", "text": "[trick]Here's the trick. MECHANISM IN ONE SENTENCE, [num]*NUMBER* in *NUMBER.*"},
+    {"id": "twist", "text": "And you only [twist]HUMAN LAYER *KEY.*", "pause": 0.4},
+    {"id": "loop", "text": "Which is why... [loop]HOOK RESTATED *KEY.*"}
+  ],
+  "sfx": [
+    {"at": "hook", "id": "whoosh", "gain": -14},
+    {"at": "promise", "id": "stamp", "gain": -6},
+    {"at": "pick", "id": "pop", "gain": -8},
+    {"at": "c", "id": "thud", "gain": -6},
+    {"at": "trick", "id": "chime", "gain": -12},
+    {"at": "num", "id": "flap-run", "gain": -8},
+    {"at": "loop", "id": "whoosh", "gain": -12}
+  ]
+}

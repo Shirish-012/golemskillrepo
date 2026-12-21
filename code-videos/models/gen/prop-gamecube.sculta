@@ -1,0 +1,6 @@
+# compact indigo cube console with rear carry handle (models/gaming.mjs)
+body = box(0.24, 0.24, 0.20, at=(0, 0, 0.10)) | bevel(all, 0.012, segs=2) | mat("body", color=(0.34,0.30,0.68)) | smooth(35)
+lid = cyl(0.088, 0.012, segs=36, at=(0, -0.008, 0.202)) | bevel(sharp, 0.003) | mat("lid", color=(0.24,0.21,0.52)) | smooth(40)
+trim = box(0.22, 0.016, 0.11, at=(0, -0.120, 0.068)) | bevel(all, 0.004, segs=2) | mat("trim", color=(0.82,0.83,0.86))
+button = union([cyl(0.016, 0.014, segs=20, at=(-0.072, -0.072, 0.204)), cyl(0.016, 0.014, segs=20, at=(0.072, -0.072, 0.204)), cyl(0.010, 0.012, segs=16, at=(-0.072, 0.042, 0.204))]) | mat("button", color=(0.76,0.78,0.84))
+handle = union([box(0.022, 0.055, 0.022, at=(-0.072, 0.145, 0.145)), box(0.022, 0.055, 0.022, at=(0.072, 0.145, 0.145)), box(0.168, 0.024, 0.024, at=(0, 0.168, 0.145)) | bevel(all, 0.005, segs=2)]) | mat("body", color=(0.34,0.30,0.68)) | smooth(30)

@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "slug": "other-line-wide",
+ "voice": "gemini:Sadachbia",
+ "duration": 27.88,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The other lane *always* moves faster.",
+   "start": 0.2,
+   "end": 2.33,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.2,
+     "end": 0.436
+    },
+    {
+     "w": "other",
+     "start": 0.436,
+     "end": 0.845
+    },
+    {
+     "w": "lane",
+     "start": 0.845,
+     "end": 1.088
+    },
+    {
+     "w": "always",
+     "start": 1.088,
+     "end": 1.505,
+     "key": true
+    },
+    {
+     "w": "moves",
+     "start": 1.505,
+     "end": 1.913
+    },
+    {
+     "w": "faster.",
+     "start": 1.913,
+     "end": 2.33
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "text": "It's not bad luck. It's *math.*",
+   "start": 2.65,
+   "end": 4.63,
+   "words": [
+    {
+     "w": "It's",
+     "start": 2.65,
+     "end": 2.873
+    },
+    {
+     "w": "not",
+     "start": 2.873,
+     "end": 3.096
+    },
+    {
+     "w": "bad",
+     "start": 3.096,
+     "end": 3.319
+    },
+    {
+     "w": "luck.",
+     "start": 3.319,
+     "end": 3.55
+    },
+    {
+     "w": "It's",
+     "start": 3.8,
+     "end": 4.208,
+     "beat": "math"
+    },
+    {
+     "w": "math.",
+     "start": 4.208,
+     "end": 4.63,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "text": "Three lanes. You pick the middle one.",
+   "start": 4.95,
+   "end": 6.68,
+   "words": [
+    {
+     "w": "Three",
+     "start": 4.95,
+     "end": 5.22
+    },
+    {
+     "w": "lanes.",
+     "start": 5.22,
+     "end": 5.66
+    },
+    {
+     "w": "You",
+     "start": 5.92,
+     "end": 6.051
+    },
+    {
+     "w": "pick",
+     "start": 6.051,
+     "end": 6.186
+    },
+    {
+     "w": "the",
+     "start": 6.186,
+     "end": 6.317
+    },
+    {
+     "w": "middle",
+     "start": 6.317,
+     "end": 6.549,
+     "beat": "middle"
+    },
+    {
+     "w": "one.",
+     "start": 6.549,
+     "end": 6.68
+    }
+   ]
+  },
+  {
+   "id": "esc1",
+   "text": "Left lane moves. Right lane moves. Yours? *Nothing.*",
+   "start": 7,
+   "end": 10.43,
+   "words": [
+    {
+     "w": "Left",
+     "start": 7,
+     "end": 7.22,
+     "beat": "left"
+    },
+    {
+     "w": "lane",
+     "start": 7.22,
+     "end": 7.441
+    },
+    {
+     "w": "moves.",
+     "start": 7.441,
+     "end": 7.81
+    },
+    {
+     "w": "Right",
+     "start": 8.14,
+     "end": 8.351,
+     "beat": "right"
+    },
+    {
+     "w": "lane",
+     "start": 8.351,
+     "end": 8.556
+    },
+    {
+     "w": "moves.",
+     "start": 8.556,
+     "end": 8.9
+    },
+    {
+     "w": "Yours?",
+     "start": 9.14,
+     "end": 9.51,
+     "beat": "yours"
+    },
+    {
+     "w": "Nothing.",
+     "start": 9.94,
+     "end": 10.43,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "esc2",
+   "text": "So you switch... and your new lane *stops.*",
+   "start": 10.75,
+   "end": 13.25,
+   "words": [
+    {
+     "w": "So",
+     "start": 10.75,
+     "end": 11.018
+    },
+    {
+     "w": "you",
+     "start": 11.018,
+     "end": 11.295
+    },
+    {
+     "w": "switch...",
+     "start": 11.295,
+     "end": 11.6,
+     "beat": "switch"
+    },
+    {
+     "w": "and",
+     "start": 12.08,
+     "end": 12.308
+    },
+    {
+     "w": "your",
+     "start": 12.308,
+     "end": 12.543
+    },
+    {
+     "w": "new",
+     "start": 12.543,
+     "end": 12.771
+    },
+    {
+     "w": "lane",
+     "start": 12.771,
+     "end": 13.007
+    },
+    {
+     "w": "stops.",
+     "start": 13.007,
+     "end": 13.25,
+     "key": true,
+     "beat": "stops"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Here's the trick. With three lanes, the chance yours is fastest is *one* in *three.*",
+   "start": 13.7,
+   "end": 17.92,
+   "words": [
+    {
+     "w": "Here's",
+     "start": 13.7,
+     "end": 13.969,
+     "beat": "trick"
+    },
+    {
+     "w": "the",
+     "start": 13.969,
+     "end": 14.124
+    },
+    {
+     "w": "trick.",
+     "start": 14.124,
+     "end": 14.29
+    },
+    {
+     "w": "With",
+     "start": 14.53,
+     "end": 14.587
+    },
+    {
+     "w": "three",
+     "start": 14.587,
+     "end": 14.645
+    },
+    {
+     "w": "lanes,",
+     "start": 14.645,
+     "end": 14.74
+    },
+    {
+     "w": "the",
+     "start": 14.84,
+     "end": 15.15
+    },
+    {
+     "w": "chance",
+     "start": 15.15,
+     "end": 15.491
+    },
+    {
+     "w": "yours",
+     "start": 15.491,
+     "end": 15.822
+    },
+    {
+     "w": "is",
+     "start": 15.822,
+     "end": 16.122
+    },
+    {
+     "w": "fastest",
+     "start": 16.122,
+     "end": 16.68
+    },
+    {
+     "w": "is",
+     "start": 16.68,
+     "end": 16.979
+    },
+    {
+     "w": "one",
+     "start": 16.979,
+     "end": 17.29,
+     "key": true,
+     "beat": "one"
+    },
+    {
+     "w": "in",
+     "start": 17.29,
+     "end": 17.589
+    },
+    {
+     "w": "three.",
+     "start": 17.589,
+     "end": 17.92,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "twothirds",
+   "text": "So two times out of three, some other lane wins.",
+   "start": 18.24,
+   "end": 20.91,
+   "words": [
+    {
+     "w": "So",
+     "start": 18.24,
+     "end": 18.412
+    },
+    {
+     "w": "two",
+     "start": 18.412,
+     "end": 18.59,
+     "beat": "two"
+    },
+    {
+     "w": "times",
+     "start": 18.59,
+     "end": 18.899
+    },
+    {
+     "w": "out",
+     "start": 18.899,
+     "end": 19.078
+    },
+    {
+     "w": "of",
+     "start": 19.078,
+     "end": 19.25
+    },
+    {
+     "w": "three,",
+     "start": 19.25,
+     "end": 19.44
+    },
+    {
+     "w": "some",
+     "start": 19.55,
+     "end": 19.841
+    },
+    {
+     "w": "other",
+     "start": 19.841,
+     "end": 20.328,
+     "beat": "other"
+    },
+    {
+     "w": "lane",
+     "start": 20.328,
+     "end": 20.619
+    },
+    {
+     "w": "wins.",
+     "start": 20.619,
+     "end": 20.91
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "text": "And you only remember the times you *lost.*",
+   "start": 21.23,
+   "end": 23.61,
+   "words": [
+    {
+     "w": "And",
+     "start": 21.23,
+     "end": 21.447
+    },
+    {
+     "w": "you",
+     "start": 21.447,
+     "end": 21.664
+    },
+    {
+     "w": "only",
+     "start": 21.664,
+     "end": 22.033
+    },
+    {
+     "w": "remember",
+     "start": 22.033,
+     "end": 22.576,
+     "beat": "remember"
+    },
+    {
+     "w": "the",
+     "start": 22.576,
+     "end": 22.793
+    },
+    {
+     "w": "times",
+     "start": 22.793,
+     "end": 23.169
+    },
+    {
+     "w": "you",
+     "start": 23.169,
+     "end": 23.386
+    },
+    {
+     "w": "lost.",
+     "start": 23.386,
+     "end": 23.61,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "Which is why the other lane... always moves *faster.*",
+   "start": 24.01,
+   "end": 26.96,
+   "words": [
+    {
+     "w": "Which",
+     "start": 24.01,
+     "end": 24.247
+    },
+    {
+     "w": "is",
+     "start": 24.247,
+     "end": 24.462
+    },
+    {
+     "w": "why",
+     "start": 24.462,
+     "end": 24.684
+    },
+    {
+     "w": "the",
+     "start": 24.684,
+     "end": 24.906
+    },
+    {
+     "w": "other",
+     "start": 24.906,
+     "end": 25.291
+    },
+    {
+     "w": "lane...",
+     "start": 25.291,
+     "end": 25.52
+    },
+    {
+     "w": "always",
+     "start": 25.83,
+     "end": 26.209,
+     "beat": "always"
+    },
+    {
+     "w": "moves",
+     "start": 26.209,
+     "end": 26.581
+    },
+    {
+     "w": "faster.",
+     "start": 26.581,
+     "end": 26.96,
+     "key": true
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "math": 3.8,
+  "middle": 6.317,
+  "left": 7,
+  "right": 8.14,
+  "yours": 9.14,
+  "switch": 11.295,
+  "stops": 13.007,
+  "trick": 13.7,
+  "one": 16.979,
+  "two": 18.412,
+  "other": 19.841,
+  "remember": 22.033,
+  "always": 25.83,
+  "hook": 0.2,
+  "setup": 4.95,
+  "esc1": 7,
+  "esc2": 10.75,
+  "reveal": 13.7,
+  "twothirds": 18.24,
+  "memory": 21.23,
+  "loop": 24.01
+ },
+ "sfx": [
+  {
+   "at": "hook",
+   "id": "whoosh",
+   "gain": -14,
+   "t": 0.2
+  },
+  {
+   "at": "math",
+   "id": "stamp",
+   "gain": -6,
+   "t": 3.8
+  },
+  {
+   "at": "middle",
+   "id": "pop",
+   "gain": -8,
+   "t": 6.317
+  },
+  {
+   "at": "left",
+   "id": "whoosh-soft",
+   "gain": -12,
+   "t": 7
+  },
+  {
+   "at": "right",
+   "id": "whoosh-soft",
+   "gain": -12,
+   "t": 8.14
+  },
+  {
+   "at": "yours",
+   "id": "tick-tock",
+   "gain": -12,
+   "t": 9.14
+  },
+  {
+   "at": "switch",
+   "id": "whoosh-soft",
+   "gain": -10,
+   "t": 11.295
+  },
+  {
+   "at": "stops",
+   "id": "thud",
+   "gain": -6,
+   "t": 13.007
+  },
+  {
+   "at": "trick",
+   "id": "chime",
+   "gain": -12,
+   "t": 13.7
+  },
+  {
+   "at": "one",
+   "id": "flap-run",
+   "gain": -8,
+   "t": 16.979
+  },
+  {
+   "at": "two",
+   "id": "flap-run",
+   "gain": -8,
+   "t": 18.412
+  },
+  {
+   "at": "remember",
+   "id": "stamp",
+   "gain": -7,
+   "t": 22.033
+  },
+  {
+   "at": "always",
+   "id": "whoosh",
+   "gain": -12,
+   "t": 25.83
+  }
+ ]
+}

@@ -1,0 +1,1036 @@
+{
+ "version": 1,
+ "slug": "slow-train",
+ "voice": "gemini:Sadachbia",
+ "duration": 42.68,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Six billion pounds... to save *forty* minutes.",
+   "start": 0.15,
+   "end": 3.59,
+   "words": [
+    {
+     "w": "Six",
+     "start": 0.15,
+     "end": 0.568,
+     "beat": "six"
+    },
+    {
+     "w": "billion",
+     "start": 0.568,
+     "end": 1.32
+    },
+    {
+     "w": "pounds...",
+     "start": 1.32,
+     "end": 1.78
+    },
+    {
+     "w": "to",
+     "start": 2.12,
+     "end": 2.349
+    },
+    {
+     "w": "save",
+     "start": 2.349,
+     "end": 2.594
+    },
+    {
+     "w": "forty",
+     "start": 2.594,
+     "end": 3.005,
+     "key": true,
+     "beat": "forty"
+    },
+    {
+     "w": "minutes.",
+     "start": 3.005,
+     "end": 3.59
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "And a cheap *Wi-Fi* router could've done better.",
+   "start": 3.91,
+   "end": 5.82,
+   "words": [
+    {
+     "w": "And",
+     "start": 3.91,
+     "end": 4.094
+    },
+    {
+     "w": "a",
+     "start": 4.094,
+     "end": 4.265
+    },
+    {
+     "w": "cheap",
+     "start": 4.265,
+     "end": 4.461
+    },
+    {
+     "w": "Wi-Fi",
+     "start": 4.461,
+     "end": 4.773,
+     "key": true,
+     "beat": "router"
+    },
+    {
+     "w": "router",
+     "start": 4.773,
+     "end": 5.098
+    },
+    {
+     "w": "could've",
+     "start": 5.098,
+     "end": 5.306
+    },
+    {
+     "w": "done",
+     "start": 5.306,
+     "end": 5.496
+    },
+    {
+     "w": "better.",
+     "start": 5.496,
+     "end": 5.82,
+     "beat": "better"
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "text": "London to Paris took almost *three* hours.",
+   "start": 6.14,
+   "end": 8.26,
+   "words": [
+    {
+     "w": "London",
+     "start": 6.14,
+     "end": 6.538
+    },
+    {
+     "w": "to",
+     "start": 6.538,
+     "end": 6.756
+    },
+    {
+     "w": "Paris",
+     "start": 6.756,
+     "end": 7.147
+    },
+    {
+     "w": "took",
+     "start": 7.147,
+     "end": 7.38
+    },
+    {
+     "w": "almost",
+     "start": 7.38,
+     "end": 7.779
+    },
+    {
+     "w": "three",
+     "start": 7.779,
+     "end": 8.019,
+     "key": true,
+     "beat": "three"
+    },
+    {
+     "w": "hours.",
+     "start": 8.019,
+     "end": 8.26
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "text": "So Britain built a brand new *high-speed* line.",
+   "start": 8.58,
+   "end": 12.3,
+   "words": [
+    {
+     "w": "So",
+     "start": 8.58,
+     "end": 8.949
+    },
+    {
+     "w": "Britain",
+     "start": 8.949,
+     "end": 9.637
+    },
+    {
+     "w": "built",
+     "start": 9.637,
+     "end": 10.045,
+     "beat": "built"
+    },
+    {
+     "w": "a",
+     "start": 10.045,
+     "end": 10.402
+    },
+    {
+     "w": "brand",
+     "start": 10.402,
+     "end": 10.809
+    },
+    {
+     "w": "new",
+     "start": 10.809,
+     "end": 11.192
+    },
+    {
+     "w": "high-speed",
+     "start": 11.192,
+     "end": 11.905,
+     "key": true,
+     "beat": "line"
+    },
+    {
+     "w": "line.",
+     "start": 11.905,
+     "end": 12.3
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "text": "Years and billions later... forty minutes *faster.*",
+   "start": 12.62,
+   "end": 14.84,
+   "words": [
+    {
+     "w": "Years",
+     "start": 12.62,
+     "end": 12.766
+    },
+    {
+     "w": "and",
+     "start": 12.766,
+     "end": 12.902
+    },
+    {
+     "w": "billions",
+     "start": 12.902,
+     "end": 13.153,
+     "beat": "billions"
+    },
+    {
+     "w": "later...",
+     "start": 13.153,
+     "end": 13.39
+    },
+    {
+     "w": "forty",
+     "start": 14.07,
+     "end": 14.294,
+     "beat": "faster"
+    },
+    {
+     "w": "minutes",
+     "start": 14.294,
+     "end": 14.612
+    },
+    {
+     "w": "faster.",
+     "start": 14.612,
+     "end": 14.84,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "text": "But inside? Black tunnels. Dead phones. *Endless* staring.",
+   "start": 15.14,
+   "end": 19.16,
+   "words": [
+    {
+     "w": "But",
+     "start": 15.14,
+     "end": 15.357
+    },
+    {
+     "w": "inside?",
+     "start": 15.357,
+     "end": 15.74
+    },
+    {
+     "w": "Black",
+     "start": 16.36,
+     "end": 16.561,
+     "beat": "tunnel"
+    },
+    {
+     "w": "tunnels.",
+     "start": 16.561,
+     "end": 16.9
+    },
+    {
+     "w": "Dead",
+     "start": 17.48,
+     "end": 17.65,
+     "beat": "phone"
+    },
+    {
+     "w": "phones.",
+     "start": 17.65,
+     "end": 17.94
+    },
+    {
+     "w": "Endless",
+     "start": 18.5,
+     "end": 18.83,
+     "key": true,
+     "beat": "stare"
+    },
+    {
+     "w": "staring.",
+     "start": 18.83,
+     "end": 19.16
+    }
+   ]
+  },
+  {
+   "id": "rory",
+   "text": "Ad man Rory Sutherland spotted the *blind spot.*",
+   "start": 19.48,
+   "end": 22.21,
+   "words": [
+    {
+     "w": "Ad",
+     "start": 19.48,
+     "end": 19.717
+    },
+    {
+     "w": "man",
+     "start": 19.717,
+     "end": 19.962
+    },
+    {
+     "w": "Rory",
+     "start": 19.962,
+     "end": 20.379,
+     "beat": "rory"
+    },
+    {
+     "w": "Sutherland",
+     "start": 20.379,
+     "end": 21.008
+    },
+    {
+     "w": "spotted",
+     "start": 21.008,
+     "end": 21.45
+    },
+    {
+     "w": "the",
+     "start": 21.45,
+     "end": 21.695
+    },
+    {
+     "w": "blind",
+     "start": 21.695,
+     "end": 21.957,
+     "key": true,
+     "beat": "blind"
+    },
+    {
+     "w": "spot.",
+     "start": 21.957,
+     "end": 22.21,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "idea",
+   "text": "Engineers *measure* time. Passengers *feel* it.",
+   "start": 22.53,
+   "end": 25.24,
+   "words": [
+    {
+     "w": "Engineers",
+     "start": 22.53,
+     "end": 23.266
+    },
+    {
+     "w": "measure",
+     "start": 23.266,
+     "end": 23.79,
+     "key": true,
+     "beat": "measure"
+    },
+    {
+     "w": "time.",
+     "start": 23.79,
+     "end": 24.09
+    },
+    {
+     "w": "Passengers",
+     "start": 24.37,
+     "end": 24.859
+    },
+    {
+     "w": "feel",
+     "start": 24.859,
+     "end": 25.056,
+     "key": true,
+     "beat": "feel"
+    },
+    {
+     "w": "it.",
+     "start": 25.056,
+     "end": 25.24
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "text": "His fix? *Wi-Fi* on the trains... for a hundredth of one percent.",
+   "start": 25.44,
+   "end": 29.49,
+   "words": [
+    {
+     "w": "His",
+     "start": 25.44,
+     "end": 25.7
+    },
+    {
+     "w": "fix?",
+     "start": 25.7,
+     "end": 25.96
+    },
+    {
+     "w": "Wi-Fi",
+     "start": 26.51,
+     "end": 26.824,
+     "key": true,
+     "beat": "wifi"
+    },
+    {
+     "w": "on",
+     "start": 26.824,
+     "end": 27.002
+    },
+    {
+     "w": "the",
+     "start": 27.002,
+     "end": 27.187
+    },
+    {
+     "w": "trains...",
+     "start": 27.187,
+     "end": 27.39
+    },
+    {
+     "w": "for",
+     "start": 28.13,
+     "end": 28.31
+    },
+    {
+     "w": "a",
+     "start": 28.31,
+     "end": 28.477
+    },
+    {
+     "w": "hundredth",
+     "start": 28.477,
+     "end": 28.813,
+     "beat": "hundredth"
+    },
+    {
+     "w": "of",
+     "start": 28.813,
+     "end": 28.987
+    },
+    {
+     "w": "one",
+     "start": 28.987,
+     "end": 29.166
+    },
+    {
+     "w": "percent.",
+     "start": 29.166,
+     "end": 29.49
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The trip isn't shorter. It just stops feeling *wasted.*",
+   "start": 29.81,
+   "end": 32.7,
+   "words": [
+    {
+     "w": "The",
+     "start": 29.81,
+     "end": 30.011
+    },
+    {
+     "w": "trip",
+     "start": 30.011,
+     "end": 30.219
+    },
+    {
+     "w": "isn't",
+     "start": 30.219,
+     "end": 30.428
+    },
+    {
+     "w": "shorter.",
+     "start": 30.428,
+     "end": 30.79,
+     "beat": "shorter"
+    },
+    {
+     "w": "It",
+     "start": 31.52,
+     "end": 31.692
+    },
+    {
+     "w": "just",
+     "start": 31.692,
+     "end": 31.876
+    },
+    {
+     "w": "stops",
+     "start": 31.876,
+     "end": 32.066
+    },
+    {
+     "w": "feeling",
+     "start": 32.066,
+     "end": 32.386
+    },
+    {
+     "w": "wasted.",
+     "start": 32.386,
+     "end": 32.7,
+     "key": true,
+     "beat": "wasted"
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "text": "And for ten percent, he joked, hand everyone free *vintage wine*...",
+   "start": 33,
+   "end": 36.85,
+   "words": [
+    {
+     "w": "And",
+     "start": 33,
+     "end": 33.346
+    },
+    {
+     "w": "for",
+     "start": 33.346,
+     "end": 33.692
+    },
+    {
+     "w": "ten",
+     "start": 33.692,
+     "end": 34.038,
+     "beat": "ten"
+    },
+    {
+     "w": "percent,",
+     "start": 34.038,
+     "end": 34.66
+    },
+    {
+     "w": "he",
+     "start": 35.23,
+     "end": 35.441
+    },
+    {
+     "w": "joked,",
+     "start": 35.441,
+     "end": 35.82
+    },
+    {
+     "w": "hand",
+     "start": 35.93,
+     "end": 36.058
+    },
+    {
+     "w": "everyone",
+     "start": 36.058,
+     "end": 36.369
+    },
+    {
+     "w": "free",
+     "start": 36.369,
+     "end": 36.498
+    },
+    {
+     "w": "vintage",
+     "start": 36.498,
+     "end": 36.722,
+     "key": true,
+     "beat": "wine"
+    },
+    {
+     "w": "wine...",
+     "start": 36.722,
+     "end": 36.85,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "slow",
+   "text": "and they'd ask for the trains to *slow down.*",
+   "start": 37.17,
+   "end": 38.7,
+   "words": [
+    {
+     "w": "and",
+     "start": 37.17,
+     "end": 37.336
+    },
+    {
+     "w": "they'd",
+     "start": 37.336,
+     "end": 37.514
+    },
+    {
+     "w": "ask",
+     "start": 37.514,
+     "end": 37.68
+    },
+    {
+     "w": "for",
+     "start": 37.68,
+     "end": 37.846
+    },
+    {
+     "w": "the",
+     "start": 37.846,
+     "end": 38.013
+    },
+    {
+     "w": "trains",
+     "start": 38.013,
+     "end": 38.196
+    },
+    {
+     "w": "to",
+     "start": 38.196,
+     "end": 38.356
+    },
+    {
+     "w": "slow",
+     "start": 38.356,
+     "end": 38.528,
+     "key": true,
+     "beat": "slow"
+    },
+    {
+     "w": "down.",
+     "start": 38.528,
+     "end": 38.7,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "So fix how the trip *feels*... before you spend",
+   "start": 39.05,
+   "end": 42.32,
+   "words": [
+    {
+     "w": "So",
+     "start": 39.05,
+     "end": 39.337
+    },
+    {
+     "w": "fix",
+     "start": 39.337,
+     "end": 39.634
+    },
+    {
+     "w": "how",
+     "start": 39.634,
+     "end": 39.93
+    },
+    {
+     "w": "the",
+     "start": 39.93,
+     "end": 40.227
+    },
+    {
+     "w": "trip",
+     "start": 40.227,
+     "end": 40.534
+    },
+    {
+     "w": "feels...",
+     "start": 40.534,
+     "end": 40.85,
+     "key": true,
+     "beat": "feels"
+    },
+    {
+     "w": "before",
+     "start": 41.55,
+     "end": 41.905
+    },
+    {
+     "w": "you",
+     "start": 41.905,
+     "end": 42.106
+    },
+    {
+     "w": "spend",
+     "start": 42.106,
+     "end": 42.32,
+     "beat": "spend"
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "six": 0.15,
+  "forty": 2.594,
+  "router": 4.461,
+  "better": 5.496,
+  "three": 7.779,
+  "built": 9.637,
+  "line": 11.192,
+  "billions": 12.902,
+  "faster": 14.07,
+  "tunnel": 16.36,
+  "phone": 17.48,
+  "stare": 18.5,
+  "rory": 19.962,
+  "blind": 21.695,
+  "measure": 23.266,
+  "feel": 24.859,
+  "wifi": 26.51,
+  "hundredth": 28.477,
+  "shorter": 30.428,
+  "wasted": 32.386,
+  "ten": 33.692,
+  "wine": 36.498,
+  "slow": 38.356,
+  "feels": 40.534,
+  "spend": 42.106,
+  "hook": 0.15,
+  "promise": 3.91,
+  "setup": 6.14,
+  "build": 8.58,
+  "result": 12.62,
+  "inside": 15.14,
+  "idea": 22.53,
+  "fix": 25.44,
+  "payoff": 29.81,
+  "joke": 33,
+  "loop": 39.05
+ },
+ "sfx": [
+  {
+   "at": 0,
+   "id": "rumble",
+   "gain": -17,
+   "t": 0
+  },
+  {
+   "at": "forty",
+   "id": "stamp",
+   "gain": -9,
+   "offset": -0.02,
+   "t": 2.574
+  },
+  {
+   "at": "forty",
+   "id": "whoosh",
+   "gain": -6,
+   "offset": 0.3,
+   "t": 2.894
+  },
+  {
+   "at": "forty",
+   "id": "clack",
+   "gain": -14,
+   "offset": 0.62,
+   "t": 3.214
+  },
+  {
+   "at": "router",
+   "id": "lamp-click",
+   "gain": -11,
+   "t": 4.461
+  },
+  {
+   "at": "router",
+   "id": "ping",
+   "gain": -18,
+   "offset": 0.4,
+   "t": 4.861
+  },
+  {
+   "at": "better",
+   "id": "ping",
+   "gain": -12,
+   "t": 5.496
+  },
+  {
+   "at": "setup",
+   "id": "wind",
+   "gain": -22,
+   "t": 6.14
+  },
+  {
+   "at": "setup",
+   "id": "flap-run",
+   "gain": -15,
+   "offset": 0.1,
+   "t": 6.24
+  },
+  {
+   "at": "three",
+   "id": "flap",
+   "gain": -10,
+   "t": 7.779
+  },
+  {
+   "at": "built",
+   "id": "riser",
+   "gain": -14,
+   "offset": -0.2,
+   "t": 9.437
+  },
+  {
+   "at": "built",
+   "id": "flap-run",
+   "gain": -15,
+   "t": 9.637
+  },
+  {
+   "at": "line",
+   "id": "flap-run",
+   "gain": -15,
+   "offset": -0.1,
+   "t": 11.092
+  },
+  {
+   "at": "result",
+   "id": "whoosh-soft",
+   "gain": -14,
+   "offset": -0.12,
+   "t": 12.5
+  },
+  {
+   "at": "faster",
+   "id": "flap-run",
+   "gain": -12,
+   "t": 14.07
+  },
+  {
+   "at": "faster",
+   "id": "whoosh",
+   "gain": -6,
+   "offset": 0.45,
+   "t": 14.52
+  },
+  {
+   "at": "tunnel",
+   "id": "whoosh",
+   "gain": -8,
+   "offset": -0.1,
+   "t": 16.26
+  },
+  {
+   "at": "tunnel",
+   "id": "boom",
+   "gain": -11,
+   "t": 16.36
+  },
+  {
+   "at": "tunnel",
+   "id": "lamp-click",
+   "gain": -13,
+   "offset": 0.12,
+   "t": 16.48
+  },
+  {
+   "at": "phone",
+   "id": "thud",
+   "gain": -16,
+   "t": 17.48
+  },
+  {
+   "at": "stare",
+   "id": "tick-tock",
+   "gain": -10,
+   "t": 18.5
+  },
+  {
+   "at": "rory",
+   "id": "paper",
+   "gain": -11,
+   "offset": -0.05,
+   "t": 19.912
+  },
+  {
+   "at": "blind",
+   "id": "pencil",
+   "gain": -10,
+   "t": 21.695
+  },
+  {
+   "at": "measure",
+   "id": "flap-run",
+   "gain": -12,
+   "t": 23.266
+  },
+  {
+   "at": "feel",
+   "id": "flap-run",
+   "gain": -12,
+   "t": 24.859
+  },
+  {
+   "at": "wifi",
+   "id": "lamp-click",
+   "gain": -10,
+   "t": 26.51
+  },
+  {
+   "at": "wifi",
+   "id": "ping",
+   "gain": -10,
+   "offset": 0.24,
+   "t": 26.75
+  },
+  {
+   "at": "wifi",
+   "id": "ping",
+   "gain": -15,
+   "offset": 0.72,
+   "t": 27.23
+  },
+  {
+   "at": "wifi",
+   "id": "ping",
+   "gain": -16,
+   "offset": 1.08,
+   "t": 27.59
+  },
+  {
+   "at": "wifi",
+   "id": "ping",
+   "gain": -17,
+   "offset": 1.44,
+   "t": 27.95
+  },
+  {
+   "at": "hundredth",
+   "id": "flap-run",
+   "gain": -11,
+   "t": 28.477
+  },
+  {
+   "at": "hundredth",
+   "id": "stamp",
+   "gain": -9,
+   "offset": 0.71,
+   "t": 29.187
+  },
+  {
+   "at": "shorter",
+   "id": "pencil",
+   "gain": -10,
+   "t": 30.428
+  },
+  {
+   "at": "wasted",
+   "id": "flap-run",
+   "gain": -12,
+   "offset": -0.66,
+   "t": 31.726
+  },
+  {
+   "at": "wasted",
+   "id": "chime",
+   "gain": -15,
+   "offset": -0.2,
+   "t": 32.186
+  },
+  {
+   "at": "ten",
+   "id": "whoosh",
+   "gain": -8,
+   "offset": -0.08,
+   "t": 33.612
+  },
+  {
+   "at": "ten",
+   "id": "flap-run",
+   "gain": -12,
+   "t": 33.692
+  },
+  {
+   "at": "wine",
+   "id": "pop",
+   "gain": -11,
+   "offset": -0.26,
+   "t": 36.238
+  },
+  {
+   "at": "wine",
+   "id": "pop",
+   "gain": -13,
+   "offset": -0.12,
+   "t": 36.378
+  },
+  {
+   "at": "wine",
+   "id": "pop",
+   "gain": -12,
+   "offset": 0.02,
+   "t": 36.518
+  },
+  {
+   "at": "wine",
+   "id": "clink",
+   "gain": -8,
+   "offset": 0.8,
+   "t": 37.298
+  },
+  {
+   "at": "slow",
+   "id": "flap-run",
+   "gain": -11,
+   "offset": -0.5,
+   "t": 37.856
+  },
+  {
+   "at": "slow",
+   "id": "clack",
+   "gain": -12,
+   "offset": 0.05,
+   "t": 38.406
+  },
+  {
+   "at": "loop",
+   "id": "rumble",
+   "gain": -19,
+   "offset": -0.1,
+   "t": 38.95
+  },
+  {
+   "at": "spend",
+   "id": "flap-run",
+   "gain": -12,
+   "t": 42.106
+  }
+ ]
+}

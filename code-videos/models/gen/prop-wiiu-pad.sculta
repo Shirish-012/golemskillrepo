@@ -1,0 +1,5 @@
+# chunky glossy white tablet controller facing -Y (models/gaming.mjs)
+body = box(0.50, 0.064, 0.275, at=(0, 0, 0.138)) | bevel(all, 0.024, segs=3) | mat("body", color=(0.96,0.97,0.99)) | smooth(42)
+bezel = box(0.31, 0.012, 0.195, at=(0, -0.031, 0.138)) | bevel(all, 0.004, segs=2) | mat("bezel", color=(0.16,0.18,0.23))
+screen = box(0.285, 0.008, 0.168, at=(0, -0.035, 0.138)) | mat("screen", color=(0.35,0.78,0.96))
+button = union([cyl(0.020, 0.024, segs=20, axis=y, at=(-0.198, -0.036, 0.188)), cyl(0.020, 0.024, segs=20, axis=y, at=(0.198, -0.036, 0.188)), box(0.042, 0.014, 0.014, at=(-0.198, -0.034, 0.125)), box(0.014, 0.014, 0.042, at=(-0.198, -0.034, 0.125)), cyl(0.010, 0.014, segs=16, axis=y, at=(0.198, -0.034, 0.145)), cyl(0.010, 0.014, segs=16, axis=y, at=(0.198, -0.034, 0.105)), cyl(0.010, 0.014, segs=16, axis=y, at=(0.178, -0.034, 0.125)), cyl(0.010, 0.014, segs=16, axis=y, at=(0.218, -0.034, 0.125))]) | mat("button", color=(0.82,0.85,0.90))

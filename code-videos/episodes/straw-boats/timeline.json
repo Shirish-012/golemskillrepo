@@ -1,0 +1,1265 @@
+{
+ "version": 1,
+ "slug": "straw-boats",
+ "voice": "gemini:Sadachbia",
+ "duration": 45.53,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Legend says his enemy shot a *hundred thousand* arrows at him...",
+   "start": 0.15,
+   "end": 3.44,
+   "words": [
+    {
+     "w": "Legend",
+     "start": 0.15,
+     "end": 0.524
+    },
+    {
+     "w": "says",
+     "start": 0.524,
+     "end": 0.743
+    },
+    {
+     "w": "his",
+     "start": 0.743,
+     "end": 0.955
+    },
+    {
+     "w": "enemy",
+     "start": 0.955,
+     "end": 1.463,
+     "beat": "enemy"
+    },
+    {
+     "w": "shot",
+     "start": 1.463,
+     "end": 1.682
+    },
+    {
+     "w": "a",
+     "start": 1.682,
+     "end": 1.88
+    },
+    {
+     "w": "hundred",
+     "start": 1.88,
+     "end": 2.261,
+     "key": true,
+     "beat": "hundred"
+    },
+    {
+     "w": "thousand",
+     "start": 2.261,
+     "end": 2.649,
+     "key": true
+    },
+    {
+     "w": "arrows",
+     "start": 2.649,
+     "end": 3.023
+    },
+    {
+     "w": "at",
+     "start": 3.023,
+     "end": 3.228
+    },
+    {
+     "w": "him...",
+     "start": 3.228,
+     "end": 3.44
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "text": "He said *thank you.*",
+   "start": 3.76,
+   "end": 4.57,
+   "words": [
+    {
+     "w": "He",
+     "start": 3.76,
+     "end": 3.953
+    },
+    {
+     "w": "said",
+     "start": 3.953,
+     "end": 4.158
+    },
+    {
+     "w": "thank",
+     "start": 4.158,
+     "end": 4.371,
+     "key": true,
+     "beat": "thanks"
+    },
+    {
+     "w": "you.",
+     "start": 4.371,
+     "end": 4.57,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "text": "His jealous ally set a trap: a hundred thousand arrows, in *ten* days.",
+   "start": 4.87,
+   "end": 9.84,
+   "words": [
+    {
+     "w": "His",
+     "start": 4.87,
+     "end": 5.096
+    },
+    {
+     "w": "jealous",
+     "start": 5.096,
+     "end": 5.504,
+     "beat": "ally"
+    },
+    {
+     "w": "ally",
+     "start": 5.504,
+     "end": 5.889
+    },
+    {
+     "w": "set",
+     "start": 5.889,
+     "end": 6.115
+    },
+    {
+     "w": "a",
+     "start": 6.115,
+     "end": 6.326
+    },
+    {
+     "w": "trap:",
+     "start": 6.326,
+     "end": 6.56,
+     "beat": "trap"
+    },
+    {
+     "w": "a",
+     "start": 7.05,
+     "end": 7.28
+    },
+    {
+     "w": "hundred",
+     "start": 7.28,
+     "end": 7.723
+    },
+    {
+     "w": "thousand",
+     "start": 7.723,
+     "end": 8.175
+    },
+    {
+     "w": "arrows,",
+     "start": 8.175,
+     "end": 8.61
+    },
+    {
+     "w": "in",
+     "start": 8.86,
+     "end": 9.176
+    },
+    {
+     "w": "ten",
+     "start": 9.176,
+     "end": 9.502,
+     "key": true,
+     "beat": "ten"
+    },
+    {
+     "w": "days.",
+     "start": 9.502,
+     "end": 9.84
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "text": "Zhuge{Joogah} Liang{Lee-ahng} smiled. I'll need *three.*",
+   "start": 10.16,
+   "end": 12.79,
+   "words": [
+    {
+     "w": "Zhuge",
+     "start": 10.16,
+     "end": 10.461,
+     "beat": "smiled"
+    },
+    {
+     "w": "Liang",
+     "start": 10.461,
+     "end": 10.762
+    },
+    {
+     "w": "smiled.",
+     "start": 10.762,
+     "end": 11.26
+    },
+    {
+     "w": "I'll",
+     "start": 12.03,
+     "end": 12.275
+    },
+    {
+     "w": "need",
+     "start": 12.275,
+     "end": 12.528
+    },
+    {
+     "w": "three.",
+     "start": 12.528,
+     "end": 12.79,
+     "key": true,
+     "beat": "three"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "text": "And bet his *head* on it.",
+   "start": 13.11,
+   "end": 14.19,
+   "words": [
+    {
+     "w": "And",
+     "start": 13.11,
+     "end": 13.291
+    },
+    {
+     "w": "bet",
+     "start": 13.291,
+     "end": 13.472
+    },
+    {
+     "w": "his",
+     "start": 13.472,
+     "end": 13.653
+    },
+    {
+     "w": "head",
+     "start": 13.653,
+     "end": 13.84,
+     "key": true,
+     "beat": "head"
+    },
+    {
+     "w": "on",
+     "start": 13.84,
+     "end": 14.015
+    },
+    {
+     "w": "it.",
+     "start": 14.015,
+     "end": 14.19
+    }
+   ]
+  },
+  {
+   "id": "nothing",
+   "text": "Then, for two days... he did *nothing.*",
+   "start": 14.44,
+   "end": 16.92,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 14.44,
+     "end": 14.72
+    },
+    {
+     "w": "for",
+     "start": 14.93,
+     "end": 15.171
+    },
+    {
+     "w": "two",
+     "start": 15.171,
+     "end": 15.411,
+     "beat": "two"
+    },
+    {
+     "w": "days...",
+     "start": 15.411,
+     "end": 15.66
+    },
+    {
+     "w": "he",
+     "start": 16.27,
+     "end": 16.437
+    },
+    {
+     "w": "did",
+     "start": 16.437,
+     "end": 16.609
+    },
+    {
+     "w": "nothing.",
+     "start": 16.609,
+     "end": 16.92,
+     "key": true,
+     "beat": "nothing"
+    }
+   ]
+  },
+  {
+   "id": "fog",
+   "text": "On the third night, the fog he'd *predicted* rolled in.",
+   "start": 17.12,
+   "end": 19.99,
+   "words": [
+    {
+     "w": "On",
+     "start": 17.12,
+     "end": 17.337
+    },
+    {
+     "w": "the",
+     "start": 17.337,
+     "end": 17.561
+    },
+    {
+     "w": "third",
+     "start": 17.561,
+     "end": 17.801,
+     "beat": "third"
+    },
+    {
+     "w": "night,",
+     "start": 17.801,
+     "end": 18.04
+    },
+    {
+     "w": "the",
+     "start": 18.29,
+     "end": 18.496
+    },
+    {
+     "w": "fog",
+     "start": 18.496,
+     "end": 18.701,
+     "beat": "fog"
+    },
+    {
+     "w": "he'd",
+     "start": 18.701,
+     "end": 18.907
+    },
+    {
+     "w": "predicted",
+     "start": 18.907,
+     "end": 19.428,
+     "key": true
+    },
+    {
+     "w": "rolled",
+     "start": 19.428,
+     "end": 19.791
+    },
+    {
+     "w": "in.",
+     "start": 19.791,
+     "end": 19.99
+    }
+   ]
+  },
+  {
+   "id": "boats",
+   "text": "He led twenty boats, lined with *straw*, at the enemy camp... drums pounding.",
+   "start": 20.31,
+   "end": 24.41,
+   "words": [
+    {
+     "w": "He",
+     "start": 20.31,
+     "end": 20.512
+    },
+    {
+     "w": "led",
+     "start": 20.512,
+     "end": 20.72
+    },
+    {
+     "w": "twenty",
+     "start": 20.72,
+     "end": 21.088,
+     "beat": "twenty"
+    },
+    {
+     "w": "boats,",
+     "start": 21.088,
+     "end": 21.311
+    },
+    {
+     "w": "lined",
+     "start": 21.311,
+     "end": 21.672
+    },
+    {
+     "w": "with",
+     "start": 21.672,
+     "end": 21.888
+    },
+    {
+     "w": "straw,",
+     "start": 21.888,
+     "end": 22.11,
+     "key": true,
+     "beat": "straw"
+    },
+    {
+     "w": "at",
+     "start": 23.51,
+     "end": 23.615
+    },
+    {
+     "w": "the",
+     "start": 23.615,
+     "end": 23.723
+    },
+    {
+     "w": "enemy",
+     "start": 23.723,
+     "end": 23.983
+    },
+    {
+     "w": "camp...",
+     "start": 23.983,
+     "end": 24.096
+    },
+    {
+     "w": "drums",
+     "start": 24.096,
+     "end": 24.211,
+     "beat": "drums"
+    },
+    {
+     "w": "pounding.",
+     "start": 24.211,
+     "end": 24.41
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "text": "Fearing an ambush, the enemy fired blindly at the *noise.*",
+   "start": 24.73,
+   "end": 27.57,
+   "words": [
+    {
+     "w": "Fearing",
+     "start": 24.73,
+     "end": 25.087
+    },
+    {
+     "w": "an",
+     "start": 25.087,
+     "end": 25.279
+    },
+    {
+     "w": "ambush,",
+     "start": 25.279,
+     "end": 25.63,
+     "beat": "ambush"
+    },
+    {
+     "w": "the",
+     "start": 25.72,
+     "end": 25.906
+    },
+    {
+     "w": "enemy",
+     "start": 25.906,
+     "end": 26.351
+    },
+    {
+     "w": "fired",
+     "start": 26.351,
+     "end": 26.673,
+     "beat": "fired"
+    },
+    {
+     "w": "blindly",
+     "start": 26.673,
+     "end": 27.007
+    },
+    {
+     "w": "at",
+     "start": 27.007,
+     "end": 27.186
+    },
+    {
+     "w": "the",
+     "start": 27.186,
+     "end": 27.372
+    },
+    {
+     "w": "noise.",
+     "start": 27.372,
+     "end": 27.57,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "stick",
+   "text": "Arrow after arrow... stuck in the *straw.*",
+   "start": 27.89,
+   "end": 30.34,
+   "words": [
+    {
+     "w": "Arrow",
+     "start": 27.89,
+     "end": 28.29,
+     "beat": "arrow"
+    },
+    {
+     "w": "after",
+     "start": 28.29,
+     "end": 28.69
+    },
+    {
+     "w": "arrow...",
+     "start": 28.69,
+     "end": 29.09
+    },
+    {
+     "w": "stuck",
+     "start": 29.35,
+     "end": 29.608,
+     "beat": "stuck"
+    },
+    {
+     "w": "in",
+     "start": 29.608,
+     "end": 29.841
+    },
+    {
+     "w": "the",
+     "start": 29.841,
+     "end": 30.082
+    },
+    {
+     "w": "straw.",
+     "start": 30.082,
+     "end": 30.34,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "text": "When one side was full, he *turned the boats around.*",
+   "start": 30.66,
+   "end": 32.87,
+   "words": [
+    {
+     "w": "When",
+     "start": 30.66,
+     "end": 30.848
+    },
+    {
+     "w": "one",
+     "start": 30.848,
+     "end": 31.031
+    },
+    {
+     "w": "side",
+     "start": 31.031,
+     "end": 31.219
+    },
+    {
+     "w": "was",
+     "start": 31.219,
+     "end": 31.402
+    },
+    {
+     "w": "full,",
+     "start": 31.402,
+     "end": 31.59,
+     "beat": "full"
+    },
+    {
+     "w": "he",
+     "start": 31.86,
+     "end": 32.009
+    },
+    {
+     "w": "turned",
+     "start": 32.009,
+     "end": 32.28,
+     "key": true,
+     "beat": "turned"
+    },
+    {
+     "w": "the",
+     "start": 32.28,
+     "end": 32.434
+    },
+    {
+     "w": "boats",
+     "start": 32.434,
+     "end": 32.598
+    },
+    {
+     "w": "around.",
+     "start": 32.598,
+     "end": 32.87,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "dawn",
+   "text": "By sunrise, he had over a *hundred thousand* arrows.",
+   "start": 33.07,
+   "end": 35.85,
+   "words": [
+    {
+     "w": "By",
+     "start": 33.07,
+     "end": 33.294
+    },
+    {
+     "w": "sunrise,",
+     "start": 33.294,
+     "end": 33.71,
+     "beat": "sunrise"
+    },
+    {
+     "w": "he",
+     "start": 33.92,
+     "end": 34.107
+    },
+    {
+     "w": "had",
+     "start": 34.107,
+     "end": 34.3
+    },
+    {
+     "w": "over",
+     "start": 34.3,
+     "end": 34.628
+    },
+    {
+     "w": "a",
+     "start": 34.628,
+     "end": 34.808
+    },
+    {
+     "w": "hundred",
+     "start": 34.808,
+     "end": 35.155,
+     "key": true,
+     "beat": "hundred2"
+    },
+    {
+     "w": "thousand",
+     "start": 35.155,
+     "end": 35.509,
+     "key": true
+    },
+    {
+     "w": "arrows.",
+     "start": 35.509,
+     "end": 35.85
+    }
+   ]
+  },
+  {
+   "id": "shout",
+   "text": "His men shouted: *thanks for the arrows!*",
+   "start": 36.17,
+   "end": 38.04,
+   "words": [
+    {
+     "w": "His",
+     "start": 36.17,
+     "end": 36.346
+    },
+    {
+     "w": "men",
+     "start": 36.346,
+     "end": 36.523
+    },
+    {
+     "w": "shouted:",
+     "start": 36.523,
+     "end": 36.84,
+     "beat": "shouted"
+    },
+    {
+     "w": "thanks",
+     "start": 37.13,
+     "end": 37.336,
+     "key": true,
+     "beat": "thanks2"
+    },
+    {
+     "w": "for",
+     "start": 37.336,
+     "end": 37.523
+    },
+    {
+     "w": "the",
+     "start": 37.523,
+     "end": 37.71
+    },
+    {
+     "w": "arrows!",
+     "start": 37.71,
+     "end": 38.04,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "text": "All it cost was fog, nerve, and *straw.*",
+   "start": 38.34,
+   "end": 41.73,
+   "words": [
+    {
+     "w": "All",
+     "start": 38.34,
+     "end": 38.656
+    },
+    {
+     "w": "it",
+     "start": 38.656,
+     "end": 38.961
+    },
+    {
+     "w": "cost",
+     "start": 38.961,
+     "end": 39.288
+    },
+    {
+     "w": "was",
+     "start": 39.288,
+     "end": 39.604
+    },
+    {
+     "w": "fog,",
+     "start": 39.604,
+     "end": 39.92,
+     "beat": "fog2"
+    },
+    {
+     "w": "nerve,",
+     "start": 40.37,
+     "end": 40.82,
+     "beat": "nerve"
+    },
+    {
+     "w": "and",
+     "start": 41.13,
+     "end": 41.42
+    },
+    {
+     "w": "straw.",
+     "start": 41.42,
+     "end": 41.73,
+     "key": true,
+     "beat": "straw3"
+    }
+   ]
+  },
+  {
+   "id": "moral",
+   "text": "The best weapon is the one your enemy *hands you.*",
+   "start": 41.98,
+   "end": 44.28,
+   "words": [
+    {
+     "w": "The",
+     "start": 41.98,
+     "end": 42.167
+    },
+    {
+     "w": "best",
+     "start": 42.167,
+     "end": 42.361
+    },
+    {
+     "w": "weapon",
+     "start": 42.361,
+     "end": 42.692,
+     "beat": "weapon"
+    },
+    {
+     "w": "is",
+     "start": 42.692,
+     "end": 42.874
+    },
+    {
+     "w": "the",
+     "start": 42.874,
+     "end": 43.061
+    },
+    {
+     "w": "one",
+     "start": 43.061,
+     "end": 43.249
+    },
+    {
+     "w": "your",
+     "start": 43.249,
+     "end": 43.442
+    },
+    {
+     "w": "enemy",
+     "start": 43.442,
+     "end": 43.892
+    },
+    {
+     "w": "hands",
+     "start": 43.892,
+     "end": 44.092,
+     "key": true,
+     "beat": "hands"
+    },
+    {
+     "w": "you.",
+     "start": 44.092,
+     "end": 44.28,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "So when...",
+   "start": 44.43,
+   "end": 44.96,
+   "words": [
+    {
+     "w": "So",
+     "start": 44.43,
+     "end": 44.686
+    },
+    {
+     "w": "when...",
+     "start": 44.686,
+     "end": 44.96,
+     "beat": "when"
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "enemy": 0.955,
+  "hundred": 1.88,
+  "thanks": 4.158,
+  "ally": 5.096,
+  "trap": 6.326,
+  "ten": 9.176,
+  "smiled": 10.16,
+  "three": 12.528,
+  "head": 13.653,
+  "two": 15.171,
+  "nothing": 16.609,
+  "third": 17.561,
+  "fog": 18.496,
+  "twenty": 20.72,
+  "straw": 21.888,
+  "drums": 24.096,
+  "ambush": 25.279,
+  "fired": 26.351,
+  "arrow": 27.89,
+  "stuck": 29.35,
+  "full": 31.402,
+  "turned": 32.009,
+  "sunrise": 33.294,
+  "hundred2": 34.808,
+  "shouted": 36.523,
+  "thanks2": 37.13,
+  "fog2": 39.604,
+  "nerve": 40.37,
+  "straw3": 41.42,
+  "weapon": 42.361,
+  "hands": 43.892,
+  "when": 44.686,
+  "hook": 0.15,
+  "boats": 20.31,
+  "fire": 24.73,
+  "stick": 27.89,
+  "turn": 30.66,
+  "dawn": 33.07,
+  "shout": 36.17,
+  "cost": 38.34,
+  "moral": 41.98,
+  "loop": 44.43
+ },
+ "sfx": [
+  {
+   "at": 0,
+   "id": "volley",
+   "gain": -15,
+   "t": 0
+  },
+  {
+   "at": 0,
+   "id": "lap",
+   "gain": -27,
+   "t": 0
+  },
+  {
+   "at": 0.1,
+   "id": "thunk",
+   "gain": -12,
+   "t": 0.1
+  },
+  {
+   "at": 0.48,
+   "id": "thunk",
+   "gain": -13,
+   "t": 0.48
+  },
+  {
+   "at": 0.84,
+   "id": "thunk",
+   "gain": -12,
+   "t": 0.84
+  },
+  {
+   "at": 1.28,
+   "id": "thunk",
+   "gain": -11,
+   "t": 1.28
+  },
+  {
+   "at": 1.6,
+   "id": "thunk",
+   "gain": -13,
+   "t": 1.6
+  },
+  {
+   "at": 1.97,
+   "id": "thunk",
+   "gain": -12,
+   "t": 1.97
+  },
+  {
+   "at": 2.38,
+   "id": "thunk",
+   "gain": -12,
+   "t": 2.38
+  },
+  {
+   "at": 2.7,
+   "id": "thunk",
+   "gain": -13,
+   "t": 2.7
+  },
+  {
+   "at": "enemy",
+   "id": "flap-run",
+   "gain": -17,
+   "t": 0.955
+  },
+  {
+   "at": 1,
+   "id": "flap-run",
+   "gain": -17,
+   "t": 1
+  },
+  {
+   "at": 3.1,
+   "id": "thunk",
+   "gain": -9,
+   "t": 3.1
+  },
+  {
+   "at": 3.4,
+   "id": "thunk",
+   "gain": -9,
+   "t": 3.4
+  },
+  {
+   "at": 3.72,
+   "id": "thunk",
+   "gain": -9,
+   "t": 3.72
+  },
+  {
+   "at": 3.98,
+   "id": "thunk",
+   "gain": -9,
+   "t": 3.98
+  },
+  {
+   "at": "thanks",
+   "id": "clink",
+   "gain": -13,
+   "offset": 0.06,
+   "t": 4.218
+  },
+  {
+   "at": 4.2,
+   "id": "whoosh-soft",
+   "gain": -13,
+   "t": 4.2
+  },
+  {
+   "at": "ally",
+   "id": "pop",
+   "gain": -13,
+   "t": 5.096
+  },
+  {
+   "at": "trap",
+   "id": "paper",
+   "gain": -11,
+   "t": 6.326
+  },
+  {
+   "at": 6.31,
+   "id": "flap-run",
+   "gain": -15,
+   "t": 6.31
+  },
+  {
+   "at": "ten",
+   "id": "flap-run",
+   "gain": -14,
+   "t": 9.176
+  },
+  {
+   "at": 8.69,
+   "id": "pop",
+   "gain": -13,
+   "t": 8.69
+  },
+  {
+   "at": "three",
+   "id": "flap-run",
+   "gain": -13,
+   "t": 12.528
+  },
+  {
+   "at": "head",
+   "id": "stamp",
+   "gain": -8,
+   "offset": -0.01,
+   "t": 13.643
+  },
+  {
+   "at": "head",
+   "id": "gong",
+   "gain": -13,
+   "offset": 0.02,
+   "t": 13.673
+  },
+  {
+   "at": 12.5,
+   "id": "tick-tock",
+   "gain": -16,
+   "t": 12.5
+  },
+  {
+   "at": "two",
+   "id": "flap-run",
+   "gain": -14,
+   "t": 15.171
+  },
+  {
+   "at": "third",
+   "id": "flap-run",
+   "gain": -14,
+   "t": 17.561
+  },
+  {
+   "at": "fog",
+   "id": "wind",
+   "gain": -12,
+   "offset": -0.12,
+   "t": 18.376
+  },
+  {
+   "at": 17.7,
+   "id": "lap",
+   "gain": -26,
+   "t": 17.7
+  },
+  {
+   "at": 19.27,
+   "id": "drums",
+   "gain": -17,
+   "t": 19.27
+  },
+  {
+   "at": "drums",
+   "id": "drums",
+   "gain": -9,
+   "t": 24.096
+  },
+  {
+   "at": 22.34,
+   "id": "pop",
+   "gain": -13,
+   "t": 22.34
+  },
+  {
+   "at": "ambush",
+   "id": "whoosh-soft",
+   "gain": -14,
+   "t": 25.279
+  },
+  {
+   "at": "fired",
+   "id": "volley",
+   "gain": -7,
+   "offset": -0.05,
+   "t": 26.301
+  },
+  {
+   "at": "fired",
+   "id": "volley",
+   "gain": -11,
+   "offset": 0.5,
+   "t": 26.851
+  },
+  {
+   "at": "fired",
+   "id": "volley",
+   "gain": -13,
+   "offset": 1.07,
+   "t": 27.421
+  },
+  {
+   "at": "arrow",
+   "id": "thunk",
+   "gain": -11,
+   "t": 27.89
+  },
+  {
+   "at": 26.25,
+   "id": "thunk",
+   "gain": -12,
+   "t": 26.25
+  },
+  {
+   "at": 26.6,
+   "id": "thunk",
+   "gain": -12,
+   "t": 26.6
+  },
+  {
+   "at": "stuck",
+   "id": "thunk",
+   "gain": -5,
+   "offset": 0.02,
+   "t": 29.37
+  },
+  {
+   "at": 25.85,
+   "id": "flap-run",
+   "gain": -18,
+   "t": 25.85
+  },
+  {
+   "at": 26.95,
+   "id": "flap-run",
+   "gain": -18,
+   "t": 26.95
+  },
+  {
+   "at": "full",
+   "id": "creak",
+   "gain": -12,
+   "t": 31.402
+  },
+  {
+   "at": "turned",
+   "id": "whoosh-soft",
+   "gain": -10,
+   "t": 32.009
+  },
+  {
+   "at": "turned",
+   "id": "creak",
+   "gain": -12,
+   "offset": 0.12,
+   "t": 32.129
+  },
+  {
+   "at": "sunrise",
+   "id": "riser",
+   "gain": -17,
+   "offset": -1.1,
+   "t": 32.194
+  },
+  {
+   "at": "sunrise",
+   "id": "chime",
+   "gain": -12,
+   "t": 33.294
+  },
+  {
+   "at": "hundred2",
+   "id": "flap-run",
+   "gain": -12,
+   "t": 34.808
+  },
+  {
+   "at": "shouted",
+   "id": "drum",
+   "gain": -12,
+   "t": 36.523
+  },
+  {
+   "at": "thanks2",
+   "id": "flap-run",
+   "gain": -15,
+   "t": 37.13
+  },
+  {
+   "at": "fog2",
+   "id": "pop",
+   "gain": -12,
+   "t": 39.604
+  },
+  {
+   "at": "nerve",
+   "id": "pop",
+   "gain": -12,
+   "t": 40.37
+  },
+  {
+   "at": "straw3",
+   "id": "pop",
+   "gain": -12,
+   "t": 41.42
+  },
+  {
+   "at": "hands",
+   "id": "whoosh-soft",
+   "gain": -13,
+   "offset": -0.1,
+   "t": 43.792
+  },
+  {
+   "at": 41.66,
+   "id": "volley",
+   "gain": -14,
+   "t": 41.66
+  },
+  {
+   "at": 42.45,
+   "id": "thunk",
+   "gain": -13,
+   "t": 42.45
+  },
+  {
+   "at": 42.8,
+   "id": "thunk",
+   "gain": -14,
+   "t": 42.8
+  }
+ ]
+}

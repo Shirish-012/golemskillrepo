@@ -1,0 +1,16 @@
+{
+  "extends": "@motion-canvas/2d/tsconfig.project.json",
+  "compilerOptions": {
+    "paths": {
+      "@kit/*": [
+        "./src/kit/*"
+      ]
+    },
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "src",
+    "episodes"
+  ]
+}

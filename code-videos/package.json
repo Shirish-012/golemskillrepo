@@ -1,0 +1,29 @@
+{
+  "name": "code-videos",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "models": "node tools/models.mjs"
+  },
+  "devDependencies": {
+    "@lezer/javascript": "^1.5.8",
+    "@lezer/python": "^1.1.22",
+    "@motion-canvas/2d": "^3.17.2",
+    "@motion-canvas/core": "^3.17.2",
+    "@motion-canvas/ffmpeg": "^3.17.2",
+    "@motion-canvas/ui": "^3.17.2",
+    "@motion-canvas/vite-plugin": "^3.17.2",
+    "@types/three": "^0.187.0",
+    "sculta-3d": "0.4.7",
+    "three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  },
+  "allowScripts": {
+    "@ffmpeg-installer/darwin-arm64@4.1.5": true,
+    "@ffprobe-installer/darwin-arm64@5.0.1": true,
+    "esbuild@0.21.5": true
+  }
+}

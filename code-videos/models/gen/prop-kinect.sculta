@@ -1,0 +1,5 @@
+# glossy black horizontal depth camera bar resting on z=0 (models/gaming.mjs)
+body = union([box(0.18, 0.12, 0.022, at=(0, 0, 0.011)) | bevel(all, 0.006, segs=2), cyl(0.028, 0.072, segs=20, at=(0, 0.012, 0.052)), box(0.54, 0.095, 0.086, at=(0, 0, 0.118)) | bevel(all, 0.018, segs=3)]) | mat("body", color=(0.12,0.13,0.17)) | smooth(40)
+trim = box(0.52, 0.012, 0.062, at=(0, -0.046, 0.118)) | bevel(all, 0.004, segs=2) | mat("trim", color=(0.20,0.23,0.29))
+lens = union([cyl(0.022, 0.014, segs=22, axis=y, at=(-0.155, -0.048, 0.118)), cyl(0.020, 0.014, segs=22, axis=y, at=(0.0, -0.048, 0.118)), cyl(0.020, 0.014, segs=22, axis=y, at=(0.095, -0.048, 0.118))]) | mat("lens", color=(0.06,0.08,0.14))
+led = cyl(0.008, 0.014, segs=14, axis=y, at=(-0.085, -0.048, 0.118)) | mat("led", color=(0.30,0.94,0.40))

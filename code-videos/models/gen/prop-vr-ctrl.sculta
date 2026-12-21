@@ -1,0 +1,5 @@
+# ergonomic white VR motion controller with tracking halo ring (models/gaming.mjs)
+body = union([cyl(0.030, 0.175, segs=24, at=(0, 0.015, 0.088), rot=(18, 0, 0)), torus(0.082, 0.013, segs=36, rings=12) | rot(36, 0, 0) | move(0, -0.028, 0.185)]) | mat("body", color=(0.95,0.96,0.98)) | smooth(45)
+face = cyl(0.044, 0.024, segs=24, at=(0, -0.015, 0.165), rot=(22, 0, 0)) | mat("face", color=(0.14,0.16,0.21)) | smooth(35)
+button = union([cyl(0.013, 0.020, segs=16, at=(-0.014, -0.018, 0.180), rot=(22, 0, 0)), cyl(0.008, 0.014, segs=14, at=(0.015, -0.012, 0.178), rot=(22, 0, 0)), cyl(0.008, 0.014, segs=14, at=(0.010, -0.028, 0.182), rot=(22, 0, 0))]) | mat("button", color=(0.28,0.32,0.40))
+led = cyl(0.005, 0.012, segs=12, at=(0, 0.006, 0.176), rot=(22, 0, 0)) | mat("led", color=(0.35,0.88,0.98))

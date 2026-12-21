@@ -1,0 +1,4 @@
+# black motion wand with glowing orb on top (models/gaming.mjs)
+body = revolve([(0,0),(0.024,0),(0.032,0.03),(0.027,0.14),(0.034,0.24),(0.031,0.3),(0,0.3)], segs=32) | mat("body", color=(0.14,0.15,0.20)) | smooth(45)
+button = cyl(0.014, 0.016, segs=18, axis=y, at=(0, -0.031, 0.235)) | mat("button", color=(0.45,0.48,0.56))
+orb = sphere(0.058, segs=28, rings=18, at=(0, 0, 0.345)) | mat("orb", color=(1.0,0.32,0.72)) | smooth(50)

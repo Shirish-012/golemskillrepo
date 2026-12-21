@@ -1,0 +1,5 @@
+# slim white fitness balance board resting on z=0 (models/gaming.mjs)
+body = box(0.84, 0.50, 0.062, at=(0, 0, 0.048)) | bevel(all, 0.018, segs=3) | mat("body", color=(0.96,0.97,0.99)) | smooth(40)
+pad = union([box(0.32, 0.36, 0.008, at=(-0.21, 0, 0.080)) | bevel(all, 0.003, segs=2), box(0.32, 0.36, 0.008, at=(0.21, 0, 0.080)) | bevel(all, 0.003, segs=2)]) | mat("pad", color=(0.86,0.89,0.93))
+foot = union([cyl(0.048, 0.024, segs=18, at=(-0.32, -0.17, 0.012)), cyl(0.048, 0.024, segs=18, at=(0.32, -0.17, 0.012)), cyl(0.048, 0.024, segs=18, at=(-0.32, 0.17, 0.012)), cyl(0.048, 0.024, segs=18, at=(0.32, 0.17, 0.012))]) | mat("foot", color=(0.36,0.40,0.46))
+led = box(0.065, 0.012, 0.016, at=(0, -0.251, 0.048)) | mat("led", color=(0.30,0.88,0.98))

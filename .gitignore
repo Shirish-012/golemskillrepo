@@ -1,0 +1,5 @@
+.DS_Store
+code-videos/node_modules/
+code-videos/output/
+code-videos/backups/
+code-videos/episodes/*/script.json

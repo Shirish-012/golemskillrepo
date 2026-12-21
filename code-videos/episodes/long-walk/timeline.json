@@ -1,0 +1,1270 @@
+{
+ "version": 1,
+ "slug": "long-walk",
+ "voice": "gemini:Sadachbia",
+ "duration": 43.74,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "An airport made its passengers walk *six times farther*...",
+   "start": 0.15,
+   "end": 3.41,
+   "words": [
+    {
+     "w": "An",
+     "start": 0.15,
+     "end": 0.394
+    },
+    {
+     "w": "airport",
+     "start": 0.394,
+     "end": 0.847
+    },
+    {
+     "w": "made",
+     "start": 0.847,
+     "end": 1.108
+    },
+    {
+     "w": "its",
+     "start": 1.108,
+     "end": 1.36
+    },
+    {
+     "w": "passengers",
+     "start": 1.36,
+     "end": 2.007
+    },
+    {
+     "w": "walk",
+     "start": 2.007,
+     "end": 2.267
+    },
+    {
+     "w": "six",
+     "start": 2.267,
+     "end": 2.519,
+     "key": true,
+     "beat": "six"
+    },
+    {
+     "w": "times",
+     "start": 2.519,
+     "end": 2.956
+    },
+    {
+     "w": "farther...",
+     "start": 2.956,
+     "end": 3.41,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "vanish",
+   "text": "and the complaints almost *vanished.*",
+   "start": 3.73,
+   "end": 5.9,
+   "words": [
+    {
+     "w": "and",
+     "start": 3.73,
+     "end": 3.996
+    },
+    {
+     "w": "the",
+     "start": 3.996,
+     "end": 4.261
+    },
+    {
+     "w": "complaints",
+     "start": 4.261,
+     "end": 4.766
+    },
+    {
+     "w": "almost",
+     "start": 4.766,
+     "end": 5.236
+    },
+    {
+     "w": "vanished.",
+     "start": 5.236,
+     "end": 5.9,
+     "key": true,
+     "beat": "vanished"
+    }
+   ]
+  },
+  {
+   "id": "houston",
+   "text": "In Houston, people kept complaining about the wait for their *bags.*",
+   "start": 6.2,
+   "end": 9.15,
+   "words": [
+    {
+     "w": "In",
+     "start": 6.2,
+     "end": 6.224
+    },
+    {
+     "w": "Houston,",
+     "start": 6.224,
+     "end": 6.27,
+     "beat": "houston"
+    },
+    {
+     "w": "people",
+     "start": 6.36,
+     "end": 6.762
+    },
+    {
+     "w": "kept",
+     "start": 6.762,
+     "end": 6.997
+    },
+    {
+     "w": "complaining",
+     "start": 6.997,
+     "end": 7.588,
+     "beat": "complaining"
+    },
+    {
+     "w": "about",
+     "start": 7.588,
+     "end": 7.982
+    },
+    {
+     "w": "the",
+     "start": 7.982,
+     "end": 8.21
+    },
+    {
+     "w": "wait",
+     "start": 8.21,
+     "end": 8.445
+    },
+    {
+     "w": "for",
+     "start": 8.445,
+     "end": 8.672
+    },
+    {
+     "w": "their",
+     "start": 8.672,
+     "end": 8.915
+    },
+    {
+     "w": "bags.",
+     "start": 8.915,
+     "end": 9.15,
+     "key": true,
+     "beat": "bags"
+    }
+   ]
+  },
+  {
+   "id": "hire",
+   "text": "So the airport hired more *baggage handlers.*",
+   "start": 9.47,
+   "end": 11.68,
+   "words": [
+    {
+     "w": "So",
+     "start": 9.47,
+     "end": 9.68
+    },
+    {
+     "w": "the",
+     "start": 9.68,
+     "end": 9.898
+    },
+    {
+     "w": "airport",
+     "start": 9.898,
+     "end": 10.289
+    },
+    {
+     "w": "hired",
+     "start": 10.289,
+     "end": 10.666,
+     "beat": "hired"
+    },
+    {
+     "w": "more",
+     "start": 10.666,
+     "end": 10.89
+    },
+    {
+     "w": "baggage",
+     "start": 10.89,
+     "end": 11.281,
+     "key": true,
+     "beat": "handlers"
+    },
+    {
+     "w": "handlers.",
+     "start": 11.281,
+     "end": 11.68,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "eight",
+   "text": "The wait fell to *eight minutes.* Right on target.",
+   "start": 12,
+   "end": 14.43,
+   "words": [
+    {
+     "w": "The",
+     "start": 12,
+     "end": 12.209
+    },
+    {
+     "w": "wait",
+     "start": 12.209,
+     "end": 12.425
+    },
+    {
+     "w": "fell",
+     "start": 12.425,
+     "end": 12.64
+    },
+    {
+     "w": "to",
+     "start": 12.64,
+     "end": 12.842
+    },
+    {
+     "w": "eight",
+     "start": 12.842,
+     "end": 13.065,
+     "key": true,
+     "beat": "eight"
+    },
+    {
+     "w": "minutes.",
+     "start": 13.065,
+     "end": 13.58,
+     "key": true
+    },
+    {
+     "w": "Right",
+     "start": 13.79,
+     "end": 13.97,
+     "beat": "target"
+    },
+    {
+     "w": "on",
+     "start": 13.97,
+     "end": 14.132
+    },
+    {
+     "w": "target.",
+     "start": 14.132,
+     "end": 14.43
+    }
+   ]
+  },
+  {
+   "id": "kept",
+   "text": "But the complaints *kept coming.*",
+   "start": 14.75,
+   "end": 16.31,
+   "words": [
+    {
+     "w": "But",
+     "start": 14.75,
+     "end": 14.983
+    },
+    {
+     "w": "the",
+     "start": 14.983,
+     "end": 15.216
+    },
+    {
+     "w": "complaints",
+     "start": 15.216,
+     "end": 15.658
+    },
+    {
+     "w": "kept",
+     "start": 15.658,
+     "end": 15.899,
+     "key": true,
+     "beat": "kept"
+    },
+    {
+     "w": "coming.",
+     "start": 15.899,
+     "end": 16.31,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "timed",
+   "text": "So they *timed* the whole trip.",
+   "start": 16.56,
+   "end": 18.1,
+   "words": [
+    {
+     "w": "So",
+     "start": 16.56,
+     "end": 16.758
+    },
+    {
+     "w": "they",
+     "start": 16.758,
+     "end": 16.971
+    },
+    {
+     "w": "timed",
+     "start": 16.971,
+     "end": 17.327,
+     "key": true,
+     "beat": "timed"
+    },
+    {
+     "w": "the",
+     "start": 17.327,
+     "end": 17.532
+    },
+    {
+     "w": "whole",
+     "start": 17.532,
+     "end": 17.888,
+     "beat": "trip"
+    },
+    {
+     "w": "trip.",
+     "start": 17.888,
+     "end": 18.1
+    }
+   ]
+  },
+  {
+   "id": "walk1",
+   "text": "The walk from the gate took *one minute.*",
+   "start": 18.42,
+   "end": 20.23,
+   "words": [
+    {
+     "w": "The",
+     "start": 18.42,
+     "end": 18.623
+    },
+    {
+     "w": "walk",
+     "start": 18.623,
+     "end": 18.834
+    },
+    {
+     "w": "from",
+     "start": 18.834,
+     "end": 19.044
+    },
+    {
+     "w": "the",
+     "start": 19.044,
+     "end": 19.247
+    },
+    {
+     "w": "gate",
+     "start": 19.247,
+     "end": 19.457
+    },
+    {
+     "w": "took",
+     "start": 19.457,
+     "end": 19.667
+    },
+    {
+     "w": "one",
+     "start": 19.667,
+     "end": 19.871,
+     "key": true,
+     "beat": "one"
+    },
+    {
+     "w": "minute.",
+     "start": 19.871,
+     "end": 20.23,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "stand7",
+   "text": "Then everyone stood at the carousel... for *seven.*",
+   "start": 20.55,
+   "end": 23.08,
+   "words": [
+    {
+     "w": "Then",
+     "start": 20.55,
+     "end": 20.721
+    },
+    {
+     "w": "everyone",
+     "start": 20.721,
+     "end": 21.135
+    },
+    {
+     "w": "stood",
+     "start": 21.135,
+     "end": 21.311,
+     "beat": "stood"
+    },
+    {
+     "w": "at",
+     "start": 21.311,
+     "end": 21.471
+    },
+    {
+     "w": "the",
+     "start": 21.471,
+     "end": 21.636
+    },
+    {
+     "w": "carousel...",
+     "start": 21.636,
+     "end": 22.05
+    },
+    {
+     "w": "for",
+     "start": 22.31,
+     "end": 22.592
+    },
+    {
+     "w": "seven.",
+     "start": 22.592,
+     "end": 23.08,
+     "key": true,
+     "beat": "seven"
+    }
+   ]
+  },
+  {
+   "id": "pct",
+   "text": "*Eighty-eight percent* of the trip... was *standing still.*",
+   "start": 23.4,
+   "end": 26,
+   "words": [
+    {
+     "w": "Eighty-eight",
+     "start": 23.4,
+     "end": 23.768,
+     "key": true,
+     "beat": "eighty"
+    },
+    {
+     "w": "percent",
+     "start": 23.768,
+     "end": 24.11,
+     "key": true
+    },
+    {
+     "w": "of",
+     "start": 24.11,
+     "end": 24.293
+    },
+    {
+     "w": "the",
+     "start": 24.293,
+     "end": 24.484
+    },
+    {
+     "w": "trip...",
+     "start": 24.484,
+     "end": 24.68
+    },
+    {
+     "w": "was",
+     "start": 24.88,
+     "end": 25.167
+    },
+    {
+     "w": "standing",
+     "start": 25.167,
+     "end": 25.694,
+     "key": true,
+     "beat": "still"
+    },
+    {
+     "w": "still.",
+     "start": 25.694,
+     "end": 26,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "So the airport did something *strange.*",
+   "start": 26.3,
+   "end": 28.36,
+   "words": [
+    {
+     "w": "So",
+     "start": 26.3,
+     "end": 26.536
+    },
+    {
+     "w": "the",
+     "start": 26.536,
+     "end": 26.78
+    },
+    {
+     "w": "airport",
+     "start": 26.78,
+     "end": 27.22
+    },
+    {
+     "w": "did",
+     "start": 27.22,
+     "end": 27.464
+    },
+    {
+     "w": "something",
+     "start": 27.464,
+     "end": 28.083
+    },
+    {
+     "w": "strange.",
+     "start": 28.083,
+     "end": 28.36,
+     "key": true,
+     "beat": "strange"
+    }
+   ]
+  },
+  {
+   "id": "far",
+   "text": "It parked arrivals at *far-off gates*... and sent the bags to the *farthest carousel.*",
+   "start": 28.68,
+   "end": 32.87,
+   "words": [
+    {
+     "w": "It",
+     "start": 28.68,
+     "end": 28.778
+    },
+    {
+     "w": "parked",
+     "start": 28.778,
+     "end": 28.956
+    },
+    {
+     "w": "arrivals",
+     "start": 28.956,
+     "end": 29.209
+    },
+    {
+     "w": "at",
+     "start": 29.209,
+     "end": 29.306
+    },
+    {
+     "w": "far-off",
+     "start": 29.306,
+     "end": 29.485,
+     "key": true,
+     "beat": "far"
+    },
+    {
+     "w": "gates...",
+     "start": 29.485,
+     "end": 29.66,
+     "key": true
+    },
+    {
+     "w": "and",
+     "start": 29.92,
+     "end": 30.205
+    },
+    {
+     "w": "sent",
+     "start": 30.205,
+     "end": 30.499
+    },
+    {
+     "w": "the",
+     "start": 30.499,
+     "end": 30.783
+    },
+    {
+     "w": "bags",
+     "start": 30.783,
+     "end": 31.077
+    },
+    {
+     "w": "to",
+     "start": 31.077,
+     "end": 31.352
+    },
+    {
+     "w": "the",
+     "start": 31.352,
+     "end": 31.637
+    },
+    {
+     "w": "farthest",
+     "start": 31.637,
+     "end": 32.159,
+     "key": true,
+     "beat": "farthest"
+    },
+    {
+     "w": "carousel.",
+     "start": 32.159,
+     "end": 32.87,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "six",
+   "text": "Now the walk took *six times longer.*",
+   "start": 33.19,
+   "end": 35.24,
+   "words": [
+    {
+     "w": "Now",
+     "start": 33.19,
+     "end": 33.429
+    },
+    {
+     "w": "the",
+     "start": 33.429,
+     "end": 33.669
+    },
+    {
+     "w": "walk",
+     "start": 33.669,
+     "end": 33.916
+    },
+    {
+     "w": "took",
+     "start": 33.916,
+     "end": 34.163
+    },
+    {
+     "w": "six",
+     "start": 34.163,
+     "end": 34.402,
+     "key": true,
+     "beat": "six2"
+    },
+    {
+     "w": "times",
+     "start": 34.402,
+     "end": 34.817
+    },
+    {
+     "w": "longer.",
+     "start": 34.817,
+     "end": 35.24,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "text": "The bags came *no faster*... but complaints fell to almost *zero.*",
+   "start": 35.56,
+   "end": 39.31,
+   "words": [
+    {
+     "w": "The",
+     "start": 35.56,
+     "end": 35.739
+    },
+    {
+     "w": "bags",
+     "start": 35.739,
+     "end": 35.925
+    },
+    {
+     "w": "came",
+     "start": 35.925,
+     "end": 36.11
+    },
+    {
+     "w": "no",
+     "start": 36.11,
+     "end": 36.283,
+     "key": true,
+     "beat": "no"
+    },
+    {
+     "w": "faster...",
+     "start": 36.283,
+     "end": 36.6,
+     "key": true
+    },
+    {
+     "w": "but",
+     "start": 36.95,
+     "end": 37.232
+    },
+    {
+     "w": "complaints",
+     "start": 37.232,
+     "end": 37.768
+    },
+    {
+     "w": "fell",
+     "start": 37.768,
+     "end": 38.059
+    },
+    {
+     "w": "to",
+     "start": 38.059,
+     "end": 38.332
+    },
+    {
+     "w": "almost",
+     "start": 38.332,
+     "end": 38.83
+    },
+    {
+     "w": "zero.",
+     "start": 38.83,
+     "end": 39.31,
+     "key": true,
+     "beat": "zero"
+    }
+   ]
+  },
+  {
+   "id": "moral",
+   "text": "We don't hate *waiting.* We hate *standing still.*",
+   "start": 39.61,
+   "end": 42.41,
+   "words": [
+    {
+     "w": "We",
+     "start": 39.61,
+     "end": 39.814
+    },
+    {
+     "w": "don't",
+     "start": 39.814,
+     "end": 40.032
+    },
+    {
+     "w": "hate",
+     "start": 40.032,
+     "end": 40.25
+    },
+    {
+     "w": "waiting.",
+     "start": 40.25,
+     "end": 40.63,
+     "key": true,
+     "beat": "waiting"
+    },
+    {
+     "w": "We",
+     "start": 40.99,
+     "end": 41.27
+    },
+    {
+     "w": "hate",
+     "start": 41.27,
+     "end": 41.57
+    },
+    {
+     "w": "standing",
+     "start": 41.57,
+     "end": 42.101,
+     "key": true,
+     "beat": "standing"
+    },
+    {
+     "w": "still.",
+     "start": 42.101,
+     "end": 42.41,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "Which is why...",
+   "start": 42.56,
+   "end": 43.17,
+   "words": [
+    {
+     "w": "Which",
+     "start": 42.56,
+     "end": 42.775
+    },
+    {
+     "w": "is",
+     "start": 42.775,
+     "end": 42.969
+    },
+    {
+     "w": "why...",
+     "start": 42.969,
+     "end": 43.17,
+     "beat": "why"
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "six": 2.267,
+  "vanished": 5.236,
+  "houston": 6.224,
+  "complaining": 6.997,
+  "bags": 8.915,
+  "hired": 10.289,
+  "handlers": 10.89,
+  "eight": 12.842,
+  "target": 13.79,
+  "kept": 15.658,
+  "timed": 16.971,
+  "trip": 17.532,
+  "one": 19.667,
+  "stood": 21.135,
+  "seven": 22.592,
+  "eighty": 23.4,
+  "still": 25.167,
+  "strange": 28.083,
+  "far": 29.306,
+  "farthest": 31.637,
+  "six2": 34.163,
+  "no": 36.11,
+  "zero": 38.83,
+  "waiting": 40.25,
+  "standing": 41.57,
+  "why": 42.969,
+  "hook": 0.15,
+  "vanish": 3.73,
+  "hire": 9.47,
+  "walk1": 18.42,
+  "stand7": 20.55,
+  "pct": 23.4,
+  "moral": 39.61,
+  "loop": 42.56
+ },
+ "sfx": [
+  {
+   "at": 0,
+   "id": "hall",
+   "gain": -30,
+   "t": 0
+  },
+  {
+   "at": 0,
+   "id": "steps",
+   "gain": -27,
+   "t": 0
+  },
+  {
+   "at": 0.3,
+   "id": "roll",
+   "gain": -31,
+   "t": 0.3
+  },
+  {
+   "at": "six",
+   "id": "flap-run",
+   "gain": -17,
+   "offset": -0.04,
+   "t": 2.227
+  },
+  {
+   "at": "vanished",
+   "id": "whoosh",
+   "gain": -15,
+   "offset": -0.08,
+   "t": 5.156
+  },
+  {
+   "at": "vanished",
+   "id": "paper",
+   "gain": -15,
+   "offset": -0.02,
+   "t": 5.216
+  },
+  {
+   "at": "vanished",
+   "id": "paper",
+   "gain": -18,
+   "offset": 0.16,
+   "t": 5.396
+  },
+  {
+   "at": "houston",
+   "id": "pa-chime",
+   "gain": -23,
+   "offset": -0.35,
+   "t": 5.874
+  },
+  {
+   "at": "houston",
+   "id": "flap-run",
+   "gain": -18,
+   "offset": -0.04,
+   "t": 6.184
+  },
+  {
+   "at": "houston",
+   "id": "jet",
+   "gain": -21,
+   "offset": -0.3,
+   "t": 5.924
+  },
+  {
+   "at": "complaining",
+   "id": "paper",
+   "gain": -18,
+   "offset": -0.12,
+   "t": 6.877
+  },
+  {
+   "at": "complaining",
+   "id": "paper",
+   "gain": -19,
+   "offset": 0.3,
+   "t": 7.297
+  },
+  {
+   "at": "complaining",
+   "id": "paper",
+   "gain": -20,
+   "offset": 0.7,
+   "t": 7.697
+  },
+  {
+   "at": "hired",
+   "id": "pop",
+   "gain": -15,
+   "offset": -0.03,
+   "t": 10.259
+  },
+  {
+   "at": "hired",
+   "id": "pop",
+   "gain": -17,
+   "offset": 0.12,
+   "t": 10.409
+  },
+  {
+   "at": "handlers",
+   "id": "pop",
+   "gain": -15,
+   "offset": -0.03,
+   "t": 10.86
+  },
+  {
+   "at": "handlers",
+   "id": "pop",
+   "gain": -17,
+   "offset": 0.12,
+   "t": 11.01
+  },
+  {
+   "at": "eight.start",
+   "id": "belt",
+   "gain": -20,
+   "offset": -0.3,
+   "t": 11.7
+  },
+  {
+   "at": "eight.start",
+   "id": "buzzer",
+   "gain": -25,
+   "offset": -0.12,
+   "t": 11.88
+  },
+  {
+   "at": "eight.start",
+   "id": "thud",
+   "gain": -22,
+   "offset": 0.23,
+   "t": 12.23
+  },
+  {
+   "at": "eight.start",
+   "id": "thud",
+   "gain": -24,
+   "offset": 0.65,
+   "t": 12.65
+  },
+  {
+   "at": "eight.start",
+   "id": "thud",
+   "gain": -24,
+   "offset": 1.07,
+   "t": 13.07
+  },
+  {
+   "at": "eight",
+   "id": "flap-run",
+   "gain": -17,
+   "offset": -0.04,
+   "t": 12.802
+  },
+  {
+   "at": "target",
+   "id": "chime",
+   "gain": -17,
+   "offset": -0.02,
+   "t": 13.77
+  },
+  {
+   "at": "kept.start",
+   "id": "paper",
+   "gain": -17,
+   "offset": -0.05,
+   "t": 14.7
+  },
+  {
+   "at": "kept.start",
+   "id": "paper",
+   "gain": -18,
+   "offset": 0.35,
+   "t": 15.1
+  },
+  {
+   "at": "kept.start",
+   "id": "paper",
+   "gain": -18,
+   "offset": 0.75,
+   "t": 15.5
+  },
+  {
+   "at": "kept",
+   "id": "thunk",
+   "gain": -21,
+   "offset": 0.02,
+   "t": 15.678
+  },
+  {
+   "at": "timed",
+   "id": "click",
+   "gain": -10,
+   "t": 16.971
+  },
+  {
+   "at": "trip",
+   "id": "steps",
+   "gain": -25,
+   "offset": -0.12,
+   "t": 17.412
+  },
+  {
+   "at": "walk1.start",
+   "id": "whoosh-soft",
+   "gain": -21,
+   "offset": -0.04,
+   "t": 18.38
+  },
+  {
+   "at": "walk1.start",
+   "id": "pop",
+   "gain": -18,
+   "offset": -0.04,
+   "t": 18.38
+  },
+  {
+   "at": "walk1.start",
+   "id": "flap-run",
+   "gain": -19,
+   "offset": 0.16,
+   "t": 18.58
+  },
+  {
+   "at": "one",
+   "id": "flap-run",
+   "gain": -18,
+   "offset": -0.02,
+   "t": 19.647
+  },
+  {
+   "at": "one",
+   "id": "pop",
+   "gain": -17,
+   "offset": -0.05,
+   "t": 19.617
+  },
+  {
+   "at": "stand7.start",
+   "id": "tick-tock",
+   "gain": -19,
+   "offset": 0.1,
+   "t": 20.65
+  },
+  {
+   "at": "stand7.start",
+   "id": "tick-tock",
+   "gain": -19,
+   "offset": 1.4,
+   "t": 21.95
+  },
+  {
+   "at": "seven",
+   "id": "flap-run",
+   "gain": -18,
+   "offset": -0.04,
+   "t": 22.552
+  },
+  {
+   "at": "eighty",
+   "id": "flap-run",
+   "gain": -17,
+   "t": 23.4
+  },
+  {
+   "at": "still",
+   "id": "pencil",
+   "gain": -14,
+   "offset": -0.06,
+   "t": 25.107
+  },
+  {
+   "at": "strange.start",
+   "id": "whoosh-soft",
+   "gain": -22,
+   "offset": 0.25,
+   "t": 26.55
+  },
+  {
+   "at": "strange",
+   "id": "pop",
+   "gain": -16,
+   "t": 28.083
+  },
+  {
+   "at": "far.start",
+   "id": "jet",
+   "gain": -21,
+   "offset": -0.12,
+   "t": 28.56
+  },
+  {
+   "at": "far",
+   "id": "flap-run",
+   "gain": -17,
+   "offset": -0.04,
+   "t": 29.266
+  },
+  {
+   "at": "farthest",
+   "id": "whoosh-soft",
+   "gain": -23,
+   "offset": -1.3,
+   "t": 30.337
+  },
+  {
+   "at": "farthest",
+   "id": "buzzer",
+   "gain": -20,
+   "offset": -0.05,
+   "t": 31.587
+  },
+  {
+   "at": "farthest",
+   "id": "pop",
+   "gain": -15,
+   "offset": -0.02,
+   "t": 31.617
+  },
+  {
+   "at": "six.start",
+   "id": "whoosh",
+   "gain": -19,
+   "offset": -0.1,
+   "t": 33.09
+  },
+  {
+   "at": "six.start",
+   "id": "flap-run",
+   "gain": -19,
+   "offset": 0.08,
+   "t": 33.27
+  },
+  {
+   "at": "six.start",
+   "id": "pop",
+   "gain": -19,
+   "offset": 0.63,
+   "t": 33.82
+  },
+  {
+   "at": "six2",
+   "id": "flap-run",
+   "gain": -17,
+   "offset": -0.02,
+   "t": 34.143
+  },
+  {
+   "at": "six2",
+   "id": "pop",
+   "gain": -17,
+   "offset": 0.1,
+   "t": 34.263
+  },
+  {
+   "at": "zero.start",
+   "id": "belt",
+   "gain": -27,
+   "offset": -0.12,
+   "t": 35.44
+  },
+  {
+   "at": "zero.start",
+   "id": "steps",
+   "gain": -26,
+   "offset": -0.12,
+   "t": 35.44
+  },
+  {
+   "at": "no",
+   "id": "thud",
+   "gain": -19,
+   "offset": 0.3,
+   "t": 36.41
+  },
+  {
+   "at": "no",
+   "id": "ping",
+   "gain": -22,
+   "offset": 0.31,
+   "t": 36.42
+  },
+  {
+   "at": "zero",
+   "id": "stamp",
+   "gain": -11,
+   "offset": -0.03,
+   "t": 38.8
+  },
+  {
+   "at": "moral.start",
+   "id": "roll",
+   "gain": -25,
+   "offset": -0.12,
+   "t": 39.49
+  },
+  {
+   "at": "moral.start",
+   "id": "steps",
+   "gain": -27,
+   "offset": -0.12,
+   "t": 39.49
+  },
+  {
+   "at": "loop.start",
+   "id": "steps",
+   "gain": -27,
+   "offset": -0.12,
+   "t": 42.44
+  }
+ ]
+}

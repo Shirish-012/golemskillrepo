@@ -1,0 +1,6 @@
+# hybrid handheld tablet with distinct left/right rails (models/gaming.mjs)
+body = box(0.35, 0.032, 0.21, at=(0, 0, 0.105)) | bevel(all, 0.008, segs=2) | mat("body", color=(0.14,0.16,0.20)) | smooth(35)
+screen = box(0.31, 0.008, 0.178, at=(0, -0.016, 0.105)) | mat("screen", color=(0.24,0.72,0.92))
+joyl = box(0.072, 0.034, 0.21, at=(-0.212, 0, 0.105)) | bevel(all, 0.016, segs=3) | mat("joyl", color=(0.18,0.78,0.96)) | smooth(40)
+joyr = box(0.072, 0.034, 0.21, at=(0.212, 0, 0.105)) | bevel(all, 0.016, segs=3) | mat("joyr", color=(0.98,0.36,0.34)) | smooth(40)
+button = union([cyl(0.016, 0.020, segs=18, axis=y, at=(-0.212, -0.020, 0.145)), cyl(0.016, 0.020, segs=18, axis=y, at=(0.212, -0.020, 0.072)), cyl(0.010, 0.014, segs=14, axis=y, at=(0.212, -0.018, 0.148)), cyl(0.010, 0.014, segs=14, axis=y, at=(-0.212, -0.018, 0.072))]) | mat("button", color=(0.14,0.16,0.20))

@@ -1,0 +1,6172 @@
+{
+ "version": 1,
+ "slug": "motion-gaming",
+ "voice": "gemini:Sadachbia",
+ "duration": 361.64,
+ "lines": [
+  {
+   "id": "s3",
+   "text": "In *2006,* this little white stick sent controllers flying straight into living-room *TVs.*",
+   "start": 3.2,
+   "end": 9.22,
+   "words": [
+    {
+     "w": "In",
+     "start": 3.2,
+     "end": 3.925
+    },
+    {
+     "w": "2006,",
+     "start": 3.925,
+     "end": 7.3,
+     "key": true,
+     "beat": "yr2006"
+    },
+    {
+     "w": "this",
+     "start": 7.42,
+     "end": 7.536
+    },
+    {
+     "w": "little",
+     "start": 7.536,
+     "end": 7.733
+    },
+    {
+     "w": "white",
+     "start": 7.733,
+     "end": 7.852
+    },
+    {
+     "w": "stick",
+     "start": 7.852,
+     "end": 7.972
+    },
+    {
+     "w": "sent",
+     "start": 7.972,
+     "end": 8.087
+    },
+    {
+     "w": "controllers",
+     "start": 8.087,
+     "end": 8.378
+    },
+    {
+     "w": "flying",
+     "start": 8.378,
+     "end": 8.501
+    },
+    {
+     "w": "straight",
+     "start": 8.501,
+     "end": 8.631
+    },
+    {
+     "w": "into",
+     "start": 8.631,
+     "end": 8.821
+    },
+    {
+     "w": "living-room",
+     "start": 8.821,
+     "end": 9.108
+    },
+    {
+     "w": "TVs.",
+     "start": 9.108,
+     "end": 9.22,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "It got grandmothers *bowling,*",
+   "start": 9.57,
+   "end": 10.94,
+   "words": [
+    {
+     "w": "It",
+     "start": 9.57,
+     "end": 9.777
+    },
+    {
+     "w": "got",
+     "start": 9.777,
+     "end": 9.991
+    },
+    {
+     "w": "grandmothers",
+     "start": 9.991,
+     "end": 10.555,
+     "beat": "grandma"
+    },
+    {
+     "w": "bowling,",
+     "start": 10.555,
+     "end": 10.94,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "patients *walking,*",
+   "start": 11.16,
+   "end": 12.28,
+   "words": [
+    {
+     "w": "patients",
+     "start": 11.16,
+     "end": 11.725,
+     "beat": "rehab"
+    },
+    {
+     "w": "walking,",
+     "start": 11.725,
+     "end": 12.28,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "and families who had never touched a video game *fighting* over the controller.",
+   "start": 12.5,
+   "end": 16.12,
+   "words": [
+    {
+     "w": "and",
+     "start": 12.5,
+     "end": 12.683
+    },
+    {
+     "w": "families",
+     "start": 12.683,
+     "end": 13.139,
+     "beat": "family"
+    },
+    {
+     "w": "who",
+     "start": 13.139,
+     "end": 13.321
+    },
+    {
+     "w": "had",
+     "start": 13.321,
+     "end": 13.504
+    },
+    {
+     "w": "never",
+     "start": 13.504,
+     "end": 13.82
+    },
+    {
+     "w": "touched",
+     "start": 13.82,
+     "end": 14.149
+    },
+    {
+     "w": "a",
+     "start": 14.149,
+     "end": 14.319
+    },
+    {
+     "w": "video",
+     "start": 14.319,
+     "end": 14.635
+    },
+    {
+     "w": "game",
+     "start": 14.635,
+     "end": 14.824
+    },
+    {
+     "w": "fighting",
+     "start": 14.824,
+     "end": 15.159,
+     "key": true
+    },
+    {
+     "w": "over",
+     "start": 15.159,
+     "end": 15.469
+    },
+    {
+     "w": "the",
+     "start": 15.469,
+     "end": 15.652
+    },
+    {
+     "w": "controller.",
+     "start": 15.652,
+     "end": 16.12
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "text": "It was the *weakest* console of its generation,",
+   "start": 16.44,
+   "end": 18.52,
+   "words": [
+    {
+     "w": "It",
+     "start": 16.44,
+     "end": 16.602
+    },
+    {
+     "w": "was",
+     "start": 16.602,
+     "end": 16.769
+    },
+    {
+     "w": "the",
+     "start": 16.769,
+     "end": 16.936
+    },
+    {
+     "w": "weakest",
+     "start": 16.936,
+     "end": 17.237,
+     "key": true,
+     "beat": "weakest"
+    },
+    {
+     "w": "console",
+     "start": 17.237,
+     "end": 17.65
+    },
+    {
+     "w": "of",
+     "start": 17.65,
+     "end": 17.812
+    },
+    {
+     "w": "its",
+     "start": 17.812,
+     "end": 17.979
+    },
+    {
+     "w": "generation,",
+     "start": 17.979,
+     "end": 18.52
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "and it *beat* both Sony and Microsoft.",
+   "start": 18.74,
+   "end": 21.09,
+   "words": [
+    {
+     "w": "and",
+     "start": 18.74,
+     "end": 18.994
+    },
+    {
+     "w": "it",
+     "start": 18.994,
+     "end": 19.239
+    },
+    {
+     "w": "beat",
+     "start": 19.239,
+     "end": 19.501,
+     "key": true,
+     "beat": "beat"
+    },
+    {
+     "w": "both",
+     "start": 19.501,
+     "end": 19.763
+    },
+    {
+     "w": "Sony",
+     "start": 19.763,
+     "end": 20.194
+    },
+    {
+     "w": "and",
+     "start": 20.194,
+     "end": 20.448
+    },
+    {
+     "w": "Microsoft.",
+     "start": 20.448,
+     "end": 21.09
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "Then, in just a few *years,*",
+   "start": 21.51,
+   "end": 22.94,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 21.51,
+     "end": 21.755
+    },
+    {
+     "w": "in",
+     "start": 21.755,
+     "end": 21.984
+    },
+    {
+     "w": "just",
+     "start": 21.984,
+     "end": 22.229
+    },
+    {
+     "w": "a",
+     "start": 22.229,
+     "end": 22.45
+    },
+    {
+     "w": "few",
+     "start": 22.45,
+     "end": 22.687
+    },
+    {
+     "w": "years,",
+     "start": 22.687,
+     "end": 22.94,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "motion gaming nearly *vanished.*",
+   "start": 23.16,
+   "end": 24.81,
+   "words": [
+    {
+     "w": "motion",
+     "start": 23.16,
+     "end": 23.534
+    },
+    {
+     "w": "gaming",
+     "start": 23.534,
+     "end": 23.907
+    },
+    {
+     "w": "nearly",
+     "start": 23.907,
+     "end": 24.281
+    },
+    {
+     "w": "vanished.",
+     "start": 24.281,
+     "end": 24.81,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "text": "Nintendo posted an annual *loss* for the first time in decades.",
+   "start": 25.09,
+   "end": 28.65,
+   "words": [
+    {
+     "w": "Nintendo",
+     "start": 25.09,
+     "end": 25.662
+    },
+    {
+     "w": "posted",
+     "start": 25.662,
+     "end": 26.066
+    },
+    {
+     "w": "an",
+     "start": 26.066,
+     "end": 26.287
+    },
+    {
+     "w": "annual",
+     "start": 26.287,
+     "end": 26.691
+    },
+    {
+     "w": "loss",
+     "start": 26.691,
+     "end": 26.927,
+     "key": true
+    },
+    {
+     "w": "for",
+     "start": 26.927,
+     "end": 27.156
+    },
+    {
+     "w": "the",
+     "start": 27.156,
+     "end": 27.385
+    },
+    {
+     "w": "first",
+     "start": 27.385,
+     "end": 27.629
+    },
+    {
+     "w": "time",
+     "start": 27.629,
+     "end": 27.865
+    },
+    {
+     "w": "in",
+     "start": 27.865,
+     "end": 28.086
+    },
+    {
+     "w": "decades.",
+     "start": 28.086,
+     "end": 28.65
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "text": "Microsoft *killed* its own version.",
+   "start": 28.93,
+   "end": 30.78,
+   "words": [
+    {
+     "w": "Microsoft",
+     "start": 28.93,
+     "end": 29.509
+    },
+    {
+     "w": "killed",
+     "start": 29.509,
+     "end": 29.912,
+     "key": true
+    },
+    {
+     "w": "its",
+     "start": 29.912,
+     "end": 30.14
+    },
+    {
+     "w": "own",
+     "start": 30.14,
+     "end": 30.369
+    },
+    {
+     "w": "version.",
+     "start": 30.369,
+     "end": 30.78
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "text": "So what *happened* to the revolution?",
+   "start": 31.16,
+   "end": 33.24,
+   "words": [
+    {
+     "w": "So",
+     "start": 31.16,
+     "end": 31.367
+    },
+    {
+     "w": "what",
+     "start": 31.367,
+     "end": 31.589
+    },
+    {
+     "w": "happened",
+     "start": 31.589,
+     "end": 32.125,
+     "key": true
+    },
+    {
+     "w": "to",
+     "start": 32.125,
+     "end": 32.332
+    },
+    {
+     "w": "the",
+     "start": 32.332,
+     "end": 32.547
+    },
+    {
+     "w": "revolution?",
+     "start": 32.547,
+     "end": 33.24
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "text": "Rewind to the early two thousands. Nintendo was losing *badly.*",
+   "start": 34.39,
+   "end": 37.96,
+   "words": [
+    {
+     "w": "Rewind",
+     "start": 34.39,
+     "end": 34.678
+    },
+    {
+     "w": "to",
+     "start": 34.678,
+     "end": 34.836
+    },
+    {
+     "w": "the",
+     "start": 34.836,
+     "end": 34.999
+    },
+    {
+     "w": "early",
+     "start": 34.999,
+     "end": 35.282
+    },
+    {
+     "w": "two",
+     "start": 35.282,
+     "end": 35.445
+    },
+    {
+     "w": "thousands.",
+     "start": 35.445,
+     "end": 35.75
+    },
+    {
+     "w": "Nintendo",
+     "start": 36.18,
+     "end": 36.816
+    },
+    {
+     "w": "was",
+     "start": 36.816,
+     "end": 37.07
+    },
+    {
+     "w": "losing",
+     "start": 37.07,
+     "end": 37.519
+    },
+    {
+     "w": "badly.",
+     "start": 37.519,
+     "end": 37.96,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s15a",
+   "text": "Sony's PlayStation two sold over *one* hundred and fifty million units.",
+   "start": 38.3,
+   "end": 41.91,
+   "words": [
+    {
+     "w": "Sony's",
+     "start": 38.3,
+     "end": 38.665
+    },
+    {
+     "w": "PlayStation",
+     "start": 38.665,
+     "end": 39.213
+    },
+    {
+     "w": "two",
+     "start": 39.213,
+     "end": 39.424
+    },
+    {
+     "w": "sold",
+     "start": 39.424,
+     "end": 39.641
+    },
+    {
+     "w": "over",
+     "start": 39.641,
+     "end": 40
+    },
+    {
+     "w": "one",
+     "start": 40,
+     "end": 40.21,
+     "key": true,
+     "beat": "ps2"
+    },
+    {
+     "w": "hundred",
+     "start": 40.21,
+     "end": 40.59
+    },
+    {
+     "w": "and",
+     "start": 40.59,
+     "end": 40.8
+    },
+    {
+     "w": "fifty",
+     "start": 40.8,
+     "end": 41.166
+    },
+    {
+     "w": "million",
+     "start": 41.166,
+     "end": 41.545
+    },
+    {
+     "w": "units.",
+     "start": 41.545,
+     "end": 41.91
+    }
+   ]
+  },
+  {
+   "id": "s15b",
+   "text": "Nintendo's GameCube? Just under twenty-two *million.*",
+   "start": 42.16,
+   "end": 45.12,
+   "words": [
+    {
+     "w": "Nintendo's",
+     "start": 42.16,
+     "end": 42.648
+    },
+    {
+     "w": "GameCube?",
+     "start": 42.648,
+     "end": 43.13,
+     "beat": "gamecube"
+    },
+    {
+     "w": "Just",
+     "start": 43.94,
+     "end": 44.112
+    },
+    {
+     "w": "under",
+     "start": 44.112,
+     "end": 44.4
+    },
+    {
+     "w": "twenty-two",
+     "start": 44.4,
+     "end": 44.821
+    },
+    {
+     "w": "million.",
+     "start": 44.821,
+     "end": 45.12,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "text": "And the industry had one plan for the future: more *power,* better *graphics,* bigger games for hardcore players.",
+   "start": 45.5,
+   "end": 51.84,
+   "words": [
+    {
+     "w": "And",
+     "start": 45.5,
+     "end": 45.686
+    },
+    {
+     "w": "the",
+     "start": 45.686,
+     "end": 45.872
+    },
+    {
+     "w": "industry",
+     "start": 45.872,
+     "end": 46.336
+    },
+    {
+     "w": "had",
+     "start": 46.336,
+     "end": 46.522
+    },
+    {
+     "w": "one",
+     "start": 46.522,
+     "end": 46.708
+    },
+    {
+     "w": "plan",
+     "start": 46.708,
+     "end": 46.9
+    },
+    {
+     "w": "for",
+     "start": 46.9,
+     "end": 47.086
+    },
+    {
+     "w": "the",
+     "start": 47.086,
+     "end": 47.272
+    },
+    {
+     "w": "future:",
+     "start": 47.272,
+     "end": 47.6
+    },
+    {
+     "w": "more",
+     "start": 48.12,
+     "end": 48.337
+    },
+    {
+     "w": "power,",
+     "start": 48.337,
+     "end": 48.7,
+     "key": true
+    },
+    {
+     "w": "better",
+     "start": 49.07,
+     "end": 49.409
+    },
+    {
+     "w": "graphics,",
+     "start": 49.409,
+     "end": 49.76,
+     "key": true
+    },
+    {
+     "w": "bigger",
+     "start": 50.05,
+     "end": 50.474
+    },
+    {
+     "w": "games",
+     "start": 50.474,
+     "end": 50.889
+    },
+    {
+     "w": "for",
+     "start": 50.889,
+     "end": 51.129
+    },
+    {
+     "w": "hardcore",
+     "start": 51.129,
+     "end": 51.568
+    },
+    {
+     "w": "players.",
+     "start": 51.568,
+     "end": 51.84
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "text": "Nintendo's president, Satoru{Sah-toh-roo} Iwata{Ee-wah-tah}, *refused* to join that race.",
+   "start": 52.2,
+   "end": 55.8,
+   "words": [
+    {
+     "w": "Nintendo's",
+     "start": 52.2,
+     "end": 52.66
+    },
+    {
+     "w": "president,",
+     "start": 52.66,
+     "end": 53.12
+    },
+    {
+     "w": "Satoru",
+     "start": 53.29,
+     "end": 53.738
+    },
+    {
+     "w": "Iwata,",
+     "start": 53.738,
+     "end": 54.18
+    },
+    {
+     "w": "refused",
+     "start": 54.51,
+     "end": 54.997,
+     "key": true
+    },
+    {
+     "w": "to",
+     "start": 54.997,
+     "end": 55.188
+    },
+    {
+     "w": "join",
+     "start": 55.188,
+     "end": 55.392
+    },
+    {
+     "w": "that",
+     "start": 55.392,
+     "end": 55.596
+    },
+    {
+     "w": "race.",
+     "start": 55.596,
+     "end": 55.8
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "text": "His strategy is what business schools call a *blue* ocean. Don't fight rivals over the same gamers.",
+   "start": 56.18,
+   "end": 61.51,
+   "words": [
+    {
+     "w": "His",
+     "start": 56.18,
+     "end": 56.365
+    },
+    {
+     "w": "strategy",
+     "start": 56.365,
+     "end": 56.829
+    },
+    {
+     "w": "is",
+     "start": 56.829,
+     "end": 57.008
+    },
+    {
+     "w": "what",
+     "start": 57.008,
+     "end": 57.199
+    },
+    {
+     "w": "business",
+     "start": 57.199,
+     "end": 57.663
+    },
+    {
+     "w": "schools",
+     "start": 57.663,
+     "end": 57.873
+    },
+    {
+     "w": "call",
+     "start": 57.873,
+     "end": 58.064
+    },
+    {
+     "w": "a",
+     "start": 58.064,
+     "end": 58.237
+    },
+    {
+     "w": "blue",
+     "start": 58.237,
+     "end": 58.429,
+     "key": true
+    },
+    {
+     "w": "ocean.",
+     "start": 58.429,
+     "end": 58.75
+    },
+    {
+     "w": "Don't",
+     "start": 59.68,
+     "end": 59.882
+    },
+    {
+     "w": "fight",
+     "start": 59.882,
+     "end": 60.09
+    },
+    {
+     "w": "rivals",
+     "start": 60.09,
+     "end": 60.435
+    },
+    {
+     "w": "over",
+     "start": 60.435,
+     "end": 60.768
+    },
+    {
+     "w": "the",
+     "start": 60.768,
+     "end": 60.963
+    },
+    {
+     "w": "same",
+     "start": 60.963,
+     "end": 61.165
+    },
+    {
+     "w": "gamers.",
+     "start": 61.165,
+     "end": 61.51
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "text": "Find the people who don't play games at *all.*",
+   "start": 61.85,
+   "end": 63.69,
+   "words": [
+    {
+     "w": "Find",
+     "start": 61.85,
+     "end": 62.03
+    },
+    {
+     "w": "the",
+     "start": 62.03,
+     "end": 62.204
+    },
+    {
+     "w": "people",
+     "start": 62.204,
+     "end": 62.512
+    },
+    {
+     "w": "who",
+     "start": 62.512,
+     "end": 62.686
+    },
+    {
+     "w": "don't",
+     "start": 62.686,
+     "end": 62.866
+    },
+    {
+     "w": "play",
+     "start": 62.866,
+     "end": 63.046
+    },
+    {
+     "w": "games",
+     "start": 63.046,
+     "end": 63.348
+    },
+    {
+     "w": "at",
+     "start": 63.348,
+     "end": 63.516
+    },
+    {
+     "w": "all.",
+     "start": 63.516,
+     "end": 63.69,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "text": "*Moms.*",
+   "start": 64.11,
+   "end": 64.57,
+   "words": [
+    {
+     "w": "Moms.",
+     "start": 64.11,
+     "end": 64.57,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "text": "*Grandparents.* People scared of controllers with a *dozen* buttons.",
+   "start": 65.02,
+   "end": 69.31,
+   "words": [
+    {
+     "w": "Grandparents.",
+     "start": 65.02,
+     "end": 65.69,
+     "key": true
+    },
+    {
+     "w": "People",
+     "start": 66.88,
+     "end": 67.221
+    },
+    {
+     "w": "scared",
+     "start": 67.221,
+     "end": 67.561
+    },
+    {
+     "w": "of",
+     "start": 67.561,
+     "end": 67.748
+    },
+    {
+     "w": "controllers",
+     "start": 67.748,
+     "end": 68.249
+    },
+    {
+     "w": "with",
+     "start": 68.249,
+     "end": 68.449
+    },
+    {
+     "w": "a",
+     "start": 68.449,
+     "end": 68.629
+    },
+    {
+     "w": "dozen",
+     "start": 68.629,
+     "end": 68.963,
+     "key": true
+    },
+    {
+     "w": "buttons.",
+     "start": 68.963,
+     "end": 69.31
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "text": "So Nintendo built a controller that looked like something everyone already owned: a *TV* remote.",
+   "start": 69.69,
+   "end": 74.84,
+   "words": [
+    {
+     "w": "So",
+     "start": 69.69,
+     "end": 69.849
+    },
+    {
+     "w": "Nintendo",
+     "start": 69.849,
+     "end": 70.258
+    },
+    {
+     "w": "built",
+     "start": 70.258,
+     "end": 70.433
+    },
+    {
+     "w": "a",
+     "start": 70.433,
+     "end": 70.586
+    },
+    {
+     "w": "controller",
+     "start": 70.586,
+     "end": 71.007
+    },
+    {
+     "w": "that",
+     "start": 71.007,
+     "end": 71.177
+    },
+    {
+     "w": "looked",
+     "start": 71.177,
+     "end": 71.466
+    },
+    {
+     "w": "like",
+     "start": 71.466,
+     "end": 71.636
+    },
+    {
+     "w": "something",
+     "start": 71.636,
+     "end": 72.051
+    },
+    {
+     "w": "everyone",
+     "start": 72.051,
+     "end": 72.461
+    },
+    {
+     "w": "already",
+     "start": 72.461,
+     "end": 72.866
+    },
+    {
+     "w": "owned:",
+     "start": 72.866,
+     "end": 73.15
+    },
+    {
+     "w": "a",
+     "start": 74.13,
+     "end": 74.311
+    },
+    {
+     "w": "TV",
+     "start": 74.311,
+     "end": 74.498,
+     "key": true,
+     "beat": "tvrem"
+    },
+    {
+     "w": "remote.",
+     "start": 74.498,
+     "end": 74.84
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "text": "Swing it like a *sword.* A *racket.* A steering *wheel.*",
+   "start": 75.2,
+   "end": 79.63,
+   "words": [
+    {
+     "w": "Swing",
+     "start": 75.2,
+     "end": 75.411
+    },
+    {
+     "w": "it",
+     "start": 75.411,
+     "end": 75.601
+    },
+    {
+     "w": "like",
+     "start": 75.601,
+     "end": 75.805
+    },
+    {
+     "w": "a",
+     "start": 75.805,
+     "end": 75.989
+    },
+    {
+     "w": "sword.",
+     "start": 75.989,
+     "end": 76.2,
+     "key": true,
+     "beat": "sword"
+    },
+    {
+     "w": "A",
+     "start": 77.52,
+     "end": 77.651
+    },
+    {
+     "w": "racket.",
+     "start": 77.651,
+     "end": 77.9,
+     "key": true,
+     "beat": "racket"
+    },
+    {
+     "w": "A",
+     "start": 79.09,
+     "end": 79.221
+    },
+    {
+     "w": "steering",
+     "start": 79.221,
+     "end": 79.48,
+     "beat": "wheel"
+    },
+    {
+     "w": "wheel.",
+     "start": 79.48,
+     "end": 79.63,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "text": "Then Nintendo revealed the name: *Wii{Wee}.*",
+   "start": 79.99,
+   "end": 83.25,
+   "words": [
+    {
+     "w": "Then",
+     "start": 79.99,
+     "end": 80.194
+    },
+    {
+     "w": "Nintendo",
+     "start": 80.194,
+     "end": 80.686
+    },
+    {
+     "w": "revealed",
+     "start": 80.686,
+     "end": 81.179
+    },
+    {
+     "w": "the",
+     "start": 81.179,
+     "end": 81.376
+    },
+    {
+     "w": "name:",
+     "start": 81.376,
+     "end": 81.58
+    },
+    {
+     "w": "Wii.",
+     "start": 82.93,
+     "end": 83.25,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "text": "And the internet *laughed.*",
+   "start": 83.6,
+   "end": 85.01,
+   "words": [
+    {
+     "w": "And",
+     "start": 83.6,
+     "end": 83.824
+    },
+    {
+     "w": "the",
+     "start": 83.824,
+     "end": 84.048
+    },
+    {
+     "w": "internet",
+     "start": 84.048,
+     "end": 84.607
+    },
+    {
+     "w": "laughed.",
+     "start": 84.607,
+     "end": 85.01,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "text": "*Nobody* laughed for long.",
+   "start": 85.46,
+   "end": 86.9,
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 85.46,
+     "end": 86.019,
+     "key": true
+    },
+    {
+     "w": "laughed",
+     "start": 86.019,
+     "end": 86.433
+    },
+    {
+     "w": "for",
+     "start": 86.433,
+     "end": 86.663
+    },
+    {
+     "w": "long.",
+     "start": 86.663,
+     "end": 86.9
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "text": "In November two thousand and six, the Wii{Wee} launched at two hundred and *forty-nine* dollars,",
+   "start": 90.7,
+   "end": 95.05,
+   "words": [
+    {
+     "w": "In",
+     "start": 90.7,
+     "end": 90.881
+    },
+    {
+     "w": "November",
+     "start": 90.881,
+     "end": 91.347
+    },
+    {
+     "w": "two",
+     "start": 91.347,
+     "end": 91.534
+    },
+    {
+     "w": "thousand",
+     "start": 91.534,
+     "end": 91.877
+    },
+    {
+     "w": "and",
+     "start": 91.877,
+     "end": 92.063
+    },
+    {
+     "w": "six,",
+     "start": 92.063,
+     "end": 92.25
+    },
+    {
+     "w": "the",
+     "start": 92.58,
+     "end": 92.771
+    },
+    {
+     "w": "Wii",
+     "start": 92.771,
+     "end": 92.962
+    },
+    {
+     "w": "launched",
+     "start": 92.962,
+     "end": 93.312
+    },
+    {
+     "w": "at",
+     "start": 93.312,
+     "end": 93.497
+    },
+    {
+     "w": "two",
+     "start": 93.497,
+     "end": 93.688
+    },
+    {
+     "w": "hundred",
+     "start": 93.688,
+     "end": 94.031
+    },
+    {
+     "w": "and",
+     "start": 94.031,
+     "end": 94.222
+    },
+    {
+     "w": "forty-nine",
+     "start": 94.222,
+     "end": 94.706,
+     "key": true
+    },
+    {
+     "w": "dollars,",
+     "start": 94.706,
+     "end": 95.05
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "text": "versus four ninety-nine to five ninety-nine for a PlayStation three — less than *half* the top price.",
+   "start": 95.29,
+   "end": 101,
+   "words": [
+    {
+     "w": "versus",
+     "start": 95.29,
+     "end": 95.65
+    },
+    {
+     "w": "four",
+     "start": 95.65,
+     "end": 95.861
+    },
+    {
+     "w": "ninety-nine",
+     "start": 95.861,
+     "end": 96.521
+    },
+    {
+     "w": "to",
+     "start": 96.521,
+     "end": 96.718
+    },
+    {
+     "w": "five",
+     "start": 96.718,
+     "end": 96.929
+    },
+    {
+     "w": "ninety-nine",
+     "start": 96.929,
+     "end": 97.589
+    },
+    {
+     "w": "for",
+     "start": 97.589,
+     "end": 97.793
+    },
+    {
+     "w": "a",
+     "start": 97.793,
+     "end": 97.983
+    },
+    {
+     "w": "PlayStation",
+     "start": 97.983,
+     "end": 98.514
+    },
+    {
+     "w": "three",
+     "start": 98.514,
+     "end": 98.732
+    },
+    {
+     "w": "—",
+     "start": 98.732,
+     "end": 98.82
+    },
+    {
+     "w": "less",
+     "start": 99.47,
+     "end": 99.726
+    },
+    {
+     "w": "than",
+     "start": 99.726,
+     "end": 99.983
+    },
+    {
+     "w": "half",
+     "start": 99.983,
+     "end": 100.239,
+     "key": true
+    },
+    {
+     "w": "the",
+     "start": 100.239,
+     "end": 100.487
+    },
+    {
+     "w": "top",
+     "start": 100.487,
+     "end": 100.735
+    },
+    {
+     "w": "price.",
+     "start": 100.735,
+     "end": 101
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "text": "And here's the secret: Sony reportedly *lost* money on every PlayStation three it sold at launch.",
+   "start": 101.36,
+   "end": 107.1,
+   "words": [
+    {
+     "w": "And",
+     "start": 101.36,
+     "end": 101.547
+    },
+    {
+     "w": "here's",
+     "start": 101.547,
+     "end": 101.872
+    },
+    {
+     "w": "the",
+     "start": 101.872,
+     "end": 102.059
+    },
+    {
+     "w": "secret:",
+     "start": 102.059,
+     "end": 102.39
+    },
+    {
+     "w": "Sony",
+     "start": 103.06,
+     "end": 103.425
+    },
+    {
+     "w": "reportedly",
+     "start": 103.425,
+     "end": 104.12
+    },
+    {
+     "w": "lost",
+     "start": 104.12,
+     "end": 104.342,
+     "key": true
+    },
+    {
+     "w": "money",
+     "start": 104.342,
+     "end": 104.715
+    },
+    {
+     "w": "on",
+     "start": 104.715,
+     "end": 104.922
+    },
+    {
+     "w": "every",
+     "start": 104.922,
+     "end": 105.438
+    },
+    {
+     "w": "PlayStation",
+     "start": 105.438,
+     "end": 105.997
+    },
+    {
+     "w": "three",
+     "start": 105.997,
+     "end": 106.226
+    },
+    {
+     "w": "it",
+     "start": 106.226,
+     "end": 106.434
+    },
+    {
+     "w": "sold",
+     "start": 106.434,
+     "end": 106.656
+    },
+    {
+     "w": "at",
+     "start": 106.656,
+     "end": 106.864
+    },
+    {
+     "w": "launch.",
+     "start": 106.864,
+     "end": 107.1
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "text": "Nintendo made a *profit* on every Wii{Wee}.",
+   "start": 107.42,
+   "end": 109.84,
+   "words": [
+    {
+     "w": "Nintendo",
+     "start": 107.42,
+     "end": 107.991
+    },
+    {
+     "w": "made",
+     "start": 107.991,
+     "end": 108.227
+    },
+    {
+     "w": "a",
+     "start": 108.227,
+     "end": 108.44
+    },
+    {
+     "w": "profit",
+     "start": 108.44,
+     "end": 108.843,
+     "key": true
+    },
+    {
+     "w": "on",
+     "start": 108.843,
+     "end": 109.064
+    },
+    {
+     "w": "every",
+     "start": 109.064,
+     "end": 109.612
+    },
+    {
+     "w": "Wii.",
+     "start": 109.612,
+     "end": 109.84
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "text": "And it came with a game anyone understood in *five* seconds:",
+   "start": 110.2,
+   "end": 113.77,
+   "words": [
+    {
+     "w": "And",
+     "start": 110.2,
+     "end": 110.453
+    },
+    {
+     "w": "it",
+     "start": 110.453,
+     "end": 110.697
+    },
+    {
+     "w": "came",
+     "start": 110.697,
+     "end": 110.958
+    },
+    {
+     "w": "with",
+     "start": 110.958,
+     "end": 111.219
+    },
+    {
+     "w": "a",
+     "start": 111.219,
+     "end": 111.455
+    },
+    {
+     "w": "game",
+     "start": 111.455,
+     "end": 111.716
+    },
+    {
+     "w": "anyone",
+     "start": 111.716,
+     "end": 112.162
+    },
+    {
+     "w": "understood",
+     "start": 112.162,
+     "end": 112.81
+    },
+    {
+     "w": "in",
+     "start": 112.81,
+     "end": 113.054
+    },
+    {
+     "w": "five",
+     "start": 113.054,
+     "end": 113.315,
+     "key": true
+    },
+    {
+     "w": "seconds:",
+     "start": 113.315,
+     "end": 113.77
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "text": "Wii{Wee} *Sports.* You swing. It swings.",
+   "start": 114.01,
+   "end": 116.91,
+   "words": [
+    {
+     "w": "Wii",
+     "start": 114.01,
+     "end": 114.32
+    },
+    {
+     "w": "Sports.",
+     "start": 114.32,
+     "end": 114.66,
+     "key": true
+    },
+    {
+     "w": "You",
+     "start": 115.31,
+     "end": 115.562
+    },
+    {
+     "w": "swing.",
+     "start": 115.562,
+     "end": 115.83
+    },
+    {
+     "w": "It",
+     "start": 116.33,
+     "end": 116.601
+    },
+    {
+     "w": "swings.",
+     "start": 116.601,
+     "end": 116.91
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "text": "Nintendo didn't advertise to *gamers.*",
+   "start": 117.27,
+   "end": 119.14,
+   "words": [
+    {
+     "w": "Nintendo",
+     "start": 117.27,
+     "end": 117.799
+    },
+    {
+     "w": "didn't",
+     "start": 117.799,
+     "end": 118.025
+    },
+    {
+     "w": "advertise",
+     "start": 118.025,
+     "end": 118.561
+    },
+    {
+     "w": "to",
+     "start": 118.561,
+     "end": 118.766
+    },
+    {
+     "w": "gamers.",
+     "start": 118.766,
+     "end": 119.14,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "text": "It advertised to doctors, farmers, grandparents, *everyone* else.",
+   "start": 119.4,
+   "end": 123.96,
+   "words": [
+    {
+     "w": "It",
+     "start": 119.4,
+     "end": 119.586
+    },
+    {
+     "w": "advertised",
+     "start": 119.586,
+     "end": 120.208
+    },
+    {
+     "w": "to",
+     "start": 120.208,
+     "end": 120.394
+    },
+    {
+     "w": "doctors,",
+     "start": 120.394,
+     "end": 120.74,
+     "beat": "doc"
+    },
+    {
+     "w": "farmers,",
+     "start": 120.95,
+     "end": 121.63,
+     "beat": "farm"
+    },
+    {
+     "w": "grandparents,",
+     "start": 121.9,
+     "end": 122.68,
+     "beat": "sen"
+    },
+    {
+     "w": "everyone",
+     "start": 123.01,
+     "end": 123.682,
+     "key": true,
+     "beat": "biz"
+    },
+    {
+     "w": "else.",
+     "start": 123.682,
+     "end": 123.96
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "text": "It sold out *everywhere,*",
+   "start": 124.3,
+   "end": 125.86,
+   "words": [
+    {
+     "w": "It",
+     "start": 124.3,
+     "end": 124.542
+    },
+    {
+     "w": "sold",
+     "start": 124.542,
+     "end": 124.801
+    },
+    {
+     "w": "out",
+     "start": 124.801,
+     "end": 125.051
+    },
+    {
+     "w": "everywhere,",
+     "start": 125.051,
+     "end": 125.86,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "text": "and kept selling out for more than a *year.*",
+   "start": 126.12,
+   "end": 128.03,
+   "words": [
+    {
+     "w": "and",
+     "start": 126.12,
+     "end": 126.314
+    },
+    {
+     "w": "kept",
+     "start": 126.314,
+     "end": 126.514
+    },
+    {
+     "w": "selling",
+     "start": 126.514,
+     "end": 126.862
+    },
+    {
+     "w": "out",
+     "start": 126.862,
+     "end": 127.056
+    },
+    {
+     "w": "for",
+     "start": 127.056,
+     "end": 127.249
+    },
+    {
+     "w": "more",
+     "start": 127.249,
+     "end": 127.449
+    },
+    {
+     "w": "than",
+     "start": 127.449,
+     "end": 127.649
+    },
+    {
+     "w": "a",
+     "start": 127.649,
+     "end": 127.83
+    },
+    {
+     "w": "year.",
+     "start": 127.83,
+     "end": 128.03,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "text": "Retirement homes started Wii{Wee} *bowling* leagues.",
+   "start": 128.39,
+   "end": 130.69,
+   "words": [
+    {
+     "w": "Retirement",
+     "start": 128.39,
+     "end": 129.044
+    },
+    {
+     "w": "homes",
+     "start": 129.044,
+     "end": 129.395
+    },
+    {
+     "w": "started",
+     "start": 129.395,
+     "end": 129.759
+    },
+    {
+     "w": "Wii",
+     "start": 129.759,
+     "end": 129.962
+    },
+    {
+     "w": "bowling",
+     "start": 129.962,
+     "end": 130.326,
+     "key": true
+    },
+    {
+     "w": "leagues.",
+     "start": 130.326,
+     "end": 130.69
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "text": "Hospitals used it for *rehab.*",
+   "start": 131.01,
+   "end": 132.56,
+   "words": [
+    {
+     "w": "Hospitals",
+     "start": 131.01,
+     "end": 131.505
+    },
+    {
+     "w": "used",
+     "start": 131.505,
+     "end": 131.837
+    },
+    {
+     "w": "it",
+     "start": 131.837,
+     "end": 132.026
+    },
+    {
+     "w": "for",
+     "start": 132.026,
+     "end": 132.221
+    },
+    {
+     "w": "rehab.",
+     "start": 132.221,
+     "end": 132.56,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "text": "And Wii{Wee} Fit turned exercise into a *game*",
+   "start": 132.9,
+   "end": 135.67,
+   "words": [
+    {
+     "w": "And",
+     "start": 132.9,
+     "end": 133.153
+    },
+    {
+     "w": "Wii",
+     "start": 133.153,
+     "end": 133.407
+    },
+    {
+     "w": "Fit",
+     "start": 133.407,
+     "end": 133.66
+    },
+    {
+     "w": "turned",
+     "start": 133.66,
+     "end": 134.108
+    },
+    {
+     "w": "exercise",
+     "start": 134.108,
+     "end": 134.741
+    },
+    {
+     "w": "into",
+     "start": 134.741,
+     "end": 135.172
+    },
+    {
+     "w": "a",
+     "start": 135.172,
+     "end": 135.408
+    },
+    {
+     "w": "game",
+     "start": 135.408,
+     "end": 135.67,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "text": "that sold over *twenty* million copies.",
+   "start": 135.89,
+   "end": 137.69,
+   "words": [
+    {
+     "w": "that",
+     "start": 135.89,
+     "end": 136.094
+    },
+    {
+     "w": "sold",
+     "start": 136.094,
+     "end": 136.299
+    },
+    {
+     "w": "over",
+     "start": 136.299,
+     "end": 136.635
+    },
+    {
+     "w": "twenty",
+     "start": 136.635,
+     "end": 136.985,
+     "key": true
+    },
+    {
+     "w": "million",
+     "start": 136.985,
+     "end": 137.341
+    },
+    {
+     "w": "copies.",
+     "start": 137.341,
+     "end": 137.69
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "text": "People got so into it, they launched remotes into lamps, fans, and straight into their *TVs.*",
+   "start": 138.05,
+   "end": 143.58,
+   "words": [
+    {
+     "w": "People",
+     "start": 138.05,
+     "end": 138.354
+    },
+    {
+     "w": "got",
+     "start": 138.354,
+     "end": 138.526
+    },
+    {
+     "w": "so",
+     "start": 138.526,
+     "end": 138.692
+    },
+    {
+     "w": "into",
+     "start": 138.692,
+     "end": 138.984
+    },
+    {
+     "w": "it,",
+     "start": 138.984,
+     "end": 139.15
+    },
+    {
+     "w": "they",
+     "start": 139.44,
+     "end": 139.699
+    },
+    {
+     "w": "launched",
+     "start": 139.699,
+     "end": 140.158
+    },
+    {
+     "w": "remotes",
+     "start": 140.158,
+     "end": 140.777
+    },
+    {
+     "w": "into",
+     "start": 140.777,
+     "end": 141.203
+    },
+    {
+     "w": "lamps,",
+     "start": 141.203,
+     "end": 141.47,
+     "beat": "lamp"
+    },
+    {
+     "w": "fans,",
+     "start": 141.56,
+     "end": 141.99,
+     "beat": "fan"
+    },
+    {
+     "w": "and",
+     "start": 142.2,
+     "end": 142.433
+    },
+    {
+     "w": "straight",
+     "start": 142.433,
+     "end": 142.704,
+     "beat": "tv"
+    },
+    {
+     "w": "into",
+     "start": 142.704,
+     "end": 143.099
+    },
+    {
+     "w": "their",
+     "start": 143.099,
+     "end": 143.347
+    },
+    {
+     "w": "TVs.",
+     "start": 143.347,
+     "end": 143.58,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "text": "Nintendo had to offer replacements for over *three* million wrist straps.",
+   "start": 143.92,
+   "end": 147.37,
+   "words": [
+    {
+     "w": "Nintendo",
+     "start": 143.92,
+     "end": 144.42
+    },
+    {
+     "w": "had",
+     "start": 144.42,
+     "end": 144.621
+    },
+    {
+     "w": "to",
+     "start": 144.621,
+     "end": 144.814
+    },
+    {
+     "w": "offer",
+     "start": 144.814,
+     "end": 145.161
+    },
+    {
+     "w": "replacements",
+     "start": 145.161,
+     "end": 145.822
+    },
+    {
+     "w": "for",
+     "start": 145.822,
+     "end": 146.022
+    },
+    {
+     "w": "over",
+     "start": 146.022,
+     "end": 146.362
+    },
+    {
+     "w": "three",
+     "start": 146.362,
+     "end": 146.576,
+     "key": true
+    },
+    {
+     "w": "million",
+     "start": 146.576,
+     "end": 146.936
+    },
+    {
+     "w": "wrist",
+     "start": 146.936,
+     "end": 147.15
+    },
+    {
+     "w": "straps.",
+     "start": 147.15,
+     "end": 147.37
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "text": "By the end, the Wii{Wee} sold over a *hundred* and one million units — beating the PlayStation three at eighty-seven million, and the Xbox three sixty at eighty-four.",
+   "start": 147.75,
+   "end": 157.25,
+   "words": [
+    {
+     "w": "By",
+     "start": 147.75,
+     "end": 147.9
+    },
+    {
+     "w": "the",
+     "start": 147.9,
+     "end": 148.055
+    },
+    {
+     "w": "end,",
+     "start": 148.055,
+     "end": 148.21
+    },
+    {
+     "w": "the",
+     "start": 148.57,
+     "end": 148.776
+    },
+    {
+     "w": "Wii",
+     "start": 148.776,
+     "end": 148.982
+    },
+    {
+     "w": "sold",
+     "start": 148.982,
+     "end": 149.195
+    },
+    {
+     "w": "over",
+     "start": 149.195,
+     "end": 149.546
+    },
+    {
+     "w": "a",
+     "start": 149.546,
+     "end": 149.738
+    },
+    {
+     "w": "hundred",
+     "start": 149.738,
+     "end": 150.11,
+     "key": true,
+     "beat": "m101"
+    },
+    {
+     "w": "and",
+     "start": 150.11,
+     "end": 150.316
+    },
+    {
+     "w": "one",
+     "start": 150.316,
+     "end": 150.522
+    },
+    {
+     "w": "million",
+     "start": 150.522,
+     "end": 150.893
+    },
+    {
+     "w": "units",
+     "start": 150.893,
+     "end": 151.251
+    },
+    {
+     "w": "—",
+     "start": 151.251,
+     "end": 151.34
+    },
+    {
+     "w": "beating",
+     "start": 152.03,
+     "end": 152.381
+    },
+    {
+     "w": "the",
+     "start": 152.381,
+     "end": 152.577
+    },
+    {
+     "w": "PlayStation",
+     "start": 152.577,
+     "end": 153.084
+    },
+    {
+     "w": "three",
+     "start": 153.084,
+     "end": 153.292
+    },
+    {
+     "w": "at",
+     "start": 153.292,
+     "end": 153.481
+    },
+    {
+     "w": "eighty-seven",
+     "start": 153.481,
+     "end": 154.119
+    },
+    {
+     "w": "million,",
+     "start": 154.119,
+     "end": 154.47
+    },
+    {
+     "w": "and",
+     "start": 154.84,
+     "end": 155.097
+    },
+    {
+     "w": "the",
+     "start": 155.097,
+     "end": 155.355
+    },
+    {
+     "w": "Xbox",
+     "start": 155.355,
+     "end": 155.62
+    },
+    {
+     "w": "three",
+     "start": 155.62,
+     "end": 155.895
+    },
+    {
+     "w": "sixty",
+     "start": 155.895,
+     "end": 156.341
+    },
+    {
+     "w": "at",
+     "start": 156.341,
+     "end": 156.59
+    },
+    {
+     "w": "eighty-four.",
+     "start": 156.59,
+     "end": 157.25
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "text": "And Sony and Microsoft were *watching.*",
+   "start": 157.67,
+   "end": 159.5,
+   "words": [
+    {
+     "w": "And",
+     "start": 157.67,
+     "end": 157.871
+    },
+    {
+     "w": "Sony",
+     "start": 157.871,
+     "end": 158.213
+    },
+    {
+     "w": "and",
+     "start": 158.213,
+     "end": 158.414
+    },
+    {
+     "w": "Microsoft",
+     "start": 158.414,
+     "end": 158.924
+    },
+    {
+     "w": "were",
+     "start": 158.924,
+     "end": 159.131
+    },
+    {
+     "w": "watching.",
+     "start": 159.131,
+     "end": 159.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "text": "Sony launched PlayStation *Move,* a wand with a glowing ball on top.",
+   "start": 160.95,
+   "end": 164.97,
+   "words": [
+    {
+     "w": "Sony",
+     "start": 160.95,
+     "end": 161.386
+    },
+    {
+     "w": "launched",
+     "start": 161.386,
+     "end": 161.857
+    },
+    {
+     "w": "PlayStation",
+     "start": 161.857,
+     "end": 162.525
+    },
+    {
+     "w": "Move,",
+     "start": 162.525,
+     "end": 162.79,
+     "key": true
+    },
+    {
+     "w": "a",
+     "start": 163.15,
+     "end": 163.345
+    },
+    {
+     "w": "wand",
+     "start": 163.345,
+     "end": 163.56
+    },
+    {
+     "w": "with",
+     "start": 163.56,
+     "end": 163.775
+    },
+    {
+     "w": "a",
+     "start": 163.775,
+     "end": 163.97
+    },
+    {
+     "w": "glowing",
+     "start": 163.97,
+     "end": 164.345
+    },
+    {
+     "w": "ball",
+     "start": 164.345,
+     "end": 164.56
+    },
+    {
+     "w": "on",
+     "start": 164.56,
+     "end": 164.762
+    },
+    {
+     "w": "top.",
+     "start": 164.762,
+     "end": 164.97
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "text": "Microsoft went further, with *Kinect{Kih-nect}.*",
+   "start": 165.31,
+   "end": 167.56,
+   "words": [
+    {
+     "w": "Microsoft",
+     "start": 165.31,
+     "end": 165.825
+    },
+    {
+     "w": "went",
+     "start": 165.825,
+     "end": 166.034
+    },
+    {
+     "w": "further,",
+     "start": 166.034,
+     "end": 166.4
+    },
+    {
+     "w": "with",
+     "start": 166.77,
+     "end": 167.062
+    },
+    {
+     "w": "Kinect.",
+     "start": 167.062,
+     "end": 167.56,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "text": "No controller at all. Just your *body.*",
+   "start": 167.84,
+   "end": 170.14,
+   "words": [
+    {
+     "w": "No",
+     "start": 167.84,
+     "end": 168.012
+    },
+    {
+     "w": "controller",
+     "start": 168.012,
+     "end": 168.47
+    },
+    {
+     "w": "at",
+     "start": 168.47,
+     "end": 168.642
+    },
+    {
+     "w": "all.",
+     "start": 168.642,
+     "end": 168.82
+    },
+    {
+     "w": "Just",
+     "start": 169.52,
+     "end": 169.69
+    },
+    {
+     "w": "your",
+     "start": 169.69,
+     "end": 169.86
+    },
+    {
+     "w": "body.",
+     "start": 169.86,
+     "end": 170.14,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "text": "Kinect{Kih-nect} sold *eight* million units in its first sixty days,",
+   "start": 170.48,
+   "end": 173.73,
+   "words": [
+    {
+     "w": "Kinect",
+     "start": 170.48,
+     "end": 170.915
+    },
+    {
+     "w": "sold",
+     "start": 170.915,
+     "end": 171.169
+    },
+    {
+     "w": "eight",
+     "start": 171.169,
+     "end": 171.432,
+     "key": true
+    },
+    {
+     "w": "million",
+     "start": 171.432,
+     "end": 171.875
+    },
+    {
+     "w": "units",
+     "start": 171.875,
+     "end": 172.302
+    },
+    {
+     "w": "in",
+     "start": 172.302,
+     "end": 172.54
+    },
+    {
+     "w": "its",
+     "start": 172.54,
+     "end": 172.786
+    },
+    {
+     "w": "first",
+     "start": 172.786,
+     "end": 173.049
+    },
+    {
+     "w": "sixty",
+     "start": 173.049,
+     "end": 173.476
+    },
+    {
+     "w": "days,",
+     "start": 173.476,
+     "end": 173.73
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "text": "a Guinness world *record.*",
+   "start": 173.95,
+   "end": 175.11,
+   "words": [
+    {
+     "w": "a",
+     "start": 173.95,
+     "end": 174.143
+    },
+    {
+     "w": "Guinness",
+     "start": 174.143,
+     "end": 174.523
+    },
+    {
+     "w": "world",
+     "start": 174.523,
+     "end": 174.744
+    },
+    {
+     "w": "record.",
+     "start": 174.744,
+     "end": 175.11,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "text": "Suddenly, motion was the *future.* Dance, fitness, every console had to have it.",
+   "start": 175.49,
+   "end": 181.22,
+   "words": [
+    {
+     "w": "Suddenly,",
+     "start": 175.49,
+     "end": 176.137
+    },
+    {
+     "w": "motion",
+     "start": 176.137,
+     "end": 176.595
+    },
+    {
+     "w": "was",
+     "start": 176.595,
+     "end": 176.854
+    },
+    {
+     "w": "the",
+     "start": 176.854,
+     "end": 177.113
+    },
+    {
+     "w": "future.",
+     "start": 177.113,
+     "end": 177.57,
+     "key": true
+    },
+    {
+     "w": "Dance,",
+     "start": 177.96,
+     "end": 178.41,
+     "beat": "m52b"
+    },
+    {
+     "w": "fitness,",
+     "start": 178.41,
+     "end": 179.17
+    },
+    {
+     "w": "every",
+     "start": 179.59,
+     "end": 180.033,
+     "beat": "m52c"
+    },
+    {
+     "w": "console",
+     "start": 180.033,
+     "end": 180.488
+    },
+    {
+     "w": "had",
+     "start": 180.488,
+     "end": 180.673
+    },
+    {
+     "w": "to",
+     "start": 180.673,
+     "end": 180.851
+    },
+    {
+     "w": "have",
+     "start": 180.851,
+     "end": 181.042
+    },
+    {
+     "w": "it.",
+     "start": 181.042,
+     "end": 181.22
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "text": "But the shelves started filling up with cheap, *rushed* games.",
+   "start": 181.64,
+   "end": 185.03,
+   "words": [
+    {
+     "w": "But",
+     "start": 181.64,
+     "end": 181.821
+    },
+    {
+     "w": "the",
+     "start": 181.821,
+     "end": 182.001
+    },
+    {
+     "w": "shelves",
+     "start": 182.001,
+     "end": 182.326
+    },
+    {
+     "w": "started",
+     "start": 182.326,
+     "end": 182.651
+    },
+    {
+     "w": "filling",
+     "start": 182.651,
+     "end": 182.976
+    },
+    {
+     "w": "up",
+     "start": 182.976,
+     "end": 183.151
+    },
+    {
+     "w": "with",
+     "start": 183.151,
+     "end": 183.337
+    },
+    {
+     "w": "cheap,",
+     "start": 183.337,
+     "end": 183.53
+    },
+    {
+     "w": "rushed",
+     "start": 183.61,
+     "end": 184.327,
+     "key": true
+    },
+    {
+     "w": "games.",
+     "start": 184.327,
+     "end": 185.03
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "text": "Many barely worked. Gamers called it *waggle:* shake the remote and hope something happens.",
+   "start": 185.37,
+   "end": 191.16,
+   "words": [
+    {
+     "w": "Many",
+     "start": 185.37,
+     "end": 185.713
+    },
+    {
+     "w": "barely",
+     "start": 185.713,
+     "end": 186.204
+    },
+    {
+     "w": "worked.",
+     "start": 186.204,
+     "end": 186.56
+    },
+    {
+     "w": "Gamers",
+     "start": 187.22,
+     "end": 187.592
+    },
+    {
+     "w": "called",
+     "start": 187.592,
+     "end": 187.964
+    },
+    {
+     "w": "it",
+     "start": 187.964,
+     "end": 188.168
+    },
+    {
+     "w": "waggle:",
+     "start": 188.168,
+     "end": 188.54,
+     "key": true
+    },
+    {
+     "w": "shake",
+     "start": 188.99,
+     "end": 189.217
+    },
+    {
+     "w": "the",
+     "start": 189.217,
+     "end": 189.43
+    },
+    {
+     "w": "remote",
+     "start": 189.43,
+     "end": 189.806
+    },
+    {
+     "w": "and",
+     "start": 189.806,
+     "end": 190.018
+    },
+    {
+     "w": "hope",
+     "start": 190.018,
+     "end": 190.238
+    },
+    {
+     "w": "something",
+     "start": 190.238,
+     "end": 190.777
+    },
+    {
+     "w": "happens.",
+     "start": 190.777,
+     "end": 191.16
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "text": "And holding your arms up for an hour gets *tiring* fast.",
+   "start": 191.52,
+   "end": 194.6,
+   "words": [
+    {
+     "w": "And",
+     "start": 191.52,
+     "end": 191.763
+    },
+    {
+     "w": "holding",
+     "start": 191.763,
+     "end": 192.201
+    },
+    {
+     "w": "your",
+     "start": 192.201,
+     "end": 192.452
+    },
+    {
+     "w": "arms",
+     "start": 192.452,
+     "end": 192.703
+    },
+    {
+     "w": "up",
+     "start": 192.703,
+     "end": 192.938
+    },
+    {
+     "w": "for",
+     "start": 192.938,
+     "end": 193.182
+    },
+    {
+     "w": "an",
+     "start": 193.182,
+     "end": 193.417
+    },
+    {
+     "w": "hour",
+     "start": 193.417,
+     "end": 193.668
+    },
+    {
+     "w": "gets",
+     "start": 193.668,
+     "end": 193.919
+    },
+    {
+     "w": "tiring",
+     "start": 193.919,
+     "end": 194.349,
+     "key": true
+    },
+    {
+     "w": "fast.",
+     "start": 194.349,
+     "end": 194.6
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "text": "Hardcore players decided motion games were for *kids.*",
+   "start": 194.96,
+   "end": 197.95,
+   "words": [
+    {
+     "w": "Hardcore",
+     "start": 194.96,
+     "end": 195.417
+    },
+    {
+     "w": "players",
+     "start": 195.417,
+     "end": 195.699
+    },
+    {
+     "w": "decided",
+     "start": 195.699,
+     "end": 196.314
+    },
+    {
+     "w": "motion",
+     "start": 196.314,
+     "end": 196.754
+    },
+    {
+     "w": "games",
+     "start": 196.754,
+     "end": 197.186
+    },
+    {
+     "w": "were",
+     "start": 197.186,
+     "end": 197.443
+    },
+    {
+     "w": "for",
+     "start": 197.443,
+     "end": 197.693
+    },
+    {
+     "w": "kids.",
+     "start": 197.693,
+     "end": 197.95,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "text": "But the real threat wasn't Sony or Microsoft. It was something much *smaller.*",
+   "start": 198.37,
+   "end": 202.95,
+   "words": [
+    {
+     "w": "But",
+     "start": 198.37,
+     "end": 198.634
+    },
+    {
+     "w": "the",
+     "start": 198.634,
+     "end": 198.899
+    },
+    {
+     "w": "real",
+     "start": 198.899,
+     "end": 199.172
+    },
+    {
+     "w": "threat",
+     "start": 199.172,
+     "end": 199.463
+    },
+    {
+     "w": "wasn't",
+     "start": 199.463,
+     "end": 199.745
+    },
+    {
+     "w": "Sony",
+     "start": 199.745,
+     "end": 200.195
+    },
+    {
+     "w": "or",
+     "start": 200.195,
+     "end": 200.45
+    },
+    {
+     "w": "Microsoft.",
+     "start": 200.45,
+     "end": 201.12
+    },
+    {
+     "w": "It",
+     "start": 201.58,
+     "end": 201.761
+    },
+    {
+     "w": "was",
+     "start": 201.761,
+     "end": 201.947
+    },
+    {
+     "w": "something",
+     "start": 201.947,
+     "end": 202.421
+    },
+    {
+     "w": "much",
+     "start": 202.421,
+     "end": 202.614
+    },
+    {
+     "w": "smaller.",
+     "start": 202.614,
+     "end": 202.95,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s58",
+   "text": "In two thousand and seven, the *iPhone* arrived.",
+   "start": 203.6,
+   "end": 205.77,
+   "words": [
+    {
+     "w": "In",
+     "start": 203.6,
+     "end": 203.749
+    },
+    {
+     "w": "two",
+     "start": 203.749,
+     "end": 203.904
+    },
+    {
+     "w": "thousand",
+     "start": 203.904,
+     "end": 204.187
+    },
+    {
+     "w": "and",
+     "start": 204.187,
+     "end": 204.342
+    },
+    {
+     "w": "seven,",
+     "start": 204.342,
+     "end": 204.61
+    },
+    {
+     "w": "the",
+     "start": 204.79,
+     "end": 204.977
+    },
+    {
+     "w": "iPhone",
+     "start": 204.977,
+     "end": 205.308,
+     "key": true
+    },
+    {
+     "w": "arrived.",
+     "start": 205.308,
+     "end": 205.77
+    }
+   ]
+  },
+  {
+   "id": "s59",
+   "text": "A year later, the App *Store.*",
+   "start": 206.07,
+   "end": 207.5,
+   "words": [
+    {
+     "w": "A",
+     "start": 206.07,
+     "end": 206.226
+    },
+    {
+     "w": "year",
+     "start": 206.226,
+     "end": 206.4
+    },
+    {
+     "w": "later,",
+     "start": 206.4,
+     "end": 206.69
+    },
+    {
+     "w": "the",
+     "start": 206.91,
+     "end": 207.102
+    },
+    {
+     "w": "App",
+     "start": 207.102,
+     "end": 207.295
+    },
+    {
+     "w": "Store.",
+     "start": 207.295,
+     "end": 207.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s60",
+   "text": "And suddenly the casual players Nintendo had won had games in their *pockets.*",
+   "start": 207.84,
+   "end": 212.05,
+   "words": [
+    {
+     "w": "And",
+     "start": 207.84,
+     "end": 208.068
+    },
+    {
+     "w": "suddenly",
+     "start": 208.068,
+     "end": 208.638
+    },
+    {
+     "w": "the",
+     "start": 208.638,
+     "end": 208.866
+    },
+    {
+     "w": "casual",
+     "start": 208.866,
+     "end": 209.269
+    },
+    {
+     "w": "players",
+     "start": 209.269,
+     "end": 209.527
+    },
+    {
+     "w": "Nintendo",
+     "start": 209.527,
+     "end": 210.097
+    },
+    {
+     "w": "had",
+     "start": 210.097,
+     "end": 210.325
+    },
+    {
+     "w": "won",
+     "start": 210.325,
+     "end": 210.553
+    },
+    {
+     "w": "had",
+     "start": 210.553,
+     "end": 210.781
+    },
+    {
+     "w": "games",
+     "start": 210.781,
+     "end": 211.176
+    },
+    {
+     "w": "in",
+     "start": 211.176,
+     "end": 211.396
+    },
+    {
+     "w": "their",
+     "start": 211.396,
+     "end": 211.64
+    },
+    {
+     "w": "pockets.",
+     "start": 211.64,
+     "end": 212.05,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s61",
+   "text": "Cheap. Often *free.* Always with them.",
+   "start": 212.37,
+   "end": 215.2,
+   "words": [
+    {
+     "w": "Cheap.",
+     "start": 212.37,
+     "end": 212.7
+    },
+    {
+     "w": "Often",
+     "start": 213.17,
+     "end": 213.54
+    },
+    {
+     "w": "free.",
+     "start": 213.54,
+     "end": 213.76,
+     "key": true
+    },
+    {
+     "w": "Always",
+     "start": 214.33,
+     "end": 214.731
+    },
+    {
+     "w": "with",
+     "start": 214.731,
+     "end": 214.965
+    },
+    {
+     "w": "them.",
+     "start": 214.965,
+     "end": 215.2
+    }
+   ]
+  },
+  {
+   "id": "s62",
+   "text": "Why switch on a console in the living room, when you can play on the *bus?*",
+   "start": 215.54,
+   "end": 219.18,
+   "words": [
+    {
+     "w": "Why",
+     "start": 215.54,
+     "end": 215.739
+    },
+    {
+     "w": "switch",
+     "start": 215.739,
+     "end": 215.958
+    },
+    {
+     "w": "on",
+     "start": 215.958,
+     "end": 216.151
+    },
+    {
+     "w": "a",
+     "start": 216.151,
+     "end": 216.337
+    },
+    {
+     "w": "console",
+     "start": 216.337,
+     "end": 216.829
+    },
+    {
+     "w": "in",
+     "start": 216.829,
+     "end": 217.021
+    },
+    {
+     "w": "the",
+     "start": 217.021,
+     "end": 217.221
+    },
+    {
+     "w": "living",
+     "start": 217.221,
+     "end": 217.573
+    },
+    {
+     "w": "room,",
+     "start": 217.573,
+     "end": 217.778
+    },
+    {
+     "w": "when",
+     "start": 217.778,
+     "end": 217.984
+    },
+    {
+     "w": "you",
+     "start": 217.984,
+     "end": 218.184
+    },
+    {
+     "w": "can",
+     "start": 218.184,
+     "end": 218.383
+    },
+    {
+     "w": "play",
+     "start": 218.383,
+     "end": 218.589
+    },
+    {
+     "w": "on",
+     "start": 218.589,
+     "end": 218.781
+    },
+    {
+     "w": "the",
+     "start": 218.781,
+     "end": 218.981
+    },
+    {
+     "w": "bus?",
+     "start": 218.981,
+     "end": 219.18,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s63",
+   "text": "Then there was a problem hiding in plain sight. The Wii{Wee} maxed out at four-eighty-P — it couldn't output *HD.*",
+   "start": 219.56,
+   "end": 226.75,
+   "words": [
+    {
+     "w": "Then",
+     "start": 219.56,
+     "end": 219.78
+    },
+    {
+     "w": "there",
+     "start": 219.78,
+     "end": 220.007
+    },
+    {
+     "w": "was",
+     "start": 220.007,
+     "end": 220.221
+    },
+    {
+     "w": "a",
+     "start": 220.221,
+     "end": 220.419
+    },
+    {
+     "w": "problem",
+     "start": 220.419,
+     "end": 220.803
+    },
+    {
+     "w": "hiding",
+     "start": 220.803,
+     "end": 221.179
+    },
+    {
+     "w": "in",
+     "start": 221.179,
+     "end": 221.385
+    },
+    {
+     "w": "plain",
+     "start": 221.385,
+     "end": 221.613
+    },
+    {
+     "w": "sight.",
+     "start": 221.613,
+     "end": 221.84
+    },
+    {
+     "w": "The",
+     "start": 222.52,
+     "end": 222.772
+    },
+    {
+     "w": "Wii",
+     "start": 222.772,
+     "end": 223.024
+    },
+    {
+     "w": "maxed",
+     "start": 223.024,
+     "end": 223.46
+    },
+    {
+     "w": "out",
+     "start": 223.46,
+     "end": 223.712
+    },
+    {
+     "w": "at",
+     "start": 223.712,
+     "end": 223.956
+    },
+    {
+     "w": "four-eighty-P",
+     "start": 223.956,
+     "end": 224.611
+    },
+    {
+     "w": "—",
+     "start": 224.611,
+     "end": 224.72
+    },
+    {
+     "w": "it",
+     "start": 225.28,
+     "end": 225.574
+    },
+    {
+     "w": "couldn't",
+     "start": 225.574,
+     "end": 225.919
+    },
+    {
+     "w": "output",
+     "start": 225.919,
+     "end": 226.456
+    },
+    {
+     "w": "HD.",
+     "start": 226.456,
+     "end": 226.75,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s64",
+   "text": "Just as families bought big new flat-screens, Wii{Wee} games started looking *blurry.*",
+   "start": 227.09,
+   "end": 231.43,
+   "words": [
+    {
+     "w": "Just",
+     "start": 227.09,
+     "end": 227.321
+    },
+    {
+     "w": "as",
+     "start": 227.321,
+     "end": 227.537
+    },
+    {
+     "w": "families",
+     "start": 227.537,
+     "end": 228.095
+    },
+    {
+     "w": "bought",
+     "start": 228.095,
+     "end": 228.341
+    },
+    {
+     "w": "big",
+     "start": 228.341,
+     "end": 228.565
+    },
+    {
+     "w": "new",
+     "start": 228.565,
+     "end": 228.788
+    },
+    {
+     "w": "flat-screens,",
+     "start": 228.788,
+     "end": 229.22
+    },
+    {
+     "w": "Wii",
+     "start": 229.65,
+     "end": 229.87
+    },
+    {
+     "w": "games",
+     "start": 229.87,
+     "end": 230.251
+    },
+    {
+     "w": "started",
+     "start": 230.251,
+     "end": 230.646
+    },
+    {
+     "w": "looking",
+     "start": 230.646,
+     "end": 231.042
+    },
+    {
+     "w": "blurry.",
+     "start": 231.042,
+     "end": 231.43,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s65",
+   "text": "And here's the trap of a blue ocean. Non-gamers don't buy *many* games.",
+   "start": 231.81,
+   "end": 236.69,
+   "words": [
+    {
+     "w": "And",
+     "start": 231.81,
+     "end": 232
+    },
+    {
+     "w": "here's",
+     "start": 232,
+     "end": 232.329
+    },
+    {
+     "w": "the",
+     "start": 232.329,
+     "end": 232.518
+    },
+    {
+     "w": "trap",
+     "start": 232.518,
+     "end": 232.714
+    },
+    {
+     "w": "of",
+     "start": 232.714,
+     "end": 232.898
+    },
+    {
+     "w": "a",
+     "start": 232.898,
+     "end": 233.075
+    },
+    {
+     "w": "blue",
+     "start": 233.075,
+     "end": 233.271
+    },
+    {
+     "w": "ocean.",
+     "start": 233.271,
+     "end": 233.6
+    },
+    {
+     "w": "Non-gamers",
+     "start": 234.33,
+     "end": 235.077
+    },
+    {
+     "w": "don't",
+     "start": 235.077,
+     "end": 235.382
+    },
+    {
+     "w": "buy",
+     "start": 235.382,
+     "end": 235.677
+    },
+    {
+     "w": "many",
+     "start": 235.677,
+     "end": 236.179,
+     "key": true
+    },
+    {
+     "w": "games.",
+     "start": 236.179,
+     "end": 236.69
+    }
+   ]
+  },
+  {
+   "id": "s66",
+   "text": "They bought Wii{Wee} Sports, maybe Wii{Wee} Fit, and *stopped.*",
+   "start": 236.99,
+   "end": 240.08,
+   "words": [
+    {
+     "w": "They",
+     "start": 236.99,
+     "end": 237.481
+    },
+    {
+     "w": "bought",
+     "start": 237.481,
+     "end": 238.003
+    },
+    {
+     "w": "Wii",
+     "start": 238.003,
+     "end": 238.478
+    },
+    {
+     "w": "Sports,",
+     "start": 238.478,
+     "end": 239
+    },
+    {
+     "w": "maybe",
+     "start": 239.35,
+     "end": 239.545
+    },
+    {
+     "w": "Wii",
+     "start": 239.545,
+     "end": 239.727
+    },
+    {
+     "w": "Fit,",
+     "start": 239.727,
+     "end": 239.91
+    },
+    {
+     "w": "and",
+     "start": 240.01,
+     "end": 240.035
+    },
+    {
+     "w": "stopped.",
+     "start": 240.035,
+     "end": 240.08,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s67",
+   "text": "After its peak in the late two thousands, Wii{Wee} sales started *falling.*",
+   "start": 240.46,
+   "end": 243.99,
+   "words": [
+    {
+     "w": "After",
+     "start": 240.46,
+     "end": 240.766
+    },
+    {
+     "w": "its",
+     "start": 240.766,
+     "end": 240.942
+    },
+    {
+     "w": "peak",
+     "start": 240.942,
+     "end": 241.125
+    },
+    {
+     "w": "in",
+     "start": 241.125,
+     "end": 241.295
+    },
+    {
+     "w": "the",
+     "start": 241.295,
+     "end": 241.472
+    },
+    {
+     "w": "late",
+     "start": 241.472,
+     "end": 241.654
+    },
+    {
+     "w": "two",
+     "start": 241.654,
+     "end": 241.831
+    },
+    {
+     "w": "thousands,",
+     "start": 241.831,
+     "end": 242.16
+    },
+    {
+     "w": "Wii",
+     "start": 242.51,
+     "end": 242.744
+    },
+    {
+     "w": "sales",
+     "start": 242.744,
+     "end": 243.149
+    },
+    {
+     "w": "started",
+     "start": 243.149,
+     "end": 243.569
+    },
+    {
+     "w": "falling.",
+     "start": 243.569,
+     "end": 243.99,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s68",
+   "text": "A price cut from two forty-nine to one ninety-nine didn't *stop* the slide.",
+   "start": 244.31,
+   "end": 248.17,
+   "words": [
+    {
+     "w": "A",
+     "start": 244.31,
+     "end": 244.523
+    },
+    {
+     "w": "price",
+     "start": 244.523,
+     "end": 244.766
+    },
+    {
+     "w": "cut",
+     "start": 244.766,
+     "end": 244.994
+    },
+    {
+     "w": "from",
+     "start": 244.994,
+     "end": 245.229
+    },
+    {
+     "w": "two",
+     "start": 245.229,
+     "end": 245.457
+    },
+    {
+     "w": "forty-nine",
+     "start": 245.457,
+     "end": 246.035
+    },
+    {
+     "w": "to",
+     "start": 246.035,
+     "end": 246.255
+    },
+    {
+     "w": "one",
+     "start": 246.255,
+     "end": 246.483
+    },
+    {
+     "w": "ninety-nine",
+     "start": 246.483,
+     "end": 247.22
+    },
+    {
+     "w": "didn't",
+     "start": 247.22,
+     "end": 247.463
+    },
+    {
+     "w": "stop",
+     "start": 247.463,
+     "end": 247.699,
+     "key": true
+    },
+    {
+     "w": "the",
+     "start": 247.699,
+     "end": 247.927
+    },
+    {
+     "w": "slide.",
+     "start": 247.927,
+     "end": 248.17
+    }
+   ]
+  },
+  {
+   "id": "s69",
+   "text": "The people who came for the novelty *left* when the novelty wore off.",
+   "start": 248.53,
+   "end": 252.2,
+   "words": [
+    {
+     "w": "The",
+     "start": 248.53,
+     "end": 248.748
+    },
+    {
+     "w": "people",
+     "start": 248.748,
+     "end": 249.133
+    },
+    {
+     "w": "who",
+     "start": 249.133,
+     "end": 249.351
+    },
+    {
+     "w": "came",
+     "start": 249.351,
+     "end": 249.576
+    },
+    {
+     "w": "for",
+     "start": 249.576,
+     "end": 249.795
+    },
+    {
+     "w": "the",
+     "start": 249.795,
+     "end": 250.013
+    },
+    {
+     "w": "novelty",
+     "start": 250.013,
+     "end": 250.55
+    },
+    {
+     "w": "left",
+     "start": 250.55,
+     "end": 250.776,
+     "key": true,
+     "beat": "s69empty"
+    },
+    {
+     "w": "when",
+     "start": 250.776,
+     "end": 251.001
+    },
+    {
+     "w": "the",
+     "start": 251.001,
+     "end": 251.219
+    },
+    {
+     "w": "novelty",
+     "start": 251.219,
+     "end": 251.757
+    },
+    {
+     "w": "wore",
+     "start": 251.757,
+     "end": 251.982
+    },
+    {
+     "w": "off.",
+     "start": 251.982,
+     "end": 252.2
+    }
+   ]
+  },
+  {
+   "id": "s70",
+   "text": "And Nintendo needed something *new.*",
+   "start": 252.58,
+   "end": 254.23,
+   "words": [
+    {
+     "w": "And",
+     "start": 252.58,
+     "end": 252.768
+    },
+    {
+     "w": "Nintendo",
+     "start": 252.768,
+     "end": 253.236
+    },
+    {
+     "w": "needed",
+     "start": 253.236,
+     "end": 253.568
+    },
+    {
+     "w": "something",
+     "start": 253.568,
+     "end": 254.043
+    },
+    {
+     "w": "new.",
+     "start": 254.043,
+     "end": 254.23,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s71",
+   "text": "In two thousand and twelve, Nintendo launched the Wii{Wee} *U.*",
+   "start": 254.83,
+   "end": 257.63,
+   "words": [
+    {
+     "w": "In",
+     "start": 254.83,
+     "end": 254.987
+    },
+    {
+     "w": "two",
+     "start": 254.987,
+     "end": 255.15
+    },
+    {
+     "w": "thousand",
+     "start": 255.15,
+     "end": 255.448
+    },
+    {
+     "w": "and",
+     "start": 255.448,
+     "end": 255.611
+    },
+    {
+     "w": "twelve,",
+     "start": 255.611,
+     "end": 255.79
+    },
+    {
+     "w": "Nintendo",
+     "start": 256.05,
+     "end": 256.594
+    },
+    {
+     "w": "launched",
+     "start": 256.594,
+     "end": 256.992
+    },
+    {
+     "w": "the",
+     "start": 256.992,
+     "end": 257.21
+    },
+    {
+     "w": "Wii",
+     "start": 257.21,
+     "end": 257.427
+    },
+    {
+     "w": "U.",
+     "start": 257.427,
+     "end": 257.63,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s72",
+   "text": "The name *confused* everyone.",
+   "start": 257.97,
+   "end": 259.98,
+   "words": [
+    {
+     "w": "The",
+     "start": 257.97,
+     "end": 258.256
+    },
+    {
+     "w": "name",
+     "start": 258.256,
+     "end": 258.551
+    },
+    {
+     "w": "confused",
+     "start": 258.551,
+     "end": 259.266,
+     "key": true
+    },
+    {
+     "w": "everyone.",
+     "start": 259.266,
+     "end": 259.98
+    }
+   ]
+  },
+  {
+   "id": "s73",
+   "text": "Plenty of people thought it was just a *tablet* for their old Wii{Wee}.",
+   "start": 260.3,
+   "end": 262.98,
+   "words": [
+    {
+     "w": "Plenty",
+     "start": 260.3,
+     "end": 260.607
+    },
+    {
+     "w": "of",
+     "start": 260.607,
+     "end": 260.776
+    },
+    {
+     "w": "people",
+     "start": 260.776,
+     "end": 261.083
+    },
+    {
+     "w": "thought",
+     "start": 261.083,
+     "end": 261.28
+    },
+    {
+     "w": "it",
+     "start": 261.28,
+     "end": 261.449
+    },
+    {
+     "w": "was",
+     "start": 261.449,
+     "end": 261.623
+    },
+    {
+     "w": "just",
+     "start": 261.623,
+     "end": 261.802
+    },
+    {
+     "w": "a",
+     "start": 261.802,
+     "end": 261.965
+    },
+    {
+     "w": "tablet",
+     "start": 261.965,
+     "end": 262.272,
+     "key": true
+    },
+    {
+     "w": "for",
+     "start": 262.272,
+     "end": 262.446
+    },
+    {
+     "w": "their",
+     "start": 262.446,
+     "end": 262.632
+    },
+    {
+     "w": "old",
+     "start": 262.632,
+     "end": 262.806
+    },
+    {
+     "w": "Wii.",
+     "start": 262.806,
+     "end": 262.98
+    }
+   ]
+  },
+  {
+   "id": "s74",
+   "text": "It sold around thirteen and a half *million* units, one of Nintendo's worst-selling consoles ever.",
+   "start": 263.32,
+   "end": 268.89,
+   "words": [
+    {
+     "w": "It",
+     "start": 263.32,
+     "end": 263.536
+    },
+    {
+     "w": "sold",
+     "start": 263.536,
+     "end": 263.766
+    },
+    {
+     "w": "around",
+     "start": 263.766,
+     "end": 264.16
+    },
+    {
+     "w": "thirteen",
+     "start": 264.16,
+     "end": 264.57
+    },
+    {
+     "w": "and",
+     "start": 264.57,
+     "end": 264.793
+    },
+    {
+     "w": "a",
+     "start": 264.793,
+     "end": 265.001
+    },
+    {
+     "w": "half",
+     "start": 265.001,
+     "end": 265.232
+    },
+    {
+     "w": "million",
+     "start": 265.232,
+     "end": 265.633,
+     "key": true
+    },
+    {
+     "w": "units,",
+     "start": 265.633,
+     "end": 266.02
+    },
+    {
+     "w": "one",
+     "start": 266.28,
+     "end": 266.51
+    },
+    {
+     "w": "of",
+     "start": 266.51,
+     "end": 266.733
+    },
+    {
+     "w": "Nintendo's",
+     "start": 266.733,
+     "end": 267.316
+    },
+    {
+     "w": "worst-selling",
+     "start": 267.316,
+     "end": 267.923
+    },
+    {
+     "w": "consoles",
+     "start": 267.923,
+     "end": 268.499
+    },
+    {
+     "w": "ever.",
+     "start": 268.499,
+     "end": 268.89
+    }
+   ]
+  },
+  {
+   "id": "s75",
+   "text": "Right as the Wii{Wee} faded, in twenty twelve, Nintendo posted its first annual operating *loss* in decades — and the Wii{Wee} U only deepened the slump.",
+   "start": 269.25,
+   "end": 277.96,
+   "words": [
+    {
+     "w": "Right",
+     "start": 269.25,
+     "end": 269.452
+    },
+    {
+     "w": "as",
+     "start": 269.452,
+     "end": 269.634
+    },
+    {
+     "w": "the",
+     "start": 269.634,
+     "end": 269.823
+    },
+    {
+     "w": "Wii",
+     "start": 269.823,
+     "end": 270.012
+    },
+    {
+     "w": "faded,",
+     "start": 270.012,
+     "end": 270.34
+    },
+    {
+     "w": "in",
+     "start": 270.69,
+     "end": 271.837
+    },
+    {
+     "w": "twenty",
+     "start": 271.837,
+     "end": 273.934
+    },
+    {
+     "w": "twelve,",
+     "start": 273.934,
+     "end": 275.24
+    },
+    {
+     "w": "Nintendo",
+     "start": 275.82,
+     "end": 275.913
+    },
+    {
+     "w": "posted",
+     "start": 275.913,
+     "end": 275.978
+    },
+    {
+     "w": "its",
+     "start": 275.978,
+     "end": 276.015
+    },
+    {
+     "w": "first",
+     "start": 276.015,
+     "end": 276.055
+    },
+    {
+     "w": "annual",
+     "start": 276.055,
+     "end": 276.12
+    },
+    {
+     "w": "operating",
+     "start": 276.12,
+     "end": 276.239
+    },
+    {
+     "w": "loss",
+     "start": 276.239,
+     "end": 276.277,
+     "key": true
+    },
+    {
+     "w": "in",
+     "start": 276.277,
+     "end": 276.313
+    },
+    {
+     "w": "decades",
+     "start": 276.313,
+     "end": 276.404
+    },
+    {
+     "w": "—",
+     "start": 276.404,
+     "end": 276.42
+    },
+    {
+     "w": "and",
+     "start": 276.64,
+     "end": 276.769
+    },
+    {
+     "w": "the",
+     "start": 276.769,
+     "end": 276.899
+    },
+    {
+     "w": "Wii",
+     "start": 276.899,
+     "end": 277.028
+    },
+    {
+     "w": "U",
+     "start": 277.028,
+     "end": 277.149
+    },
+    {
+     "w": "only",
+     "start": 277.149,
+     "end": 277.369
+    },
+    {
+     "w": "deepened",
+     "start": 277.369,
+     "end": 277.693
+    },
+    {
+     "w": "the",
+     "start": 277.693,
+     "end": 277.822
+    },
+    {
+     "w": "slump.",
+     "start": 277.822,
+     "end": 277.96
+    }
+   ]
+  },
+  {
+   "id": "s76",
+   "text": "Microsoft made its own mistake. It packed Kinect{Kih-nect} into *every* Xbox One,",
+   "start": 278.38,
+   "end": 283.15,
+   "words": [
+    {
+     "w": "Microsoft",
+     "start": 278.38,
+     "end": 278.947
+    },
+    {
+     "w": "made",
+     "start": 278.947,
+     "end": 279.179
+    },
+    {
+     "w": "its",
+     "start": 279.179,
+     "end": 279.403
+    },
+    {
+     "w": "own",
+     "start": 279.403,
+     "end": 279.627
+    },
+    {
+     "w": "mistake.",
+     "start": 279.627,
+     "end": 280.03
+    },
+    {
+     "w": "It",
+     "start": 280.63,
+     "end": 280.859
+    },
+    {
+     "w": "packed",
+     "start": 280.859,
+     "end": 281.278
+    },
+    {
+     "w": "Kinect",
+     "start": 281.278,
+     "end": 281.696
+    },
+    {
+     "w": "into",
+     "start": 281.696,
+     "end": 282.099
+    },
+    {
+     "w": "every",
+     "start": 282.099,
+     "end": 282.668,
+     "key": true
+    },
+    {
+     "w": "Xbox",
+     "start": 282.668,
+     "end": 282.913
+    },
+    {
+     "w": "One,",
+     "start": 282.913,
+     "end": 283.15
+    }
+   ]
+  },
+  {
+   "id": "s77",
+   "text": "at four ninety-nine, a *hundred* dollars more expensive than the PlayStation four.",
+   "start": 283.39,
+   "end": 287.32,
+   "words": [
+    {
+     "w": "at",
+     "start": 283.39,
+     "end": 283.573
+    },
+    {
+     "w": "four",
+     "start": 283.573,
+     "end": 283.768
+    },
+    {
+     "w": "ninety-nine,",
+     "start": 283.768,
+     "end": 284.38
+    },
+    {
+     "w": "a",
+     "start": 284.65,
+     "end": 284.831
+    },
+    {
+     "w": "hundred",
+     "start": 284.831,
+     "end": 285.18,
+     "key": true
+    },
+    {
+     "w": "dollars",
+     "start": 285.18,
+     "end": 285.529
+    },
+    {
+     "w": "more",
+     "start": 285.529,
+     "end": 285.73
+    },
+    {
+     "w": "expensive",
+     "start": 285.73,
+     "end": 286.221
+    },
+    {
+     "w": "than",
+     "start": 286.221,
+     "end": 286.421
+    },
+    {
+     "w": "the",
+     "start": 286.421,
+     "end": 286.615
+    },
+    {
+     "w": "PlayStation",
+     "start": 286.615,
+     "end": 287.12
+    },
+    {
+     "w": "four.",
+     "start": 287.12,
+     "end": 287.32
+    }
+   ]
+  },
+  {
+   "id": "s78",
+   "text": "And not everyone wanted a *camera* always pointed at their couch.",
+   "start": 287.68,
+   "end": 290.91,
+   "words": [
+    {
+     "w": "And",
+     "start": 287.68,
+     "end": 287.878
+    },
+    {
+     "w": "not",
+     "start": 287.878,
+     "end": 288.076
+    },
+    {
+     "w": "everyone",
+     "start": 288.076,
+     "end": 288.572
+    },
+    {
+     "w": "wanted",
+     "start": 288.572,
+     "end": 288.922
+    },
+    {
+     "w": "a",
+     "start": 288.922,
+     "end": 289.107
+    },
+    {
+     "w": "camera",
+     "start": 289.107,
+     "end": 289.589,
+     "key": true
+    },
+    {
+     "w": "always",
+     "start": 289.589,
+     "end": 289.939
+    },
+    {
+     "w": "pointed",
+     "start": 289.939,
+     "end": 290.296
+    },
+    {
+     "w": "at",
+     "start": 290.296,
+     "end": 290.487
+    },
+    {
+     "w": "their",
+     "start": 290.487,
+     "end": 290.699
+    },
+    {
+     "w": "couch.",
+     "start": 290.699,
+     "end": 290.91
+    }
+   ]
+  },
+  {
+   "id": "s79",
+   "text": "Within a year, in twenty fourteen, Kinect{Kih-nect} was *out* of the box.",
+   "start": 291.25,
+   "end": 294.78,
+   "words": [
+    {
+     "w": "Within",
+     "start": 291.25,
+     "end": 291.562
+    },
+    {
+     "w": "a",
+     "start": 291.562,
+     "end": 291.727
+    },
+    {
+     "w": "year,",
+     "start": 291.727,
+     "end": 291.91
+    },
+    {
+     "w": "in",
+     "start": 292.17,
+     "end": 292.337
+    },
+    {
+     "w": "twenty",
+     "start": 292.337,
+     "end": 292.643
+    },
+    {
+     "w": "fourteen,",
+     "start": 292.643,
+     "end": 292.96
+    },
+    {
+     "w": "Kinect",
+     "start": 293.26,
+     "end": 293.659
+    },
+    {
+     "w": "was",
+     "start": 293.659,
+     "end": 293.885
+    },
+    {
+     "w": "out",
+     "start": 293.885,
+     "end": 294.11,
+     "key": true
+    },
+    {
+     "w": "of",
+     "start": 294.11,
+     "end": 294.329
+    },
+    {
+     "w": "the",
+     "start": 294.329,
+     "end": 294.554
+    },
+    {
+     "w": "box.",
+     "start": 294.554,
+     "end": 294.78
+    }
+   ]
+  },
+  {
+   "id": "s80",
+   "text": "By two thousand and seventeen, Microsoft *stopped* making it.",
+   "start": 295.1,
+   "end": 297.74,
+   "words": [
+    {
+     "w": "By",
+     "start": 295.1,
+     "end": 295.249
+    },
+    {
+     "w": "two",
+     "start": 295.249,
+     "end": 295.403
+    },
+    {
+     "w": "thousand",
+     "start": 295.403,
+     "end": 295.686
+    },
+    {
+     "w": "and",
+     "start": 295.686,
+     "end": 295.84
+    },
+    {
+     "w": "seventeen,",
+     "start": 295.84,
+     "end": 296.23
+    },
+    {
+     "w": "Microsoft",
+     "start": 296.45,
+     "end": 296.912
+    },
+    {
+     "w": "stopped",
+     "start": 296.912,
+     "end": 297.241,
+     "key": true
+    },
+    {
+     "w": "making",
+     "start": 297.241,
+     "end": 297.564
+    },
+    {
+     "w": "it.",
+     "start": 297.564,
+     "end": 297.74
+    }
+   ]
+  },
+  {
+   "id": "s81",
+   "text": "PlayStation Move faded *quietly* too.",
+   "start": 298.1,
+   "end": 300.03,
+   "words": [
+    {
+     "w": "PlayStation",
+     "start": 298.1,
+     "end": 298.714
+    },
+    {
+     "w": "Move",
+     "start": 298.714,
+     "end": 298.959
+    },
+    {
+     "w": "faded",
+     "start": 298.959,
+     "end": 299.368
+    },
+    {
+     "w": "quietly",
+     "start": 299.368,
+     "end": 299.794,
+     "key": true
+    },
+    {
+     "w": "too.",
+     "start": 299.794,
+     "end": 300.03
+    }
+   ]
+  },
+  {
+   "id": "s82a",
+   "text": "The motion revolution was *over.*",
+   "start": 300.43,
+   "end": 302.01,
+   "words": [
+    {
+     "w": "The",
+     "start": 300.43,
+     "end": 300.612
+    },
+    {
+     "w": "motion",
+     "start": 300.612,
+     "end": 300.932
+    },
+    {
+     "w": "revolution",
+     "start": 300.932,
+     "end": 301.52
+    },
+    {
+     "w": "was",
+     "start": 301.52,
+     "end": 301.701
+    },
+    {
+     "w": "over.",
+     "start": 301.701,
+     "end": 302.01,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s82b",
+   "text": "Or so it *seemed.*",
+   "start": 302.73,
+   "end": 303.88,
+   "words": [
+    {
+     "w": "Or",
+     "start": 302.73,
+     "end": 302.968
+    },
+    {
+     "w": "so",
+     "start": 302.968,
+     "end": 303.206
+    },
+    {
+     "w": "it",
+     "start": 303.206,
+     "end": 303.445
+    },
+    {
+     "w": "seemed.",
+     "start": 303.445,
+     "end": 303.88,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s83",
+   "text": "In two thousand and seventeen, Nintendo launched the *Switch.*",
+   "start": 304.56,
+   "end": 307.29,
+   "words": [
+    {
+     "w": "In",
+     "start": 304.56,
+     "end": 304.836
+    },
+    {
+     "w": "two",
+     "start": 304.836,
+     "end": 305.12
+    },
+    {
+     "w": "thousand",
+     "start": 305.12,
+     "end": 305.643
+    },
+    {
+     "w": "and",
+     "start": 305.643,
+     "end": 305.928
+    },
+    {
+     "w": "seventeen,",
+     "start": 305.928,
+     "end": 306.65
+    },
+    {
+     "w": "Nintendo",
+     "start": 306.79,
+     "end": 306.984
+    },
+    {
+     "w": "launched",
+     "start": 306.984,
+     "end": 307.127
+    },
+    {
+     "w": "the",
+     "start": 307.127,
+     "end": 307.205
+    },
+    {
+     "w": "Switch.",
+     "start": 307.205,
+     "end": 307.29,
+     "key": true,
+     "beat": "swclick"
+    }
+   ]
+  },
+  {
+   "id": "s84",
+   "text": "And look closely: the motion controls never *left.*",
+   "start": 307.63,
+   "end": 310.61,
+   "words": [
+    {
+     "w": "And",
+     "start": 307.63,
+     "end": 307.817
+    },
+    {
+     "w": "look",
+     "start": 307.817,
+     "end": 308.01
+    },
+    {
+     "w": "closely:",
+     "start": 308.01,
+     "end": 308.47
+    },
+    {
+     "w": "the",
+     "start": 309.07,
+     "end": 309.279
+    },
+    {
+     "w": "motion",
+     "start": 309.279,
+     "end": 309.648
+    },
+    {
+     "w": "controls",
+     "start": 309.648,
+     "end": 310.032
+    },
+    {
+     "w": "never",
+     "start": 310.032,
+     "end": 310.394
+    },
+    {
+     "w": "left.",
+     "start": 310.394,
+     "end": 310.61,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s85",
+   "text": "They just stopped being the main event. Now they help you *aim,* work out, add small moments.",
+   "start": 310.95,
+   "end": 316.41,
+   "words": [
+    {
+     "w": "They",
+     "start": 310.95,
+     "end": 311.147
+    },
+    {
+     "w": "just",
+     "start": 311.147,
+     "end": 311.344
+    },
+    {
+     "w": "stopped",
+     "start": 311.344,
+     "end": 311.688
+    },
+    {
+     "w": "being",
+     "start": 311.688,
+     "end": 311.891
+    },
+    {
+     "w": "the",
+     "start": 311.891,
+     "end": 312.082
+    },
+    {
+     "w": "main",
+     "start": 312.082,
+     "end": 312.279
+    },
+    {
+     "w": "event.",
+     "start": 312.279,
+     "end": 312.61
+    },
+    {
+     "w": "Now",
+     "start": 313.4,
+     "end": 313.601
+    },
+    {
+     "w": "they",
+     "start": 313.601,
+     "end": 313.809
+    },
+    {
+     "w": "help",
+     "start": 313.809,
+     "end": 314.017
+    },
+    {
+     "w": "you",
+     "start": 314.017,
+     "end": 314.219
+    },
+    {
+     "w": "aim,",
+     "start": 314.219,
+     "end": 314.42,
+     "key": true
+    },
+    {
+     "w": "work",
+     "start": 314.74,
+     "end": 314.959
+    },
+    {
+     "w": "out,",
+     "start": 314.959,
+     "end": 315.17
+    },
+    {
+     "w": "add",
+     "start": 315.48,
+     "end": 315.721
+    },
+    {
+     "w": "small",
+     "start": 315.721,
+     "end": 315.977
+    },
+    {
+     "w": "moments.",
+     "start": 315.977,
+     "end": 316.41
+    }
+   ]
+  },
+  {
+   "id": "s86",
+   "text": "The Switch sold over a *hundred* and fifty million units.",
+   "start": 316.75,
+   "end": 319.85,
+   "words": [
+    {
+     "w": "The",
+     "start": 316.75,
+     "end": 316.974
+    },
+    {
+     "w": "Switch",
+     "start": 316.974,
+     "end": 317.221
+    },
+    {
+     "w": "sold",
+     "start": 317.221,
+     "end": 317.452
+    },
+    {
+     "w": "over",
+     "start": 317.452,
+     "end": 317.833
+    },
+    {
+     "w": "a",
+     "start": 317.833,
+     "end": 318.042
+    },
+    {
+     "w": "hundred",
+     "start": 318.042,
+     "end": 318.446,
+     "key": true,
+     "beat": "m150"
+    },
+    {
+     "w": "and",
+     "start": 318.446,
+     "end": 318.67
+    },
+    {
+     "w": "fifty",
+     "start": 318.67,
+     "end": 319.058
+    },
+    {
+     "w": "million",
+     "start": 319.058,
+     "end": 319.462
+    },
+    {
+     "w": "units.",
+     "start": 319.462,
+     "end": 319.85
+    }
+   ]
+  },
+  {
+   "id": "s87",
+   "text": "Motion is in *VR* controllers,",
+   "start": 320.23,
+   "end": 321.98,
+   "words": [
+    {
+     "w": "Motion",
+     "start": 320.23,
+     "end": 320.655
+    },
+    {
+     "w": "is",
+     "start": 320.655,
+     "end": 320.888
+    },
+    {
+     "w": "in",
+     "start": 320.888,
+     "end": 321.121
+    },
+    {
+     "w": "VR",
+     "start": 321.121,
+     "end": 321.354,
+     "key": true
+    },
+    {
+     "w": "controllers,",
+     "start": 321.354,
+     "end": 321.98
+    }
+   ]
+  },
+  {
+   "id": "s88",
+   "text": "in the *gyroscope* in your phone,",
+   "start": 322.22,
+   "end": 323.6,
+   "words": [
+    {
+     "w": "in",
+     "start": 322.22,
+     "end": 322.396
+    },
+    {
+     "w": "the",
+     "start": 322.396,
+     "end": 322.579
+    },
+    {
+     "w": "gyroscope",
+     "start": 322.579,
+     "end": 323.041,
+     "key": true
+    },
+    {
+     "w": "in",
+     "start": 323.041,
+     "end": 323.217
+    },
+    {
+     "w": "your",
+     "start": 323.217,
+     "end": 323.405
+    },
+    {
+     "w": "phone,",
+     "start": 323.405,
+     "end": 323.6
+    }
+   ]
+  },
+  {
+   "id": "s89",
+   "text": "in every game you tilt, swing, or walk *around.*",
+   "start": 323.84,
+   "end": 326.47,
+   "words": [
+    {
+     "w": "in",
+     "start": 323.84,
+     "end": 324.016
+    },
+    {
+     "w": "every",
+     "start": 324.016,
+     "end": 324.452
+    },
+    {
+     "w": "game",
+     "start": 324.452,
+     "end": 324.64
+    },
+    {
+     "w": "you",
+     "start": 324.64,
+     "end": 324.822
+    },
+    {
+     "w": "tilt,",
+     "start": 324.822,
+     "end": 325.01
+    },
+    {
+     "w": "swing,",
+     "start": 325.29,
+     "end": 325.55
+    },
+    {
+     "w": "or",
+     "start": 325.55,
+     "end": 325.786
+    },
+    {
+     "w": "walk",
+     "start": 325.786,
+     "end": 326.039
+    },
+    {
+     "w": "around.",
+     "start": 326.039,
+     "end": 326.47,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s90",
+   "text": "Motion gaming didn't die. It stopped being a *gimmick* and became a *tool.*",
+   "start": 326.85,
+   "end": 330.76,
+   "words": [
+    {
+     "w": "Motion",
+     "start": 326.85,
+     "end": 327.219
+    },
+    {
+     "w": "gaming",
+     "start": 327.219,
+     "end": 327.588
+    },
+    {
+     "w": "didn't",
+     "start": 327.588,
+     "end": 327.811
+    },
+    {
+     "w": "die.",
+     "start": 327.811,
+     "end": 328.02
+    },
+    {
+     "w": "It",
+     "start": 328.71,
+     "end": 328.885
+    },
+    {
+     "w": "stopped",
+     "start": 328.885,
+     "end": 329.212
+    },
+    {
+     "w": "being",
+     "start": 329.212,
+     "end": 329.405
+    },
+    {
+     "w": "a",
+     "start": 329.405,
+     "end": 329.575
+    },
+    {
+     "w": "gimmick",
+     "start": 329.575,
+     "end": 329.901,
+     "key": true
+    },
+    {
+     "w": "and",
+     "start": 329.901,
+     "end": 330.083
+    },
+    {
+     "w": "became",
+     "start": 330.083,
+     "end": 330.403
+    },
+    {
+     "w": "a",
+     "start": 330.403,
+     "end": 330.573
+    },
+    {
+     "w": "tool.",
+     "start": 330.573,
+     "end": 330.76,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s92",
+   "text": "The Wii{Wee} did something no console had ever done. For a few years, it made everyone a *gamer.*",
+   "start": 334.56,
+   "end": 340.21,
+   "words": [
+    {
+     "w": "The",
+     "start": 334.56,
+     "end": 334.744
+    },
+    {
+     "w": "Wii",
+     "start": 334.744,
+     "end": 334.929
+    },
+    {
+     "w": "did",
+     "start": 334.929,
+     "end": 335.113
+    },
+    {
+     "w": "something",
+     "start": 335.113,
+     "end": 335.58
+    },
+    {
+     "w": "no",
+     "start": 335.58,
+     "end": 335.758
+    },
+    {
+     "w": "console",
+     "start": 335.758,
+     "end": 336.212
+    },
+    {
+     "w": "had",
+     "start": 336.212,
+     "end": 336.396
+    },
+    {
+     "w": "ever",
+     "start": 336.396,
+     "end": 336.71
+    },
+    {
+     "w": "done.",
+     "start": 336.71,
+     "end": 336.9
+    },
+    {
+     "w": "For",
+     "start": 337.83,
+     "end": 338.022
+    },
+    {
+     "w": "a",
+     "start": 338.022,
+     "end": 338.202
+    },
+    {
+     "w": "few",
+     "start": 338.202,
+     "end": 338.395
+    },
+    {
+     "w": "years,",
+     "start": 338.395,
+     "end": 338.6
+    },
+    {
+     "w": "it",
+     "start": 338.83,
+     "end": 339.016
+    },
+    {
+     "w": "made",
+     "start": 339.016,
+     "end": 339.215
+    },
+    {
+     "w": "everyone",
+     "start": 339.215,
+     "end": 339.697
+    },
+    {
+     "w": "a",
+     "start": 339.697,
+     "end": 339.876
+    },
+    {
+     "w": "gamer.",
+     "start": 339.876,
+     "end": 340.21,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s93",
+   "text": "But novelty can win people over. It can't *keep* them.",
+   "start": 340.63,
+   "end": 343.63,
+   "words": [
+    {
+     "w": "But",
+     "start": 340.63,
+     "end": 340.82
+    },
+    {
+     "w": "novelty",
+     "start": 340.82,
+     "end": 341.29
+    },
+    {
+     "w": "can",
+     "start": 341.29,
+     "end": 341.48
+    },
+    {
+     "w": "win",
+     "start": 341.48,
+     "end": 341.67
+    },
+    {
+     "w": "people",
+     "start": 341.67,
+     "end": 342.006
+    },
+    {
+     "w": "over.",
+     "start": 342.006,
+     "end": 342.33
+    },
+    {
+     "w": "It",
+     "start": 342.79,
+     "end": 342.99
+    },
+    {
+     "w": "can't",
+     "start": 342.99,
+     "end": 343.203
+    },
+    {
+     "w": "keep",
+     "start": 343.203,
+     "end": 343.417,
+     "key": true
+    },
+    {
+     "w": "them.",
+     "start": 343.417,
+     "end": 343.63
+    }
+   ]
+  },
+  {
+   "id": "s94",
+   "text": "The phone in your pocket did that *better.*",
+   "start": 344.01,
+   "end": 345.78,
+   "words": [
+    {
+     "w": "The",
+     "start": 344.01,
+     "end": 344.194
+    },
+    {
+     "w": "phone",
+     "start": 344.194,
+     "end": 344.39
+    },
+    {
+     "w": "in",
+     "start": 344.39,
+     "end": 344.567
+    },
+    {
+     "w": "your",
+     "start": 344.567,
+     "end": 344.757
+    },
+    {
+     "w": "pocket",
+     "start": 344.757,
+     "end": 345.082
+    },
+    {
+     "w": "did",
+     "start": 345.082,
+     "end": 345.266
+    },
+    {
+     "w": "that",
+     "start": 345.266,
+     "end": 345.455
+    },
+    {
+     "w": "better.",
+     "start": 345.455,
+     "end": 345.78,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s95",
+   "text": "The Wii{Wee} taught the whole industry one lesson: the next big thing isn't always more *power.*",
+   "start": 346.24,
+   "end": 351.21,
+   "words": [
+    {
+     "w": "The",
+     "start": 346.24,
+     "end": 346.409
+    },
+    {
+     "w": "Wii",
+     "start": 346.409,
+     "end": 346.579
+    },
+    {
+     "w": "taught",
+     "start": 346.579,
+     "end": 346.765
+    },
+    {
+     "w": "the",
+     "start": 346.765,
+     "end": 346.934
+    },
+    {
+     "w": "whole",
+     "start": 346.934,
+     "end": 347.228
+    },
+    {
+     "w": "industry",
+     "start": 347.228,
+     "end": 347.651
+    },
+    {
+     "w": "one",
+     "start": 347.651,
+     "end": 347.821
+    },
+    {
+     "w": "lesson:",
+     "start": 347.821,
+     "end": 348.12
+    },
+    {
+     "w": "the",
+     "start": 348.97,
+     "end": 349.202
+    },
+    {
+     "w": "next",
+     "start": 349.202,
+     "end": 349.441
+    },
+    {
+     "w": "big",
+     "start": 349.441,
+     "end": 349.673
+    },
+    {
+     "w": "thing",
+     "start": 349.673,
+     "end": 349.92
+    },
+    {
+     "w": "isn't",
+     "start": 349.92,
+     "end": 350.16
+    },
+    {
+     "w": "always",
+     "start": 350.16,
+     "end": 350.569
+    },
+    {
+     "w": "more",
+     "start": 350.569,
+     "end": 350.808
+    },
+    {
+     "w": "power.",
+     "start": 350.808,
+     "end": 351.21,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s96",
+   "text": "Sometimes it's just getting your grandma off the *couch.*",
+   "start": 351.65,
+   "end": 354.27,
+   "words": [
+    {
+     "w": "Sometimes",
+     "start": 351.65,
+     "end": 352.298
+    },
+    {
+     "w": "it's",
+     "start": 352.298,
+     "end": 352.501
+    },
+    {
+     "w": "just",
+     "start": 352.501,
+     "end": 352.71
+    },
+    {
+     "w": "getting",
+     "start": 352.71,
+     "end": 353.075
+    },
+    {
+     "w": "your",
+     "start": 353.075,
+     "end": 353.284
+    },
+    {
+     "w": "grandma",
+     "start": 353.284,
+     "end": 353.649
+    },
+    {
+     "w": "off",
+     "start": 353.649,
+     "end": 353.851
+    },
+    {
+     "w": "the",
+     "start": 353.851,
+     "end": 354.054
+    },
+    {
+     "w": "couch.",
+     "start": 354.054,
+     "end": 354.27,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "s97",
+   "text": "What tech trend should we cover *next?* Let us know in the comments, and subscribe for more.",
+   "start": 355.22,
+   "end": 359.49,
+   "words": [
+    {
+     "w": "What",
+     "start": 355.22,
+     "end": 355.435
+    },
+    {
+     "w": "tech",
+     "start": 355.435,
+     "end": 355.651
+    },
+    {
+     "w": "trend",
+     "start": 355.651,
+     "end": 355.873
+    },
+    {
+     "w": "should",
+     "start": 355.873,
+     "end": 356.102
+    },
+    {
+     "w": "we",
+     "start": 356.102,
+     "end": 356.304
+    },
+    {
+     "w": "cover",
+     "start": 356.304,
+     "end": 356.665
+    },
+    {
+     "w": "next?",
+     "start": 356.665,
+     "end": 356.88,
+     "key": true
+    },
+    {
+     "w": "Let",
+     "start": 357.42,
+     "end": 357.548
+    },
+    {
+     "w": "us",
+     "start": 357.548,
+     "end": 357.672
+    },
+    {
+     "w": "know",
+     "start": 357.672,
+     "end": 357.804
+    },
+    {
+     "w": "in",
+     "start": 357.804,
+     "end": 357.927
+    },
+    {
+     "w": "the",
+     "start": 357.927,
+     "end": 358.055
+    },
+    {
+     "w": "comments,",
+     "start": 358.055,
+     "end": 358.29
+    },
+    {
+     "w": "and",
+     "start": 358.65,
+     "end": 358.821
+    },
+    {
+     "w": "subscribe",
+     "start": 358.821,
+     "end": 359.141
+    },
+    {
+     "w": "for",
+     "start": 359.141,
+     "end": 359.313
+    },
+    {
+     "w": "more.",
+     "start": 359.313,
+     "end": 359.49
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "yr2006": 3.925,
+  "grandma": 9.991,
+  "rehab": 11.16,
+  "family": 12.683,
+  "weakest": 16.936,
+  "beat": 19.239,
+  "ps2": 40,
+  "gamecube": 42.648,
+  "tvrem": 74.311,
+  "sword": 75.989,
+  "racket": 77.651,
+  "wheel": 79.221,
+  "doc": 120.394,
+  "farm": 120.95,
+  "sen": 121.9,
+  "biz": 123.01,
+  "lamp": 141.203,
+  "fan": 141.56,
+  "tv": 142.433,
+  "m101": 149.738,
+  "m52b": 177.96,
+  "m52c": 179.59,
+  "s69empty": 250.55,
+  "swclick": 307.205,
+  "m150": 318.042,
+  "s3": 3.2,
+  "s4": 9.57,
+  "s5": 11.16,
+  "s6": 12.5,
+  "s7": 16.44,
+  "s8": 18.74,
+  "s9": 21.51,
+  "s10": 23.16,
+  "s11": 25.09,
+  "s12": 28.93,
+  "s13": 31.16,
+  "s14": 34.39,
+  "s15a": 38.3,
+  "s15b": 42.16,
+  "s16": 45.5,
+  "s17": 52.2,
+  "s18": 56.18,
+  "s19": 61.85,
+  "s20": 64.11,
+  "s21": 65.02,
+  "s22": 69.69,
+  "s23": 75.2,
+  "s24": 79.99,
+  "s25": 83.6,
+  "s26": 85.46,
+  "s28": 90.7,
+  "s29": 95.29,
+  "s30": 101.36,
+  "s31": 107.42,
+  "s32": 110.2,
+  "s33": 114.01,
+  "s34": 117.27,
+  "s35": 119.4,
+  "s36": 124.3,
+  "s37": 126.12,
+  "s38": 128.39,
+  "s39": 131.01,
+  "s40": 132.9,
+  "s41": 135.89,
+  "s42": 138.05,
+  "s43": 143.92,
+  "s44": 147.75,
+  "s45": 157.67,
+  "s47": 160.95,
+  "s48": 165.31,
+  "s49": 167.84,
+  "s50": 170.48,
+  "s51": 173.95,
+  "s52": 175.49,
+  "s53": 181.64,
+  "s54": 185.37,
+  "s55": 191.52,
+  "s56": 194.96,
+  "s57": 198.37,
+  "s58": 203.6,
+  "s59": 206.07,
+  "s60": 207.84,
+  "s61": 212.37,
+  "s62": 215.54,
+  "s63": 219.56,
+  "s64": 227.09,
+  "s65": 231.81,
+  "s66": 236.99,
+  "s67": 240.46,
+  "s68": 244.31,
+  "s69": 248.53,
+  "s70": 252.58,
+  "s71": 254.83,
+  "s72": 257.97,
+  "s73": 260.3,
+  "s74": 263.32,
+  "s75": 269.25,
+  "s76": 278.38,
+  "s77": 283.39,
+  "s78": 287.68,
+  "s79": 291.25,
+  "s80": 295.1,
+  "s81": 298.1,
+  "s82a": 300.43,
+  "s82b": 302.73,
+  "s83": 304.56,
+  "s84": 307.63,
+  "s85": 310.95,
+  "s86": 316.75,
+  "s87": 320.23,
+  "s88": 322.22,
+  "s89": 323.84,
+  "s90": 326.85,
+  "s92": 334.56,
+  "s93": 340.63,
+  "s94": 344.01,
+  "s95": 346.24,
+  "s96": 351.65,
+  "s97": 355.22
+ },
+ "sfx": [
+  {
+   "at": 0.25,
+   "id": "whoosh",
+   "gain": -6,
+   "t": 0.25
+  },
+  {
+   "at": 0.85,
+   "id": "snap",
+   "gain": -4,
+   "t": 0.85
+  },
+  {
+   "at": 2,
+   "id": "glass-crack",
+   "gain": -3,
+   "t": 2
+  },
+  {
+   "at": "yr2006",
+   "id": "boom",
+   "gain": -6,
+   "t": 3.925
+  },
+  {
+   "at": "s4",
+   "offset": 0.15,
+   "id": "strike",
+   "gain": -9,
+   "t": 9.72
+  },
+  {
+   "at": "s8",
+   "id": "flap-run",
+   "gain": -9,
+   "t": 18.74
+  },
+  {
+   "at": "s9",
+   "offset": -0.05,
+   "id": "boom",
+   "gain": -5,
+   "t": 21.46
+  },
+  {
+   "at": "s9",
+   "offset": 0.05,
+   "id": "rain-loop",
+   "gain": -12,
+   "t": 21.56
+  },
+  {
+   "at": "s11",
+   "offset": 0.45,
+   "id": "pencil",
+   "gain": -10,
+   "t": 25.54
+  },
+  {
+   "at": "s12",
+   "id": "thud",
+   "gain": -8,
+   "t": 28.93
+  },
+  {
+   "at": "s13",
+   "offset": 0.2,
+   "id": "whoosh-soft",
+   "gain": -12,
+   "t": 31.36
+  },
+  {
+   "at": "s14",
+   "id": "whoosh-soft",
+   "gain": -11,
+   "t": 34.39
+  },
+  {
+   "at": "ps2",
+   "id": "flap-run",
+   "gain": -10,
+   "t": 40
+  },
+  {
+   "at": "gamecube",
+   "id": "thunk",
+   "gain": -8,
+   "t": 42.648
+  },
+  {
+   "at": "s16",
+   "offset": 1.2,
+   "id": "chime",
+   "gain": -12,
+   "t": 46.7
+  },
+  {
+   "at": "s18",
+   "id": "splash",
+   "gain": -11,
+   "t": 56.18
+  },
+  {
+   "at": "s19",
+   "id": "whoosh-soft",
+   "gain": -10,
+   "t": 61.85
+  },
+  {
+   "at": "s21",
+   "offset": 0.7,
+   "id": "buzzer",
+   "gain": -14,
+   "t": 65.72
+  },
+  {
+   "at": "tvrem",
+   "id": "ping",
+   "gain": -10,
+   "t": 74.311
+  },
+  {
+   "at": "sword",
+   "id": "whoosh",
+   "gain": -7,
+   "t": 75.989
+  },
+  {
+   "at": "racket",
+   "id": "whoosh",
+   "gain": -7,
+   "t": 77.651
+  },
+  {
+   "at": "wheel",
+   "id": "whoosh-soft",
+   "gain": -9,
+   "t": 79.221
+  },
+  {
+   "at": "s25",
+   "id": "paper",
+   "gain": -11,
+   "t": 83.6
+  },
+  {
+   "at": "s26.end",
+   "offset": 0.35,
+   "id": "paper",
+   "gain": -9,
+   "t": 87.25
+  },
+  {
+   "at": "s26.end",
+   "offset": 0.85,
+   "id": "paper",
+   "gain": -9,
+   "t": 87.75
+  },
+  {
+   "at": "s26.end",
+   "offset": 1.35,
+   "id": "paper",
+   "gain": -9,
+   "t": 88.25
+  },
+  {
+   "at": "s26.end",
+   "offset": 1.9,
+   "id": "flap-run",
+   "gain": -8,
+   "t": 88.8
+  },
+  {
+   "at": "s26.end",
+   "offset": 2.45,
+   "id": "boom",
+   "gain": -5,
+   "t": 89.35
+  },
+  {
+   "at": "s29",
+   "offset": 0.3,
+   "id": "pop",
+   "gain": -8,
+   "t": 95.59
+  },
+  {
+   "at": "s30",
+   "offset": 0.9,
+   "id": "clink",
+   "gain": -11,
+   "t": 102.26
+  },
+  {
+   "at": "s31",
+   "offset": 0.35,
+   "id": "chime",
+   "gain": -9,
+   "t": 107.77
+  },
+  {
+   "at": "s32",
+   "offset": 0.6,
+   "id": "ping",
+   "gain": -11,
+   "t": 110.8
+  },
+  {
+   "at": "s36",
+   "id": "stamp",
+   "gain": -4,
+   "t": 124.3
+  },
+  {
+   "at": "s38",
+   "offset": 0.5,
+   "id": "strike",
+   "gain": -10,
+   "t": 128.89
+  },
+  {
+   "at": "s40",
+   "offset": 0.4,
+   "id": "pop",
+   "gain": -10,
+   "t": 133.3
+  },
+  {
+   "at": "s41",
+   "id": "flap-run",
+   "gain": -9,
+   "t": 135.89
+  },
+  {
+   "at": "lamp",
+   "id": "thunk",
+   "gain": -7,
+   "t": 141.203
+  },
+  {
+   "at": "fan",
+   "id": "clack",
+   "gain": -7,
+   "t": 141.56
+  },
+  {
+   "at": "tv",
+   "id": "glass-crack",
+   "gain": -7,
+   "t": 142.433
+  },
+  {
+   "at": "m101",
+   "id": "flap-run",
+   "gain": -8,
+   "t": 149.738
+  },
+  {
+   "at": "m101",
+   "offset": 0.65,
+   "id": "chime",
+   "gain": -9,
+   "t": 150.388
+  },
+  {
+   "at": "s45.end",
+   "offset": 0.25,
+   "id": "camera-flash",
+   "gain": -4,
+   "t": 159.75
+  },
+  {
+   "at": "s47",
+   "offset": 0.4,
+   "id": "lamp-click",
+   "gain": -9,
+   "t": 161.35
+  },
+  {
+   "at": "s48",
+   "offset": 0.3,
+   "id": "ping",
+   "gain": -10,
+   "t": 165.61
+  },
+  {
+   "at": "s50",
+   "id": "flap-run",
+   "gain": -10,
+   "t": 170.48
+  },
+  {
+   "at": "s51",
+   "id": "scale-ding",
+   "gain": -9,
+   "t": 173.95
+  },
+  {
+   "at": "s54",
+   "offset": 0.9,
+   "id": "whoosh-soft",
+   "gain": -10,
+   "t": 186.27
+  },
+  {
+   "at": "s57",
+   "offset": 0.1,
+   "id": "power-down",
+   "gain": -11,
+   "t": 198.47
+  },
+  {
+   "at": "s58",
+   "offset": 0.4,
+   "id": "ping",
+   "gain": -9,
+   "t": 204
+  },
+  {
+   "at": "s59",
+   "offset": 0.25,
+   "id": "pop",
+   "gain": -9,
+   "t": 206.32
+  },
+  {
+   "at": "s59",
+   "offset": 0.55,
+   "id": "pop",
+   "gain": -10,
+   "t": 206.62
+  },
+  {
+   "at": "s64",
+   "id": "whoosh-soft",
+   "gain": -11,
+   "t": 227.09
+  },
+  {
+   "at": "s68",
+   "id": "pencil",
+   "gain": -9,
+   "t": 244.31
+  },
+  {
+   "at": "s69empty",
+   "id": "thud",
+   "gain": -10,
+   "t": 250.55
+  },
+  {
+   "at": "s72",
+   "id": "pop",
+   "gain": -10,
+   "t": 257.97
+  },
+  {
+   "at": "s74",
+   "id": "thunk",
+   "gain": -9,
+   "t": 263.32
+  },
+  {
+   "at": "s75",
+   "offset": 0.8,
+   "id": "pencil",
+   "gain": -9,
+   "t": 270.05
+  },
+  {
+   "at": "s77",
+   "id": "pop",
+   "gain": -9,
+   "t": 283.39
+  },
+  {
+   "at": "s79",
+   "id": "paper",
+   "gain": -10,
+   "t": 291.25
+  },
+  {
+   "at": "s80",
+   "id": "thud",
+   "gain": -8,
+   "t": 295.1
+  },
+  {
+   "at": "s82a",
+   "offset": 0.35,
+   "id": "power-down",
+   "gain": -9,
+   "t": 300.78
+  },
+  {
+   "at": "s83",
+   "offset": -0.05,
+   "id": "joy-click",
+   "gain": -3,
+   "t": 304.51
+  },
+  {
+   "at": "swclick",
+   "id": "joy-click",
+   "gain": -5,
+   "t": 307.205
+  },
+  {
+   "at": "m150",
+   "id": "flap-run",
+   "gain": -8,
+   "t": 318.042
+  },
+  {
+   "at": "m150",
+   "offset": 0.65,
+   "id": "chime",
+   "gain": -9,
+   "t": 318.692
+  },
+  {
+   "at": "s87",
+   "id": "whoosh",
+   "gain": -9,
+   "t": 320.23
+  },
+  {
+   "at": "s90.end",
+   "offset": 0.4,
+   "id": "whoosh",
+   "gain": -8,
+   "t": 331.16
+  },
+  {
+   "at": "s90.end",
+   "offset": 1.8,
+   "id": "pop",
+   "gain": -6,
+   "t": 332.56
+  },
+  {
+   "at": "s90.end",
+   "offset": 2,
+   "id": "chime",
+   "gain": -9,
+   "t": 332.76
+  },
+  {
+   "at": "s92",
+   "id": "whoosh-soft",
+   "gain": -12,
+   "t": 334.56
+  },
+  {
+   "at": "s95",
+   "offset": 1.2,
+   "id": "power-down",
+   "gain": -12,
+   "t": 347.44
+  },
+  {
+   "at": "s96",
+   "offset": 0.2,
+   "id": "chime",
+   "gain": -10,
+   "t": 351.85
+  },
+  {
+   "at": "s97",
+   "id": "ping",
+   "gain": -11,
+   "t": 355.22
+  }
+ ]
+}

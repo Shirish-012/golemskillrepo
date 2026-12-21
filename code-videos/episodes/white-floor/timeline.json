@@ -1,0 +1,1245 @@
+{
+ "version": 1,
+ "slug": "white-floor",
+ "voice": "gemini:Sadachbia",
+ "duration": 52.93,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "They painted their truck floor *white*...",
+   "start": 0.15,
+   "end": 2.27,
+   "words": [
+    {
+     "w": "They",
+     "start": 0.15,
+     "end": 0.459
+    },
+    {
+     "w": "painted",
+     "start": 0.459,
+     "end": 0.996
+    },
+    {
+     "w": "their",
+     "start": 0.996,
+     "end": 1.315
+    },
+    {
+     "w": "truck",
+     "start": 1.315,
+     "end": 1.633
+    },
+    {
+     "w": "floor",
+     "start": 1.633,
+     "end": 1.952
+    },
+    {
+     "w": "white...",
+     "start": 1.952,
+     "end": 2.27,
+     "key": true,
+     "beat": "white"
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "text": "and *rewrote* British cycling history.",
+   "start": 2.39,
+   "end": 4.27,
+   "words": [
+    {
+     "w": "and",
+     "start": 2.39,
+     "end": 2.602
+    },
+    {
+     "w": "rewrote",
+     "start": 2.602,
+     "end": 2.984,
+     "key": true,
+     "beat": "rewrote"
+    },
+    {
+     "w": "British",
+     "start": 2.984,
+     "end": 3.365
+    },
+    {
+     "w": "cycling",
+     "start": 3.365,
+     "end": 3.747
+    },
+    {
+     "w": "history.",
+     "start": 3.747,
+     "end": 4.27
+    }
+   ]
+  },
+  {
+   "id": "slump",
+   "text": "For decades, Britain *lagged* far behind in pro cycling.",
+   "start": 4.53,
+   "end": 7.39,
+   "words": [
+    {
+     "w": "For",
+     "start": 4.53,
+     "end": 4.922
+    },
+    {
+     "w": "decades,",
+     "start": 4.922,
+     "end": 5.89
+    },
+    {
+     "w": "Britain",
+     "start": 5.99,
+     "end": 6.24
+    },
+    {
+     "w": "lagged",
+     "start": 6.24,
+     "end": 6.484,
+     "key": true,
+     "beat": "lagged"
+    },
+    {
+     "w": "far",
+     "start": 6.484,
+     "end": 6.623
+    },
+    {
+     "w": "behind",
+     "start": 6.623,
+     "end": 6.868
+    },
+    {
+     "w": "in",
+     "start": 6.868,
+     "end": 7.002
+    },
+    {
+     "w": "pro",
+     "start": 7.002,
+     "end": 7.14
+    },
+    {
+     "w": "cycling.",
+     "start": 7.14,
+     "end": 7.39
+    }
+   ]
+  },
+  {
+   "id": "refuse",
+   "text": "One top bike maker reportedly *refused* to sell to them, worried it would hurt sales.",
+   "start": 7.57,
+   "end": 11.89,
+   "words": [
+    {
+     "w": "One",
+     "start": 7.57,
+     "end": 7.752
+    },
+    {
+     "w": "top",
+     "start": 7.752,
+     "end": 7.935
+    },
+    {
+     "w": "bike",
+     "start": 7.935,
+     "end": 8.124
+    },
+    {
+     "w": "maker",
+     "start": 8.124,
+     "end": 8.44
+    },
+    {
+     "w": "reportedly",
+     "start": 8.44,
+     "end": 9.03
+    },
+    {
+     "w": "refused",
+     "start": 9.03,
+     "end": 9.48,
+     "key": true,
+     "beat": "refused"
+    },
+    {
+     "w": "to",
+     "start": 9.48,
+     "end": 9.656
+    },
+    {
+     "w": "sell",
+     "start": 9.656,
+     "end": 9.845
+    },
+    {
+     "w": "to",
+     "start": 9.845,
+     "end": 10.021
+    },
+    {
+     "w": "them,",
+     "start": 10.021,
+     "end": 10.21
+    },
+    {
+     "w": "worried",
+     "start": 10.65,
+     "end": 10.988
+    },
+    {
+     "w": "it",
+     "start": 10.988,
+     "end": 11.17
+    },
+    {
+     "w": "would",
+     "start": 11.17,
+     "end": 11.37
+    },
+    {
+     "w": "hurt",
+     "start": 11.37,
+     "end": 11.564
+    },
+    {
+     "w": "sales.",
+     "start": 11.564,
+     "end": 11.89
+    }
+   ]
+  },
+  {
+   "id": "coach",
+   "text": "In 2003, coach Dave Brailsford{Bralesford} arrived with one idea.",
+   "start": 12.15,
+   "end": 15.81,
+   "words": [
+    {
+     "w": "In",
+     "start": 12.15,
+     "end": 12.311
+    },
+    {
+     "w": "2003,",
+     "start": 12.311,
+     "end": 13.06,
+     "beat": "y2003"
+    },
+    {
+     "w": "coach",
+     "start": 13.37,
+     "end": 13.625
+    },
+    {
+     "w": "Dave",
+     "start": 13.625,
+     "end": 13.872
+    },
+    {
+     "w": "Brailsford",
+     "start": 13.872,
+     "end": 14.327
+    },
+    {
+     "w": "arrived",
+     "start": 14.327,
+     "end": 14.917
+    },
+    {
+     "w": "with",
+     "start": 14.917,
+     "end": 15.164
+    },
+    {
+     "w": "one",
+     "start": 15.164,
+     "end": 15.403
+    },
+    {
+     "w": "idea.",
+     "start": 15.403,
+     "end": 15.81,
+     "beat": "oneidea"
+    }
+   ]
+  },
+  {
+   "id": "idea",
+   "text": "Improve everything by *one* *percent.* *Marginal* *gains.*",
+   "start": 15.99,
+   "end": 19.53,
+   "words": [
+    {
+     "w": "Improve",
+     "start": 15.99,
+     "end": 16.401
+    },
+    {
+     "w": "everything",
+     "start": 16.401,
+     "end": 17.14
+    },
+    {
+     "w": "by",
+     "start": 17.14,
+     "end": 17.36
+    },
+    {
+     "w": "one",
+     "start": 17.36,
+     "end": 17.589,
+     "key": true,
+     "beat": "onepct"
+    },
+    {
+     "w": "percent.",
+     "start": 17.589,
+     "end": 18,
+     "key": true
+    },
+    {
+     "w": "Marginal",
+     "start": 18.63,
+     "end": 19.261,
+     "key": true,
+     "beat": "marginal"
+    },
+    {
+     "w": "gains.",
+     "start": 19.261,
+     "end": 19.53,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "text": "Lighter *seats.* Better massage *gel.* Alcohol on *tires* for grip.",
+   "start": 19.77,
+   "end": 23.99,
+   "words": [
+    {
+     "w": "Lighter",
+     "start": 19.77,
+     "end": 20.235
+    },
+    {
+     "w": "seats.",
+     "start": 20.235,
+     "end": 20.51,
+     "key": true,
+     "beat": "seats"
+    },
+    {
+     "w": "Better",
+     "start": 20.99,
+     "end": 21.338
+    },
+    {
+     "w": "massage",
+     "start": 21.338,
+     "end": 21.693
+    },
+    {
+     "w": "gel.",
+     "start": 21.693,
+     "end": 21.89,
+     "key": true,
+     "beat": "gel"
+    },
+    {
+     "w": "Alcohol",
+     "start": 22.44,
+     "end": 22.971
+    },
+    {
+     "w": "on",
+     "start": 22.971,
+     "end": 23.179
+    },
+    {
+     "w": "tires",
+     "start": 23.179,
+     "end": 23.552,
+     "key": true,
+     "beat": "tires"
+    },
+    {
+     "w": "for",
+     "start": 23.552,
+     "end": 23.768
+    },
+    {
+     "w": "grip.",
+     "start": 23.768,
+     "end": 23.99
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "text": "The best *pillow* for each rider, carried to every hotel.",
+   "start": 24.19,
+   "end": 27.06,
+   "words": [
+    {
+     "w": "The",
+     "start": 24.19,
+     "end": 24.372
+    },
+    {
+     "w": "best",
+     "start": 24.372,
+     "end": 24.561
+    },
+    {
+     "w": "pillow",
+     "start": 24.561,
+     "end": 24.883,
+     "key": true,
+     "beat": "pillow"
+    },
+    {
+     "w": "for",
+     "start": 24.883,
+     "end": 25.065
+    },
+    {
+     "w": "each",
+     "start": 25.065,
+     "end": 25.254
+    },
+    {
+     "w": "rider,",
+     "start": 25.254,
+     "end": 25.57
+    },
+    {
+     "w": "carried",
+     "start": 25.83,
+     "end": 26.151
+    },
+    {
+     "w": "to",
+     "start": 26.151,
+     "end": 26.323
+    },
+    {
+     "w": "every",
+     "start": 26.323,
+     "end": 26.751
+    },
+    {
+     "w": "hotel.",
+     "start": 26.751,
+     "end": 27.06
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "text": "A *surgeon* taught them handwashing, so they got sick less.",
+   "start": 27.26,
+   "end": 29.96,
+   "words": [
+    {
+     "w": "A",
+     "start": 27.26,
+     "end": 27.474
+    },
+    {
+     "w": "surgeon",
+     "start": 27.474,
+     "end": 27.886,
+     "key": true,
+     "beat": "surgeon"
+    },
+    {
+     "w": "taught",
+     "start": 27.886,
+     "end": 28.138
+    },
+    {
+     "w": "them",
+     "start": 28.138,
+     "end": 28.375
+    },
+    {
+     "w": "handwashing,",
+     "start": 28.375,
+     "end": 28.97
+    },
+    {
+     "w": "so",
+     "start": 29.11,
+     "end": 29.272
+    },
+    {
+     "w": "they",
+     "start": 29.272,
+     "end": 29.446
+    },
+    {
+     "w": "got",
+     "start": 29.446,
+     "end": 29.613
+    },
+    {
+     "w": "sick",
+     "start": 29.613,
+     "end": 29.787
+    },
+    {
+     "w": "less.",
+     "start": 29.787,
+     "end": 29.96
+    }
+   ]
+  },
+  {
+   "id": "dust",
+   "text": "And that *white* *floor*? To spot tiny specks of *dust* before they hurt the bikes.",
+   "start": 30.16,
+   "end": 34.16,
+   "words": [
+    {
+     "w": "And",
+     "start": 30.16,
+     "end": 30.359
+    },
+    {
+     "w": "that",
+     "start": 30.359,
+     "end": 30.565
+    },
+    {
+     "w": "white",
+     "start": 30.565,
+     "end": 30.778,
+     "key": true,
+     "beat": "floor"
+    },
+    {
+     "w": "floor?",
+     "start": 30.778,
+     "end": 30.99,
+     "key": true
+    },
+    {
+     "w": "To",
+     "start": 31.47,
+     "end": 31.665
+    },
+    {
+     "w": "spot",
+     "start": 31.665,
+     "end": 31.872
+    },
+    {
+     "w": "tiny",
+     "start": 31.872,
+     "end": 32.215
+    },
+    {
+     "w": "specks",
+     "start": 32.215,
+     "end": 32.436
+    },
+    {
+     "w": "of",
+     "start": 32.436,
+     "end": 32.631
+    },
+    {
+     "w": "dust",
+     "start": 32.631,
+     "end": 32.838,
+     "key": true,
+     "beat": "dust"
+    },
+    {
+     "w": "before",
+     "start": 32.838,
+     "end": 33.194
+    },
+    {
+     "w": "they",
+     "start": 33.194,
+     "end": 33.402
+    },
+    {
+     "w": "hurt",
+     "start": 33.402,
+     "end": 33.61
+    },
+    {
+     "w": "the",
+     "start": 33.61,
+     "end": 33.811
+    },
+    {
+     "w": "bikes.",
+     "start": 33.811,
+     "end": 34.16
+    }
+   ]
+  },
+  {
+   "id": "stack",
+   "text": "Alone, none of it did much. Together, it *stacked* up.",
+   "start": 34.42,
+   "end": 37.83,
+   "words": [
+    {
+     "w": "Alone,",
+     "start": 34.42,
+     "end": 35.92
+    },
+    {
+     "w": "none",
+     "start": 36.42,
+     "end": 36.527
+    },
+    {
+     "w": "of",
+     "start": 36.527,
+     "end": 36.628
+    },
+    {
+     "w": "it",
+     "start": 36.628,
+     "end": 36.729
+    },
+    {
+     "w": "did",
+     "start": 36.729,
+     "end": 36.833
+    },
+    {
+     "w": "much.",
+     "start": 36.833,
+     "end": 36.94
+    },
+    {
+     "w": "Together,",
+     "start": 37.07,
+     "end": 37.56
+    },
+    {
+     "w": "it",
+     "start": 37.64,
+     "end": 37.689
+    },
+    {
+     "w": "stacked",
+     "start": 37.689,
+     "end": 37.781,
+     "key": true,
+     "beat": "stacked"
+    },
+    {
+     "w": "up.",
+     "start": 37.781,
+     "end": 37.83
+    }
+   ]
+  },
+  {
+   "id": "olympics",
+   "text": "Five years later, at the 2008 Olympics, Britain took *seven* of *ten* track golds.",
+   "start": 38.07,
+   "end": 42.72,
+   "words": [
+    {
+     "w": "Five",
+     "start": 38.07,
+     "end": 38.288
+    },
+    {
+     "w": "years",
+     "start": 38.288,
+     "end": 38.514
+    },
+    {
+     "w": "later,",
+     "start": 38.514,
+     "end": 38.88
+    },
+    {
+     "w": "at",
+     "start": 38.99,
+     "end": 39.115
+    },
+    {
+     "w": "the",
+     "start": 39.115,
+     "end": 39.244
+    },
+    {
+     "w": "2008",
+     "start": 39.244,
+     "end": 39.827,
+     "beat": "y2008"
+    },
+    {
+     "w": "Olympics,",
+     "start": 39.827,
+     "end": 40.15
+    },
+    {
+     "w": "Britain",
+     "start": 40.51,
+     "end": 40.969
+    },
+    {
+     "w": "took",
+     "start": 40.969,
+     "end": 41.233
+    },
+    {
+     "w": "seven",
+     "start": 41.233,
+     "end": 41.675,
+     "key": true,
+     "beat": "seven"
+    },
+    {
+     "w": "of",
+     "start": 41.675,
+     "end": 41.921
+    },
+    {
+     "w": "ten",
+     "start": 41.921,
+     "end": 42.176,
+     "key": true
+    },
+    {
+     "w": "track",
+     "start": 42.176,
+     "end": 42.448
+    },
+    {
+     "w": "golds.",
+     "start": 42.448,
+     "end": 42.72
+    }
+   ]
+  },
+  {
+   "id": "tour",
+   "text": "In 2012, a British rider won the *Tour* *de* *France* for the first time.",
+   "start": 42.94,
+   "end": 46.58,
+   "words": [
+    {
+     "w": "In",
+     "start": 42.94,
+     "end": 43.112
+    },
+    {
+     "w": "2012,",
+     "start": 43.112,
+     "end": 43.91,
+     "beat": "y2012"
+    },
+    {
+     "w": "a",
+     "start": 44.17,
+     "end": 44.335
+    },
+    {
+     "w": "British",
+     "start": 44.335,
+     "end": 44.652
+    },
+    {
+     "w": "rider",
+     "start": 44.652,
+     "end": 44.958
+    },
+    {
+     "w": "won",
+     "start": 44.958,
+     "end": 45.134
+    },
+    {
+     "w": "the",
+     "start": 45.134,
+     "end": 45.31
+    },
+    {
+     "w": "Tour",
+     "start": 45.31,
+     "end": 45.493,
+     "key": true,
+     "beat": "tour"
+    },
+    {
+     "w": "de",
+     "start": 45.493,
+     "end": 45.663,
+     "key": true
+    },
+    {
+     "w": "France",
+     "start": 45.663,
+     "end": 45.857,
+     "key": true
+    },
+    {
+     "w": "for",
+     "start": 45.857,
+     "end": 46.033
+    },
+    {
+     "w": "the",
+     "start": 46.033,
+     "end": 46.21
+    },
+    {
+     "w": "first",
+     "start": 46.21,
+     "end": 46.398
+    },
+    {
+     "w": "time.",
+     "start": 46.398,
+     "end": 46.58
+    }
+   ]
+  },
+  {
+   "id": "moral",
+   "text": "Big wins rarely come from giant leaps. Sometimes they come from a *hundred* *tiny* *ones.*",
+   "start": 46.84,
+   "end": 51.55,
+   "words": [
+    {
+     "w": "Big",
+     "start": 46.84,
+     "end": 47.083
+    },
+    {
+     "w": "wins",
+     "start": 47.083,
+     "end": 47.335
+    },
+    {
+     "w": "rarely",
+     "start": 47.335,
+     "end": 47.927
+    },
+    {
+     "w": "come",
+     "start": 47.927,
+     "end": 48.179
+    },
+    {
+     "w": "from",
+     "start": 48.179,
+     "end": 48.431
+    },
+    {
+     "w": "giant",
+     "start": 48.431,
+     "end": 48.69
+    },
+    {
+     "w": "leaps.",
+     "start": 48.69,
+     "end": 48.95
+    },
+    {
+     "w": "Sometimes",
+     "start": 49.47,
+     "end": 50.005
+    },
+    {
+     "w": "they",
+     "start": 50.005,
+     "end": 50.178
+    },
+    {
+     "w": "come",
+     "start": 50.178,
+     "end": 50.351
+    },
+    {
+     "w": "from",
+     "start": 50.351,
+     "end": 50.524
+    },
+    {
+     "w": "a",
+     "start": 50.524,
+     "end": 50.68
+    },
+    {
+     "w": "hundred",
+     "start": 50.68,
+     "end": 50.981,
+     "key": true,
+     "beat": "hundred"
+    },
+    {
+     "w": "tiny",
+     "start": 50.981,
+     "end": 51.266,
+     "key": true
+    },
+    {
+     "w": "ones.",
+     "start": 51.266,
+     "end": 51.55,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "Which is why...",
+   "start": 51.67,
+   "end": 52.36,
+   "words": [
+    {
+     "w": "Which",
+     "start": 51.67,
+     "end": 51.913
+    },
+    {
+     "w": "is",
+     "start": 51.913,
+     "end": 52.133
+    },
+    {
+     "w": "why...",
+     "start": 52.133,
+     "end": 52.36,
+     "beat": "why"
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "white": 1.952,
+  "rewrote": 2.602,
+  "lagged": 6.24,
+  "refused": 9.03,
+  "y2003": 12.311,
+  "oneidea": 15.403,
+  "onepct": 17.36,
+  "marginal": 18.63,
+  "seats": 20.235,
+  "gel": 21.693,
+  "tires": 23.179,
+  "pillow": 24.561,
+  "surgeon": 27.474,
+  "floor": 30.565,
+  "dust": 32.631,
+  "stacked": 37.689,
+  "y2008": 39.244,
+  "seven": 41.233,
+  "y2012": 43.112,
+  "tour": 45.31,
+  "hundred": 50.68,
+  "why": 52.133,
+  "hook": 0.15,
+  "hook2": 2.39,
+  "slump": 4.53,
+  "refuse": 7.57,
+  "coach": 12.15,
+  "idea": 15.99,
+  "gear": 19.77,
+  "sleep": 24.19,
+  "hands": 27.26,
+  "stack": 34.42,
+  "olympics": 38.07,
+  "moral": 46.84,
+  "loop": 51.67
+ },
+ "sfx": [
+  {
+   "at": 0.05,
+   "id": "brush",
+   "gain": -13,
+   "t": 0.05
+  },
+  {
+   "at": "white",
+   "id": "flap-run",
+   "gain": -16,
+   "offset": -0.04,
+   "t": 1.912
+  },
+  {
+   "at": "hook2.start",
+   "id": "whoosh",
+   "gain": -15,
+   "offset": -0.08,
+   "t": 2.31
+  },
+  {
+   "at": "rewrote",
+   "id": "freehub",
+   "gain": -19,
+   "offset": -0.05,
+   "t": 2.552
+  },
+  {
+   "at": "rewrote",
+   "id": "chime",
+   "gain": -16,
+   "t": 2.602
+  },
+  {
+   "at": "slump.start",
+   "id": "whoosh-soft",
+   "gain": -16,
+   "offset": -0.08,
+   "t": 4.45
+  },
+  {
+   "at": "lagged",
+   "id": "pop",
+   "gain": -14,
+   "offset": -0.03,
+   "t": 6.21
+  },
+  {
+   "at": "lagged",
+   "id": "freehub",
+   "gain": -22,
+   "t": 6.24
+  },
+  {
+   "at": "refused",
+   "id": "stamp",
+   "gain": -9,
+   "offset": -0.03,
+   "t": 9
+  },
+  {
+   "at": "y2003",
+   "id": "flap-run",
+   "gain": -16,
+   "offset": -0.04,
+   "t": 12.271
+  },
+  {
+   "at": "oneidea",
+   "id": "ping",
+   "gain": -15,
+   "offset": -0.05,
+   "t": 15.353
+  },
+  {
+   "at": "onepct",
+   "id": "flap-run",
+   "gain": -16,
+   "offset": -0.04,
+   "t": 17.32
+  },
+  {
+   "at": "marginal",
+   "id": "chime",
+   "gain": -15,
+   "offset": -0.02,
+   "t": 18.61
+  },
+  {
+   "at": "seats",
+   "id": "pop",
+   "gain": -14,
+   "offset": -0.03,
+   "t": 20.205
+  },
+  {
+   "at": "gel",
+   "id": "pop",
+   "gain": -14,
+   "offset": -0.03,
+   "t": 21.663
+  },
+  {
+   "at": "tires",
+   "id": "freehub",
+   "gain": -18,
+   "offset": -0.06,
+   "t": 23.119
+  },
+  {
+   "at": "tires",
+   "id": "ping",
+   "gain": -16,
+   "t": 23.179
+  },
+  {
+   "at": "pillow",
+   "id": "pop",
+   "gain": -14,
+   "offset": -0.03,
+   "t": 24.531
+  },
+  {
+   "at": "pillow",
+   "id": "ping",
+   "gain": -17,
+   "offset": 0.14,
+   "t": 24.701
+  },
+  {
+   "at": "surgeon",
+   "id": "splash",
+   "gain": -17,
+   "offset": -0.04,
+   "t": 27.434
+  },
+  {
+   "at": "surgeon",
+   "id": "pop",
+   "gain": -15,
+   "offset": 0.08,
+   "t": 27.554
+  },
+  {
+   "at": "floor",
+   "id": "flap-run",
+   "gain": -17,
+   "offset": -0.04,
+   "t": 30.525
+  },
+  {
+   "at": "dust",
+   "id": "pop",
+   "gain": -14,
+   "offset": -0.03,
+   "t": 32.601
+  },
+  {
+   "at": "dust",
+   "id": "pencil",
+   "gain": -13,
+   "offset": 0.02,
+   "t": 32.651
+  },
+  {
+   "at": "dust",
+   "id": "brush",
+   "gain": -14,
+   "offset": 0.65,
+   "t": 33.281
+  },
+  {
+   "at": "stack.start",
+   "id": "tick-tock",
+   "gain": -19,
+   "offset": 0.1,
+   "t": 34.52
+  },
+  {
+   "at": "stacked",
+   "id": "riser",
+   "gain": -15,
+   "offset": -0.25,
+   "t": 37.439
+  },
+  {
+   "at": "stacked",
+   "id": "flap-run",
+   "gain": -16,
+   "offset": -0.04,
+   "t": 37.649
+  },
+  {
+   "at": "olympics.start",
+   "id": "whoosh",
+   "gain": -15,
+   "offset": -0.08,
+   "t": 37.99
+  },
+  {
+   "at": "olympics.start",
+   "id": "freehub",
+   "gain": -19,
+   "t": 38.07
+  },
+  {
+   "at": "y2008",
+   "id": "flap-run",
+   "gain": -16,
+   "offset": -0.04,
+   "t": 39.204
+  },
+  {
+   "at": "seven",
+   "id": "flap-run",
+   "gain": -15,
+   "offset": -0.04,
+   "t": 41.193
+  },
+  {
+   "at": "seven",
+   "id": "chime",
+   "gain": -14,
+   "t": 41.233
+  },
+  {
+   "at": "tour.start",
+   "id": "whoosh",
+   "gain": -15,
+   "offset": -0.08,
+   "t": 42.86
+  },
+  {
+   "at": "y2012",
+   "id": "flap-run",
+   "gain": -16,
+   "offset": -0.04,
+   "t": 43.072
+  },
+  {
+   "at": "tour",
+   "id": "flap-run",
+   "gain": -15,
+   "offset": -0.04,
+   "t": 45.27
+  },
+  {
+   "at": "tour",
+   "id": "chime",
+   "gain": -14,
+   "t": 45.31
+  },
+  {
+   "at": "moral.start",
+   "id": "freehub",
+   "gain": -22,
+   "t": 46.84
+  },
+  {
+   "at": "hundred",
+   "id": "ping",
+   "gain": -17,
+   "t": 50.68
+  },
+  {
+   "at": "loop.start",
+   "id": "brush",
+   "gain": -14,
+   "offset": -0.05,
+   "t": 51.62
+  }
+ ]
+}

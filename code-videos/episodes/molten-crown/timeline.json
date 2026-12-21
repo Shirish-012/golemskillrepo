@@ -1,0 +1,928 @@
+{
+ "version": 1,
+ "slug": "molten-crown",
+ "voice": "af_heart",
+ "duration": 40.4,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Behind this molten iron... sits a *crown.*",
+   "start": 0.15,
+   "end": 2.54,
+   "words": [
+    {
+     "w": "Behind",
+     "start": 0.15,
+     "end": 0.525
+    },
+    {
+     "w": "this",
+     "start": 0.525,
+     "end": 0.744
+    },
+    {
+     "w": "molten",
+     "start": 0.744,
+     "end": 1.119
+    },
+    {
+     "w": "iron...",
+     "start": 1.119,
+     "end": 1.48
+    },
+    {
+     "w": "sits",
+     "start": 1.75,
+     "end": 2.019
+    },
+    {
+     "w": "a",
+     "start": 2.019,
+     "end": 2.262
+    },
+    {
+     "w": "crown.",
+     "start": 2.262,
+     "end": 2.54,
+     "key": true,
+     "beat": "crown"
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "Grab it bare-handed... and you're *king.*",
+   "start": 2.86,
+   "end": 4.77,
+   "words": [
+    {
+     "w": "Grab",
+     "start": 2.86,
+     "end": 3.065
+    },
+    {
+     "w": "it",
+     "start": 3.065,
+     "end": 3.257
+    },
+    {
+     "w": "bare-handed...",
+     "start": 3.257,
+     "end": 3.9,
+     "beat": "bare"
+    },
+    {
+     "w": "and",
+     "start": 4.15,
+     "end": 4.35
+    },
+    {
+     "w": "you're",
+     "start": 4.35,
+     "end": 4.563
+    },
+    {
+     "w": "king.",
+     "start": 4.563,
+     "end": 4.77,
+     "key": true,
+     "beat": "king"
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "One man did it... with a bucket of *water.*",
+   "start": 5.09,
+   "end": 7.18,
+   "words": [
+    {
+     "w": "One",
+     "start": 5.09,
+     "end": 5.322
+    },
+    {
+     "w": "man",
+     "start": 5.322,
+     "end": 5.554
+    },
+    {
+     "w": "did",
+     "start": 5.554,
+     "end": 5.786
+    },
+    {
+     "w": "it...",
+     "start": 5.786,
+     "end": 6.01
+    },
+    {
+     "w": "with",
+     "start": 6.22,
+     "end": 6.374
+    },
+    {
+     "w": "a",
+     "start": 6.374,
+     "end": 6.513
+    },
+    {
+     "w": "bucket",
+     "start": 6.513,
+     "end": 6.777
+    },
+    {
+     "w": "of",
+     "start": 6.777,
+     "end": 6.921
+    },
+    {
+     "w": "water.",
+     "start": 6.921,
+     "end": 7.18,
+     "key": true,
+     "beat": "water"
+    }
+   ]
+  },
+  {
+   "id": "knights",
+   "text": "The knights stepped up... and backed away.",
+   "start": 7.5,
+   "end": 9.45,
+   "words": [
+    {
+     "w": "The",
+     "start": 7.5,
+     "end": 7.673
+    },
+    {
+     "w": "knights",
+     "start": 7.673,
+     "end": 7.87,
+     "beat": "knights"
+    },
+    {
+     "w": "stepped",
+     "start": 7.87,
+     "end": 8.182
+    },
+    {
+     "w": "up...",
+     "start": 8.182,
+     "end": 8.35
+    },
+    {
+     "w": "and",
+     "start": 8.61,
+     "end": 8.798
+    },
+    {
+     "w": "backed",
+     "start": 8.798,
+     "end": 9.13,
+     "beat": "backed"
+    },
+    {
+     "w": "away.",
+     "start": 9.13,
+     "end": 9.45
+    }
+   ]
+  },
+  {
+   "id": "smith",
+   "text": "The royal blacksmith backed away *faster.*",
+   "start": 9.77,
+   "end": 11.86,
+   "words": [
+    {
+     "w": "The",
+     "start": 9.77,
+     "end": 9.997
+    },
+    {
+     "w": "royal",
+     "start": 9.997,
+     "end": 10.239
+    },
+    {
+     "w": "blacksmith",
+     "start": 10.239,
+     "end": 10.671,
+     "beat": "smith"
+    },
+    {
+     "w": "backed",
+     "start": 10.671,
+     "end": 11.072
+    },
+    {
+     "w": "away",
+     "start": 11.072,
+     "end": 11.459
+    },
+    {
+     "w": "faster.",
+     "start": 11.459,
+     "end": 11.86,
+     "key": true,
+     "beat": "faster"
+    }
+   ]
+  },
+  {
+   "id": "farmer",
+   "text": "Then a farmer walked in, with a bucket of water.",
+   "start": 12.18,
+   "end": 14.55,
+   "words": [
+    {
+     "w": "Then",
+     "start": 12.18,
+     "end": 12.369
+    },
+    {
+     "w": "a",
+     "start": 12.369,
+     "end": 12.539
+    },
+    {
+     "w": "farmer",
+     "start": 12.539,
+     "end": 12.861,
+     "beat": "farmer"
+    },
+    {
+     "w": "walked",
+     "start": 12.861,
+     "end": 13.184
+    },
+    {
+     "w": "in,",
+     "start": 13.184,
+     "end": 13.36
+    },
+    {
+     "w": "with",
+     "start": 13.6,
+     "end": 13.753
+    },
+    {
+     "w": "a",
+     "start": 13.753,
+     "end": 13.89
+    },
+    {
+     "w": "bucket",
+     "start": 13.89,
+     "end": 14.151
+    },
+    {
+     "w": "of",
+     "start": 14.151,
+     "end": 14.294
+    },
+    {
+     "w": "water.",
+     "start": 14.294,
+     "end": 14.55
+    }
+   ]
+  },
+  {
+   "id": "dip",
+   "text": "He dipped his hand in it. The whole court *laughed.*",
+   "start": 14.87,
+   "end": 17.22,
+   "words": [
+    {
+     "w": "He",
+     "start": 14.87,
+     "end": 15.013
+    },
+    {
+     "w": "dipped",
+     "start": 15.013,
+     "end": 15.274,
+     "beat": "dipped"
+    },
+    {
+     "w": "his",
+     "start": 15.274,
+     "end": 15.422
+    },
+    {
+     "w": "hand",
+     "start": 15.422,
+     "end": 15.574
+    },
+    {
+     "w": "in",
+     "start": 15.574,
+     "end": 15.717
+    },
+    {
+     "w": "it.",
+     "start": 15.717,
+     "end": 15.86
+    },
+    {
+     "w": "The",
+     "start": 16.13,
+     "end": 16.325
+    },
+    {
+     "w": "whole",
+     "start": 16.325,
+     "end": 16.662
+    },
+    {
+     "w": "court",
+     "start": 16.662,
+     "end": 16.87
+    },
+    {
+     "w": "laughed.",
+     "start": 16.87,
+     "end": 17.22,
+     "key": true,
+     "beat": "laughed"
+    }
+   ]
+  },
+  {
+   "id": "reach",
+   "text": "Dripping wet, he reached straight through the *iron*...",
+   "start": 17.54,
+   "end": 19.77,
+   "words": [
+    {
+     "w": "Dripping",
+     "start": 17.54,
+     "end": 17.922
+    },
+    {
+     "w": "wet,",
+     "start": 17.922,
+     "end": 18.13
+    },
+    {
+     "w": "he",
+     "start": 18.37,
+     "end": 18.544
+    },
+    {
+     "w": "reached",
+     "start": 18.544,
+     "end": 18.869,
+     "beat": "reached"
+    },
+    {
+     "w": "straight",
+     "start": 18.869,
+     "end": 19.079
+    },
+    {
+     "w": "through",
+     "start": 19.079,
+     "end": 19.283
+    },
+    {
+     "w": "the",
+     "start": 19.283,
+     "end": 19.464
+    },
+    {
+     "w": "iron...",
+     "start": 19.464,
+     "end": 19.77,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "grab",
+   "text": "and pulled out the crown. Not a single *burn.*",
+   "start": 20.09,
+   "end": 22.39,
+   "words": [
+    {
+     "w": "and",
+     "start": 20.09,
+     "end": 20.265
+    },
+    {
+     "w": "pulled",
+     "start": 20.265,
+     "end": 20.574,
+     "beat": "pulled"
+    },
+    {
+     "w": "out",
+     "start": 20.574,
+     "end": 20.749
+    },
+    {
+     "w": "the",
+     "start": 20.749,
+     "end": 20.923
+    },
+    {
+     "w": "crown.",
+     "start": 20.923,
+     "end": 21.11
+    },
+    {
+     "w": "Not",
+     "start": 21.41,
+     "end": 21.617,
+     "beat": "unhurt"
+    },
+    {
+     "w": "a",
+     "start": 21.617,
+     "end": 21.81
+    },
+    {
+     "w": "single",
+     "start": 21.81,
+     "end": 22.176
+    },
+    {
+     "w": "burn.",
+     "start": 22.176,
+     "end": 22.39,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "text": "It's called the *Leidenfrost*{Lidenfrost} effect.",
+   "start": 22.89,
+   "end": 24.66,
+   "words": [
+    {
+     "w": "It's",
+     "start": 22.89,
+     "end": 23.108,
+     "beat": "trick"
+    },
+    {
+     "w": "called",
+     "start": 23.108,
+     "end": 23.492
+    },
+    {
+     "w": "the",
+     "start": 23.492,
+     "end": 23.71
+    },
+    {
+     "w": "Leidenfrost",
+     "start": 23.71,
+     "end": 24.276,
+     "key": true,
+     "beat": "named"
+    },
+    {
+     "w": "effect.",
+     "start": 24.276,
+     "end": 24.66
+    }
+   ]
+  },
+  {
+   "id": "mech",
+   "text": "At fifteen hundred degrees, the water on his skin flashes into *steam.*",
+   "start": 24.98,
+   "end": 28.65,
+   "words": [
+    {
+     "w": "At",
+     "start": 24.98,
+     "end": 25.153
+    },
+    {
+     "w": "fifteen",
+     "start": 25.153,
+     "end": 25.475,
+     "beat": "num"
+    },
+    {
+     "w": "hundred",
+     "start": 25.475,
+     "end": 25.798
+    },
+    {
+     "w": "degrees,",
+     "start": 25.798,
+     "end": 26.12
+    },
+    {
+     "w": "the",
+     "start": 26.45,
+     "end": 26.664
+    },
+    {
+     "w": "water",
+     "start": 26.664,
+     "end": 27.034
+    },
+    {
+     "w": "on",
+     "start": 27.034,
+     "end": 27.24
+    },
+    {
+     "w": "his",
+     "start": 27.24,
+     "end": 27.454
+    },
+    {
+     "w": "skin",
+     "start": 27.454,
+     "end": 27.675
+    },
+    {
+     "w": "flashes",
+     "start": 27.675,
+     "end": 28.059,
+     "beat": "flash"
+    },
+    {
+     "w": "into",
+     "start": 28.059,
+     "end": 28.422
+    },
+    {
+     "w": "steam.",
+     "start": 28.422,
+     "end": 28.65,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "cushion",
+   "text": "A thin cushion that holds the iron off... for a split *second.*",
+   "start": 28.97,
+   "end": 32.32,
+   "words": [
+    {
+     "w": "A",
+     "start": 28.97,
+     "end": 29.154
+    },
+    {
+     "w": "thin",
+     "start": 29.154,
+     "end": 29.359
+    },
+    {
+     "w": "cushion",
+     "start": 29.359,
+     "end": 29.714,
+     "beat": "cushion"
+    },
+    {
+     "w": "that",
+     "start": 29.714,
+     "end": 29.918
+    },
+    {
+     "w": "holds",
+     "start": 29.918,
+     "end": 30.129
+    },
+    {
+     "w": "the",
+     "start": 30.129,
+     "end": 30.327
+    },
+    {
+     "w": "iron",
+     "start": 30.327,
+     "end": 30.662
+    },
+    {
+     "w": "off...",
+     "start": 30.662,
+     "end": 30.86
+    },
+    {
+     "w": "for",
+     "start": 31.27,
+     "end": 31.49
+    },
+    {
+     "w": "a",
+     "start": 31.49,
+     "end": 31.696
+    },
+    {
+     "w": "split",
+     "start": 31.696,
+     "end": 31.931,
+     "beat": "split"
+    },
+    {
+     "w": "second.",
+     "start": 31.931,
+     "end": 32.32,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "pan",
+   "text": "It's why water *dances* on a hot pan.",
+   "start": 32.64,
+   "end": 34.67,
+   "words": [
+    {
+     "w": "It's",
+     "start": 32.64,
+     "end": 32.856
+    },
+    {
+     "w": "why",
+     "start": 32.856,
+     "end": 33.072
+    },
+    {
+     "w": "water",
+     "start": 33.072,
+     "end": 33.446
+    },
+    {
+     "w": "dances",
+     "start": 33.446,
+     "end": 33.828,
+     "key": true,
+     "beat": "dances"
+    },
+    {
+     "w": "on",
+     "start": 33.828,
+     "end": 34.037
+    },
+    {
+     "w": "a",
+     "start": 34.037,
+     "end": 34.238
+    },
+    {
+     "w": "hot",
+     "start": 34.238,
+     "end": 34.454
+    },
+    {
+     "w": "pan.",
+     "start": 34.454,
+     "end": 34.67
+    }
+   ]
+  },
+  {
+   "id": "king",
+   "text": "The old king *smiled.*",
+   "start": 35.07,
+   "end": 36.27,
+   "words": [
+    {
+     "w": "The",
+     "start": 35.07,
+     "end": 35.32
+    },
+    {
+     "w": "old",
+     "start": 35.32,
+     "end": 35.57
+    },
+    {
+     "w": "king",
+     "start": 35.57,
+     "end": 35.828
+    },
+    {
+     "w": "smiled.",
+     "start": 35.828,
+     "end": 36.27,
+     "key": true,
+     "beat": "smiled"
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "Anyone can fear the fire. A king *understands* it.",
+   "start": 36.59,
+   "end": 39.38,
+   "words": [
+    {
+     "w": "Anyone",
+     "start": 36.59,
+     "end": 36.999
+    },
+    {
+     "w": "can",
+     "start": 36.999,
+     "end": 37.23
+    },
+    {
+     "w": "fear",
+     "start": 37.23,
+     "end": 37.469
+    },
+    {
+     "w": "the",
+     "start": 37.469,
+     "end": 37.701
+    },
+    {
+     "w": "fire.",
+     "start": 37.701,
+     "end": 37.94
+    },
+    {
+     "w": "A",
+     "start": 38.28,
+     "end": 38.466
+    },
+    {
+     "w": "king",
+     "start": 38.466,
+     "end": 38.671
+    },
+    {
+     "w": "understands",
+     "start": 38.671,
+     "end": 39.188,
+     "key": true,
+     "beat": "understands"
+    },
+    {
+     "w": "it.",
+     "start": 39.188,
+     "end": 39.38
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "crown": 2.262,
+  "bare": 3.257,
+  "king": 4.563,
+  "water": 6.921,
+  "knights": 7.673,
+  "backed": 8.798,
+  "smith": 10.239,
+  "faster": 11.459,
+  "farmer": 12.539,
+  "dipped": 15.013,
+  "laughed": 16.87,
+  "reached": 18.544,
+  "pulled": 20.265,
+  "unhurt": 21.41,
+  "trick": 22.89,
+  "named": 23.71,
+  "num": 25.153,
+  "flash": 27.675,
+  "cushion": 29.359,
+  "split": 31.696,
+  "dances": 33.446,
+  "smiled": 35.828,
+  "understands": 38.671,
+  "hook": 0.15,
+  "rule": 2.86,
+  "promise": 5.09,
+  "dip": 14.87,
+  "reach": 17.54,
+  "grab": 20.09,
+  "name": 22.89,
+  "mech": 24.98,
+  "pan": 32.64,
+  "loop": 36.59
+ },
+ "sfx": [
+  {
+   "at": 0,
+   "id": "furnace",
+   "gain": -21,
+   "t": 0
+  },
+  {
+   "at": "crown",
+   "id": "chime",
+   "gain": -13,
+   "t": 2.262
+  },
+  {
+   "at": "king",
+   "id": "boom",
+   "gain": -15,
+   "t": 4.563
+  },
+  {
+   "at": "water",
+   "id": "splash",
+   "gain": -11,
+   "t": 6.921
+  },
+  {
+   "at": "knights",
+   "id": "whoosh-soft",
+   "gain": -15,
+   "t": 7.673
+  },
+  {
+   "at": "backed",
+   "id": "crackle",
+   "gain": -5,
+   "t": 8.798
+  },
+  {
+   "at": "faster",
+   "id": "whoosh",
+   "gain": -12,
+   "t": 11.459
+  },
+  {
+   "at": "dipped",
+   "id": "splash",
+   "gain": -9,
+   "t": 15.013
+  },
+  {
+   "at": "reached",
+   "id": "riser",
+   "gain": -16,
+   "offset": -0.9,
+   "t": 17.644
+  },
+  {
+   "at": "reached",
+   "id": "sizzle",
+   "gain": -6,
+   "offset": 0.35,
+   "t": 18.894
+  },
+  {
+   "at": "reached",
+   "id": "crackle",
+   "gain": -4,
+   "offset": 0.35,
+   "t": 18.894
+  },
+  {
+   "at": "pulled",
+   "id": "chime",
+   "gain": -11,
+   "t": 20.265
+  },
+  {
+   "at": "named",
+   "id": "stamp",
+   "gain": -6,
+   "t": 23.71
+  },
+  {
+   "at": "num",
+   "id": "flap-run",
+   "gain": -8,
+   "t": 25.153
+  },
+  {
+   "at": "flash",
+   "id": "sizzle",
+   "gain": -13,
+   "t": 27.675
+  },
+  {
+   "at": "cushion",
+   "id": "whoosh-soft",
+   "gain": -15,
+   "t": 29.359
+  },
+  {
+   "at": "dances",
+   "id": "sizzle",
+   "gain": -14,
+   "t": 33.446
+  },
+  {
+   "at": "smiled",
+   "id": "chime",
+   "gain": -16,
+   "t": 35.828
+  },
+  {
+   "at": "understands",
+   "id": "whoosh",
+   "gain": -13,
+   "t": 38.671
+  }
+ ]
+}
